@@ -2,15 +2,16 @@
 
 <p align="center">
 <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
-  <a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/ManuRomera/mr-trono-de-la-sed?style=for-the-badge&color=8b3448&label=release"></a>
-<img alt="Foundry VTT v13" src="https://img.shields.io/badge/Foundry%20VTT-v13-c2a06b?style=for-the-badge">
+<a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/ManuRomera/mr-trono-de-la-sed?style=for-the-badge&color=8b3448&label=release"></a>
+<img alt="Foundry VTT v13 · v14" src="https://img.shields.io/badge/Foundry%20VTT-v13%20%C2%B7%20v14-c2a06b?style=for-the-badge">
+<a href="https://github.com/ManuRomera/mr-direccion"><img alt="MR- Dirección" src="https://img.shields.io/badge/MR--Direcci%C3%B3n-integrada-2b4a80?style=for-the-badge"></a>
 <img alt="Legend in the Mist" src="https://img.shields.io/badge/Legend-in%20the%20Mist-28394d?style=for-the-badge">
 <a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases"><img alt="Descargas" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/mr-trono-de-la-sed.svg"></a>
 <a href="LICENSE"><img alt="Licencia" src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-513443?style=for-the-badge"></a>
 </p>
 
 <h3 align="center">El ataúd está vacío. Nadie recuerda el nombre del difunto.<br>Bajo la arena, un rey conserva todo aquello que los demás han olvidado.</h3>
-<p align="center"><b>Horror gótico · identidad · memoria · duelo</b><br><sub>4–5 protagonistas · tres sesiones de unas dos horas · en español · Foundry VTT v13</sub></p>
+<p align="center"><b>Horror gótico · identidad · memoria · duelo</b><br><sub>4–5 protagonistas · campaña de duración abierta · en español · Foundry VTT v13 y v14</sub></p>
 <p align="center"><a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest"><b>⬇️ Descargar</b></a> · <a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/El-Trono-de-la-Sed-Manual.pdf"><b>📖 Manual (PDF)</b></a> · <a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/El-Trono-de-la-Sed-Material-de-Juego.pdf"><b>🎒 Cuaderno de jugadores</b></a> · <a href="https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/El-Trono-de-la-Sed-Tarjetas-de-PNJ.pdf"><b>🃏 Tarjetas de PNJ</b></a> · <a href="#-instalar"><b>⚡ Instalar</b></a></p>
 
 ---
@@ -25,9 +26,12 @@ Seis personas siguen vivas. Un séptimo nombre puede abrir una prisión milenari
 
 | | |
 |---|---|
-| **Sesión I · Muhar** | Un funeral imposible, una investigación en cuatro puertas y un cortejo que baja al pozo. |
-| **Sesión II · La Corte** | Un banquete donde cada invitado recibe la tentación que le corresponde, seis cautivos y seis vasijas. |
-| **Sesión III · La Cámara del Pesaje** | Un sacerdote de rodillas, una balanza que pesa un juramento y seis desenlaces posibles. |
+| **I · Muhar** | Un funeral imposible, una investigación en cuatro puertas y un cortejo que baja al pozo. |
+| **II · La Corte** | Un banquete donde cada invitado recibe la tentación que le corresponde, seis cautivos y seis vasijas. |
+| **III · La Cámara del Pesaje** | Un sacerdote de rodillas, una balanza que pesa un juramento y siete desenlaces posibles. |
+| **IV · Volver a casa** | Seis escenas para las vueltas a Muhar: comidas, discusiones y personas que deciden por sí mismas. |
+
+**Sin reloj.** Tres lugares que se pueden visitar las veces que haga falta y una cuarta parte para volver a casa entre medias: la partida dura lo que la mesa quiera, y pausar es gratis. El rito se resuelve por sus requisitos, la corte necesita vivos a sus cautivos y nadie muere porque el grupo se quede a cenar con alguien.
 
 Para **Legend in the Mist** (sistema oficial gratuito [`mist-engine-fvtt`](https://foundryvtt.com/packages/mist-engine-fvtt)); no añade puntos de golpe ni otro motor de tiradas.
 
@@ -57,13 +61,13 @@ Los 26 fondos son de 1920 × 1080 y no llevan personajes integrados; las 22 silu
 
 ## 👑 Un dios y su corte
 
-Neb-Sekhem no es un villano al que se derrota: es un **rey que se cree dios**, y la aventura está escrita para que la mesa se sienta pequeña ante él (demostraciones de poder, la corte que se inclina, la sed). Un **reloj de siete lámparas** da urgencia, y sus muertos —**Borrados**, **Plañideras** y **Pesadores**, de horror gótico y sin una sola momia— traen acción, persecuciones e infiltración. El capítulo de **Har’Akir** reúne los símbolos egipcios (el nombre, el corazón, la pluma, la balanza) para que todo suene a Egipto.
+Neb-Sekhem no es un villano al que se derrota: es un **rey que se cree dios**, y la aventura está escrita para que la mesa se sienta pequeña ante él (demostraciones de poder, la corte que se inclina, la sed). Pero **puede equivocarse**: sabe lo que ha visto, deduce lo demás y se le puede engañar. Sus muertos —**Borrados**, **Plañideras** y **Pesadores**, de horror gótico y sin una sola momia— traen acción, persecuciones e infiltración. El capítulo de **Har’Akir** reúne los símbolos egipcios (el nombre, el corazón, la pluma, la balanza) para que todo suene a Egipto.
 
 <p align="center"><img src="docs/img/foundry-borrados.webp" alt="Borrados y un Pesador en el Laberinto junto a los cinco protagonistas" width="100%"></p>
 
-El panel de hitos incluye, solo para el Narrador, el **marcador de las siete lámparas**:
+El panel de hitos incluye, solo para el Narrador, **las siete luces del altar**: seis con la marca de un cautivo, que se encienden cuando recupera su nombre, y una sin marca. Cuentan lo que ha ocurrido, no el tiempo:
 
-<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="Panel con las siete lámparas, tres encendidas, y los hitos" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="Panel con las siete luces del altar y los hitos" width="100%"></p>
 
 ## 🌘 Ambiente y hitos
 
@@ -95,7 +99,7 @@ Cada escena tiene su **diario de dirección**: el texto para leer en voz alta, l
 
 <p align="center"><img src="docs/img/foundry-ficha.webp" alt="Ficha de Zahra con el arte completo y los cuatro temas nativos" width="100%"></p>
 
-Cinco héroes nativos con cuatro temas cada uno, mochila, relaciones y tema compartido; 34 actores en total, todos con las fichas oficiales del sistema.
+Cinco héroes nativos con cuatro temas cada uno, mochila, relaciones y tema compartido; 41 actores en total, todos con las fichas oficiales del sistema.
 
 ## 📚 Un manual a la altura
 
@@ -109,7 +113,7 @@ Muhar al atardecer, viento entre las tumbas, procesión, Laberinto, banquete, Me
 
 **Doce motivos** (batalla, combate oscuro, persecución, sigilo, tensión, horror, el rey sin nombre, amenaza creciente, misterio, duelo, esperanza y latido) se lanzan desde el menú «Motivos» de la barra del Narrador. Todas las transiciones usan un **fundido cruzado de 3,5 s sin hueco**, incluso al repetir la pista, y los bucles no tienen costura. La **insignia de hitos** se arrastra con el botón derecho y recuerda dónde la dejaste. Las 13 **ayudas** llegan como piezas ilustradas (carta, lino, rollo, cuaderno…) con el texto ya compuesto, y las escenas traen su miniatura.
 
-Las piezas conservan su licencia **CC BY 4.0** y su atribución en [AUDIO-CREDITS.md](AUDIO-CREDITS.md), en el manual y en un diario del módulo. Los efectos son síntesis originales sin voces. No hay pistas vacías ni dependencia de servicios de reproducción externos.
+Las piezas conservan su licencia **CC BY 4.0** y su atribución en [AUDIO-CREDITS.md](AUDIO-CREDITS.md), en el manual y en un diario del módulo. Los 18 efectos y ambientes son grabaciones CC0 de Freesound, también acreditadas. No hay pistas vacías ni dependencia de servicios de reproducción externos.
 
 ## 🎒 Primeros pasos
 
@@ -123,11 +127,13 @@ Las notas privadas de campaña se guardan cifradas, con clave en el navegador de
 
 ## ⚡ Instalar
 
-Necesitas **Foundry VTT v13** y el sistema oficial gratuito **mist-engine-fvtt 14.5.4**. El módulo comercial de libros no es necesario. En **Add-on Modules → Install Module → Manifest URL**, pega:
+Necesitas **Foundry VTT v13 o v14** y el sistema oficial gratuito **mist-engine-fvtt 14.5.4**. El módulo comercial de libros no es necesario. En **Add-on Modules → Install Module → Manifest URL**, pega:
 
 ```text
 https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/module.json
 ```
+
+**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.15 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada y la perspectiva de las figuras. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
 
 Activa **MR · El Trono de la Sed** en un mundo del sistema. En un mundo vacío, acepta la importación que ofrece el Narrador; en un mundo existente, entra en **Configuración → MR · El Trono de la Sed → Libro de los Muertos → Importar la aventura**. Asigna cada protagonista a su jugador; la compañía ya está vinculada. Si instalas a mano, reemplaza la carpeta completa del módulo en lugar de mezclar archivos de dos versiones.
 
@@ -160,8 +166,8 @@ Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**.
 
 ## 🇬🇧 English
 
-**The Throne of Thirst — The Court of the Nameless King** is a Spanish-language gothic horror adventure for **Legend in the Mist** in **Foundry VTT 13**: three two-hour sessions for four or five players. In the desert city of Muhar people vanish, and then the memory that they ever existed vanishes too. A funeral without a name leads to a court under the sand, to a courteous prince, and to a scale that weighs a promise.
+**The Throne of Thirst — The Court of the Nameless King** is a Spanish-language gothic horror adventure for **Legend in the Mist** in **Foundry VTT 13**: an open-length campaign for four or five players: three places that can be revisited and a fourth part for going home in between. There is no clock; pausing is free. In the desert city of Muhar people vanish, and then the memory that they ever existed vanishes too. A funeral without a name leads to a court under the sand, to a courteous prince, and to a scale that weighs a promise.
 
-It includes a 87-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), a 10-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, nine instrumental music loops, ten sound effects, three guided tutorials, printable NPC cards and a print edition with bleed.
+It includes a 103-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, 21 licensed instrumental tracks (Kevin MacLeod, CC BY), 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
 
-Install the manifest above, activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.
+Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.15+ recommended, which takes over scenes, music, per-scene effects, cast and handouts in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.

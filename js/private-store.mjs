@@ -50,7 +50,8 @@ export function parseCampaignBackup(input) {
   const state = data?.campaign;
   if (data?.format !== 'mr-trono-campaign-backup' || data.version !== 1 || !state || typeof state !== 'object' || Array.isArray(state)) throw new Error('Unsupported campaign backup');
   const expected = normalizeCampaign(state);
-  for (const key of ['session','ritual','meritSeal','priestSeal','heart']) {
+  for (const key of ['part','ritual','meritSeal','priestSeal','heart']) {
+    if (key === 'part' && state.part === undefined) continue; // copias 1.x: «session» se migra
     if (state[key] !== expected[key]) throw new Error(`Invalid campaign field: ${key}`);
   }
   if (!Array.isArray(state.vessels) || state.vessels.length !== 7) throw new Error('Backup must contain seven vessels');

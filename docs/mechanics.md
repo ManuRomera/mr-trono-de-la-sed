@@ -24,7 +24,7 @@ Las rutas anteriores son evidencia de implementación, no una licencia para redi
 
 ## Contenido generado
 
-`content/actors.json` contiene 34 actores: cinco protagonistas, el tema compartido, los siete PNJ principales, las seis víctimas, Henut, tres adversarios menores y once desafíos de situación. Khety y Serekh actúan además como sus propios desafíos; no se duplica su estado en dos actores.
+`content/actors.json` contiene 41 actores: cinco protagonistas, el tema compartido, los siete PNJ principales, las seis víctimas, Henut, tres adversarios menores y once desafíos de situación. Khety y Serekh actúan además como sus propios desafíos; no se duplica su estado en dos actores.
 
 Los protagonistas tienen 20 temas en total, 60 etiquetas de poder activas y 20 debilidades, sin mejoras especiales compradas ni progreso previo. Cada uno tiene su mochila y su relación mecánica inicial. Todos los ID son estables, alfanuméricos, de 16 caracteres, derivados de claves de contenido.
 

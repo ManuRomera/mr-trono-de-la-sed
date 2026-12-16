@@ -1,12 +1,23 @@
 ---
 id: finales
-title: Seis amaneceres posibles
+title: Los amaneceres posibles
 num: Epílogo
-sub: Lo que vuelve a Muhar depende de los nombres que hayan sido sostenidos
-plate: scene-amanecer | Nadie debería ser una ausencia | EPÍLOGO · LOS SEIS AMANECERES | Lo que vuelve a Muhar depende de los nombres que hayan sido sostenidos.
+sub: Lo que vuelve a Muhar depende de los nombres que hayan sido sostenidos. Siete finales combinables
+plate: scene-amanecer | Nadie debería ser una ausencia | EPÍLOGO · LOS AMANECERES | Lo que vuelve a Muhar depende de los nombres que hayan sido sostenidos.
 run: Epílogo
 ---
-Esta aventura no termina con una victoria: termina con una consecuencia. Antes de escoger el final, comprueba los **cuatro hechos** que cierran la tercera parte —corazón, vasijas, testimonio de Merit, custodia— y combina los resultados. Los seis finales que siguen no son compartimentos estancos: un corazón destruido con tres nombres liberados da una victoria incompleta, y eso está bien. Cada uno termina con una escena para las víctimas, otra para los aliados y una pregunta para cada héroe.
+Esta aventura no termina con una victoria: termina con una consecuencia. Antes de escoger el final, comprueba los **cuatro hechos** —corazón, personas y nombres, testimonio de Merit, custodia— y combina los resultados. Los finales que siguen no son compartimentos estancos: un corazón destruido con tres nombres liberados da una victoria incompleta, y eso está bien. Cada uno termina con una escena para las víctimas, otra para los aliados y una pregunta para cada héroe. Un final puede llegar después de muchas visitas o en la primera noche; puede ser también una pausa larga de la que la mesa decida volver.
+
+## F0. Los que volvieron sin prometer nada
+**Cuándo.** El grupo ha salvado a varias personas, ha impedido la coronación y vuelve a casa. El corazón sigue allí. Nadie firma un pacto, se entrega a la custodia ni se lo lleva. Si sobrevive algún sello, el príncipe sigue preso. Es un final completo, y en una partida abierta tiene un valor especial: la mesa puede cerrar aquí o volver por decisión propia.
+
+> En el archivo hay dos montones de tablillas. En uno están los que han vuelto. En el otro, los que todavía necesitan que alguien vaya a buscarlos. Panehsy se dispone a guardar los dos cuando una mano le detiene.
+>
+> —Ese déjalo a la vista.
+>
+> Fuera, alguien llama a una puerta. Desde dentro preguntan quién es. Esta vez esperan la respuesta.
+
+Si ya están todos a salvo y reconocidos, el segundo montón contiene el registro de los servidores que pidieron ser escuchados, si los hubo. Si no queda tarea pendiente, quítalo. Deja que quien vuelva rectifique su propia entrada. Pregunta a la mesa si hay algo que todavía desee jugar. Una decisión compartida de dejar al rey encerrado puede ser un final completo.
 
 ## F1. El amanecer de los muertos {slug=amanecer}
 **Cuándo.** El corazón queda destruido y las identidades han sido liberadas o recuperadas después de romper las vasijas. El príncipe se deshace sin un discurso que reclame el perdón de Merit. Su último gesto puede ser buscar la silla vacía; ella no tiene que ocuparla. El eco se despide cuando comprueba que ya no la retiene ninguna necesidad del sello.
@@ -54,11 +65,14 @@ Las víctimas pueden quedar libres y Muhar puede celebrar una victoria real. A l
 
 La huida sigue siendo jugable. Un héroe puede salvar una vasija, sacar a un cautivo, proteger a Henut o impedir que todos los testigos mueran. Panehsy esconde hojas entre mercancías, Nefru organiza refugios y Tia enseña a los vecinos a conservar nombres con varias voces. Serekh reúne una respuesta que también amenaza a los inocentes. Si Khety vive, su elección final puede ser huir, colaborar con el nuevo señor o reparar algo sin esperanza de absolución. Cierra con resistencia concreta, no con la declaración de que todas las decisiones fueron inútiles.
 
-## Preguntas de epílogo para los cinco héroes
-Plantea a cada jugador su pregunta y deja que la responda en su turno. Ningún epílogo exige redención completa. Cada jugador nombra además un cambio en su relación con otro héroe y una cosa pequeña que sigue siendo la misma.
+## Preguntas de epílogo para los héroes
+Plantea a cada jugador en juego su pregunta y deja que la responda en su turno. Ningún epílogo exige redención completa. Cada jugador nombra además un cambio en su relación con otro héroe y una cosa pequeña que sigue siendo la misma.
 
 - **Zahra.** ¿Qué nombre escribes en el primer registro que te atreves a firmar con tu criterio? Si salvó a un inocente mediante una mentira, decide si conservarla, reconocerla o transformar el procedimiento que la hizo necesaria.
 - **Khaem.** ¿A quién pides que te acompañe cuando vuelvas a una puerta que cerraste? La identidad de aquella voz puede quedar abierta si el jugador quiere investigarla en otra historia.
 - **Neset.** ¿Qué objeto decides devolver aunque nadie vaya a pagártelo? También puede elegir cobrar justamente por un oficio sin seguir traficando con vidas.
 - **Seneb.** ¿Qué estrofa cantas con el permiso de quienes aparecen en ella y cuál dejas en silencio? No tiene que convertir cada pérdida en una canción pública.
 - **Iru.** ¿A quién entregas una copia de lo aprendido y qué contexto escribes para que no se convierta en otra herramienta de dominio?
+
+## La pregunta de cierre
+Después de que cada jugador haya podido describir su decisión, haz una pregunta común, sin exigir una respuesta compartida: **«¿En qué momento dejasteis que alguien decidiera algo que estabais a punto de decidir por él?»**. Si esa pregunta presupone algo que no ocurrió, pregunta sencillamente: **«¿De quién os gustaría saber algo al cabo de un año?»**.

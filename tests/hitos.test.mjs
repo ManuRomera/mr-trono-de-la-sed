@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {HITOS,hitosState,hitosProgress,lampsValue,lampsAfterClick,lampsStage,clampPill,panelSide} from '../js/hitos.mjs';
+import {HITOS,hitosState,hitosProgress,lightsValue,lightsToggle,LIGHT_NAMES,clampPill,panelSide} from '../js/hitos.mjs';
 import {ambientFor,AMBIENTS} from '../js/director.mjs';
 test('milestones normalise unknown or missing values and count progress',()=>{
  assert.equal(hitosState(undefined).funeral,false);
@@ -11,10 +11,12 @@ test('ambient presets are ordered from bright to dark and unknown keys are rejec
  assert.ok(AMBIENTS.light.level>AMBIENTS.dark.level);
  assert.equal(ambientFor('nope'),null);assert.equal(ambientFor('dim').dark,.38);
 });
-test('the seven lamps clamp, toggle from the clicked lamp and map to court stages',()=>{
- assert.equal(lampsValue(undefined),7);assert.equal(lampsValue(-3),0);assert.equal(lampsValue(99),7);
- assert.equal(lampsAfterClick(7,3),3);assert.equal(lampsAfterClick(3,5),6);assert.equal(lampsAfterClick(1,0),0);
- assert.deepEqual([7,5,4,3,2,1,0].map(lampsStage),['7','7','4','3','2','1','0']);
+test('the seven altar lights record events, one per captive plus an unmarked one',()=>{
+ assert.deepEqual(lightsValue(undefined),[false,false,false,false,false,false,false]);
+ assert.deepEqual(lightsValue(7),lightsValue([]));
+ const one=lightsToggle([],0);assert.equal(one[0],true);assert.equal(one.filter(Boolean).length,1);
+ assert.equal(lightsToggle(one,0)[0],false);assert.deepEqual(lightsToggle(one,99),one);
+ assert.equal(LIGHT_NAMES.length,6);
 });
 test('badge position is clamped to the viewport and the panel opens toward the free side',()=>{
  assert.deepEqual(clampPill({x:-5,y:-5},[120,34],[1600,900]),{x:0,y:0});

@@ -28,7 +28,7 @@ Defecto. Obedecen al camino más corto, no al más listo.
 Voz. Repiten una sola sílaba, sin timbre, una vez cada vez que alguien pierde algo.
 Se detienen con. Su nombre verdadero; una ofrenda de agua en la libación; una canción que ellos conocieron.
 :::
-**Cómo usarlos.** Son la multitud: aparecen en grupos de seis a doce y no atacan, **rodean**. Su amenaza no es el daño sino la *pérdida*: cada Borrado que alcanza a un héroe le arrebata una cosa pequeña (un recuerdo, un objeto, una palabra). Úsalos en el camino de los chacales (**M5**), el Laberinto (**L**) y en la huida del dormitorio (**C4b**).
+**Cómo usarlos.** Son la multitud: aparecen en grupos de seis a doce y no atacan, **rodean**. Su amenaza no es el daño sino la *pérdida*: cada Borrado que alcanza a un héroe le arrebata una cosa pequeña (un recuerdo, un objeto, una palabra). Úsalos en el camino de los chacales (**M5**), el Laberinto (**L**) y en la huida del dormitorio (**C4b**), siempre que tengan una orden, una ruta y algo que alcanzar.
 
 **Mecánica sugerida (Mist Engine).** Un desafío de grupo con **dispersados 4** y **nombrados 3**. Estados: *rodeado-2*, *objeto-perdido-1*, *nombre-en-peligro-1*. Una acción que los separe, los distraiga con agua o los nombre cuenta para *nombrados*; una que los aparte con fuerza, para *dispersados*.
 
@@ -42,7 +42,7 @@ Defecto. No pueden ver; el silencio las desorienta.
 Voz. Un lamento que cambia de tono según a quién señala.
 Se detienen con. Silencio compartido; un nombre dicho en voz baja; música que no sea de duelo.
 :::
-**Cómo usarlas.** Son una alarma, un presagio y una trampa. Cuando una Plañidera gime, la corte sabe dónde están los héroes y los **Borrados se orientan hacia ese sonido**. Aparecen una o dos veces por sesión, en el momento en que los jugadores creen que han pasado inadvertidos.
+**Cómo usarlas.** Son una alarma, un presagio y una trampa. Cuando una Plañidera gime, la corte sabe dónde están los héroes y los **Borrados se orientan hacia ese sonido**. Aparecen cuando alguien de la corte tiene motivo para buscar a los héroes, justo cuando creen que han pasado inadvertidos. Si nadie los busca, una Plañidera puede gemir por otra cosa: un cautivo que se queda solo, un nombre que se olvida.
 
 **Mecánica.** Un desafío de situación con **silenciadas 3** y **desorientadas 3**. Su lamento aplica *aviso-a-la-corte-2*. Si un héroe responde con una canción o con una frase honesta, la Plañidera *calla* y la escena se calma una vez.
 
@@ -61,10 +61,10 @@ Se detienen con. La pluma de Merit; un testimonio auténtico; una contradicción
 **Mecánica.** Un desafío fuerte con **desarmados 4**, **confundidos 3** y **detenidos 3** (con la pluma). Estados de sus ataques: *golpeado-3*, *acorralado-2*, *peso-en-el-pecho-2*.
 
 ## Las sombras arrodilladas · lo que sigue a todos
-Las sombras de chacal que acechan el camino son el **Sheut** de la corte: lo que queda de los muertos que Neb no necesitó. En la corte, **la sombra de un héroe puede arrodillarse** ante el príncipe sin que el héroe lo decida. Es un efecto de escena, no una trampa: se usa cuando alguien insulta, ataca o desafía a Neb-Sekhem y sirve para recordar quién es el rey. El héroe recibe *sombra-arrodillada-2*: mientras la tenga no puede actuar contra el príncipe hasta que reconozca una verdad que le cueste.
+Las sombras de chacal que acechan el camino son el **Sheut** de la corte: lo que queda de los muertos que Neb no necesitó. En la corte, **la sombra de un héroe puede arrodillarse** ante el príncipe sin que el héroe lo decida. Es un efecto de escena, no una trampa: se usa cuando alguien insulta, ataca o desafía a Neb-Sekhem y sirve para recordar quién es el rey. El héroe recibe *sombra-arrodillada-2*, que dificulta sus acciones contra el príncipe como cualquier estado del sistema. Reconocer en voz alta una verdad que le cueste, o que otro héroe lo nombre, permite reducirlo. Nunca impide actuar: recuerda quién es el rey.
 
 ## El muerto con nombre
-Una vez por aventura, ofrece a los héroes un **muerto con nombre**: uno de los Borrados se detiene ante algo que reconoce (un oficio, una jarra, una canción) y *recuerda*. Durante una escena se convierte en un aliado débil, doliente, que puede indicar un camino o impedir un golpe. Después se deshace en polvo y su jarra queda en el suelo, llena de agua limpia. Es el momento de piedad de la aventura: demuestra que **cada nombre ganado vale algo**.
+Una vez por aventura, ofrece a los héroes un **muerto con nombre**: uno de los Borrados se detiene ante algo que reconoce (un oficio, una jarra, una canción) y *recuerda*. Durante una escena se convierte en un aliado débil, doliente, que puede indicar un camino o impedir un golpe. Después se deshace en polvo y su jarra queda en el suelo, llena de agua limpia. Es el momento de piedad de la aventura: demuestra que **cada nombre ganado vale algo**. No lo confundas con el servidor de la manga remendada (**C1**, **V4**): aquel conserva una relación con la compañía y puede decidir su destino; este Borrado recupera un instante y se deshace.
 
 ## Cómo describir a los muertos
 - **No hay vendas ni polvo de tumba.** Hay lino gris limpio, manos con pigmento, rostros pulidos.

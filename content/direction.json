@@ -6,7 +6,7 @@
   "music": "procesion",
   "actors": [
    "Panehsy",
-   "Hori",
+   "Henut",
    "Tia",
    "Serekh"
   ],
@@ -339,7 +339,7 @@
  {
   "slug": "amanecer",
   "chapter": "finales",
-  "section": 0,
+  "section": 1,
   "music": "amanecer",
   "actors": [
    "Henut",
@@ -409,7 +409,7 @@
   "music": "procesion",
   "actors": [
    "Panehsy",
-   "Hori",
+   "Henut",
    "Tia",
    "Serekh"
   ],

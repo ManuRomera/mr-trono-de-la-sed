@@ -11,3 +11,14 @@ test('toolbar position is clamped inside the viewport',()=>{
  assert.deepEqual(clampBar({x:5000,y:5000},[600,90],[1600,900]),{x:1000,y:810});
  assert.deepEqual(clampBar({x:300,y:200},[600,90],[1600,900]),{x:300,y:200});
 });
+
+test('with MR- Dirección active, Trono orders map to its dispatch and keep scene-specific effects', async () => {
+ const {toDireccion}=await import('../js/director.mjs');
+ assert.deepEqual(toDireccion('activate','funeral',{sceneId:'S1'}),['activate','S1']);
+ assert.deepEqual(toDireccion('effect','campana',{sceneId:'S1',cueIndex:0}),['effect','S1~0']);
+ assert.deepEqual(toDireccion('effect','corazon',{sceneId:'S1',global:true}),['effect','g~corazon']);
+ assert.equal(toDireccion('effect','raro',{sceneId:'S1'}),null);
+ assert.deepEqual(toDireccion('motif','tension~funeral',{sceneId:'S1'}),['motif','tension~S1']);
+ assert.deepEqual(toDireccion('ambient','funeral~dark',{sceneId:'S1'}),['ambient','S1~dark']);
+ assert.equal(toDireccion('heroes','funeral',{sceneId:'S1'}),null);
+});

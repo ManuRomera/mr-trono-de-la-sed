@@ -1,3 +1,5 @@
+"""OBSOLETO para los efectos: desde la 2.0.0 salen de Freesound (CC0) con tools/efectos.py. No volver a ejecutar este script sin quitar
+la parte de efectos sintetizados, o pisaría las grabaciones y sus créditos."""
 """Prepara nueve bucles instrumentales acreditados y efectos originales sin voces."""
 from pathlib import Path
 import subprocess,json,wave,hashlib,math

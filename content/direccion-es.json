@@ -1,0 +1,3977 @@
+{
+ "schema": 1,
+ "id": "mr-trono-de-la-sed",
+ "title": "MR · El Trono de la Sed",
+ "version": "2.0.0",
+ "author": "Manu Romera",
+ "license": "CC BY-NC-SA 4.0",
+ "settings": {
+  "fade": 3.5,
+  "motifs": [
+   {
+    "id": "batalla",
+    "label": "Batalla",
+    "icon": "swords",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "batalla"
+     ]
+    }
+   },
+   {
+    "id": "batalla-oscura",
+    "label": "Combate oscuro",
+    "icon": "skull",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "batalla-oscura"
+     ]
+    }
+   },
+   {
+    "id": "persecucion",
+    "label": "Persecución",
+    "icon": "person-running",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "persecucion"
+     ]
+    }
+   },
+   {
+    "id": "sigilo",
+    "label": "Sigilo",
+    "icon": "user-secret",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "sigilo"
+     ]
+    }
+   },
+   {
+    "id": "tension",
+    "label": "Tensión",
+    "icon": "eye",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "tension"
+     ]
+    }
+   },
+   {
+    "id": "horror",
+    "label": "Horror",
+    "icon": "ghost",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "horror"
+     ]
+    }
+   },
+   {
+    "id": "rey",
+    "label": "El rey sin nombre",
+    "icon": "crown",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "rey"
+     ]
+    }
+   },
+   {
+    "id": "amenaza",
+    "label": "Amenaza creciente",
+    "icon": "cloud-bolt",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "amenaza"
+     ]
+    }
+   },
+   {
+    "id": "misterio",
+    "label": "Misterio",
+    "icon": "magnifying-glass",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "misterio"
+     ]
+    }
+   },
+   {
+    "id": "duelo",
+    "label": "Duelo",
+    "icon": "cross",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "duelo"
+     ]
+    }
+   },
+   {
+    "id": "esperanza",
+    "label": "Esperanza",
+    "icon": "sun",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "esperanza"
+     ]
+    }
+   },
+   {
+    "id": "bestia",
+    "label": "Latido",
+    "icon": "heart-pulse",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "bestia"
+     ]
+    }
+   }
+  ],
+  "effects": [
+   {
+    "id": "corazon",
+    "label": "Latido del corazón cautivo",
+    "icon": "heart-pulse",
+    "sound": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "corazon"
+     ]
+    }
+   },
+   {
+    "id": "viento",
+    "label": "Viento sobre la arena",
+    "icon": "wind",
+    "sound": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "viento"
+     ]
+    }
+   }
+  ],
+  "markers": {
+   "milestones": [],
+   "clocks": []
+  }
+ },
+ "scenes": [
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "funeral"
+    ]
+   },
+   "order": 0,
+   "name": "El funeral imposible",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "procesion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "Libación de agua",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "libacion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "panehsy"
+      ]
+     },
+     "label": "Panehsy"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "henut"
+      ]
+     },
+     "label": "Henut"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tia"
+      ]
+     },
+     "label": "Tia"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "advertencia-henut"
+      ]
+     },
+     "label": "El trozo de lino azul"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/funeral.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.6,
+    "anchors": [
+     [
+      0.64,
+      0.9
+     ],
+     [
+      0.78,
+      0.94
+     ],
+     [
+      0.52,
+      0.95
+     ],
+     [
+      0.88,
+      0.9
+     ],
+     [
+      0.22,
+      0.82
+     ],
+     [
+      0.3,
+      0.93
+     ],
+     [
+      0.17,
+      0.9
+     ],
+     [
+      0.68,
+      0.98
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "muhar"
+    ]
+   },
+   "order": 1,
+   "name": "Muhar al anochecer",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "muhar"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "panehsy"
+      ]
+     },
+     "label": "Panehsy"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "nefru"
+      ]
+     },
+     "label": "Nefru"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tia"
+      ]
+     },
+     "label": "Tia"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "invitacion"
+      ]
+     },
+     "label": "Una invitación a cenar"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/muhar.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.6,
+      0.76
+     ],
+     [
+      0.7,
+      0.82
+     ],
+     [
+      0.55,
+      0.86
+     ],
+     [
+      0.8,
+      0.9
+     ],
+     [
+      0.45,
+      0.93
+     ],
+     [
+      0.92,
+      0.95
+     ],
+     [
+      0.65,
+      0.96
+     ],
+     [
+      0.3,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "casa-panehsy"
+    ]
+   },
+   "order": 2,
+   "name": "Casa de Panehsy",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "muhar"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "panehsy"
+      ]
+     },
+     "label": "Panehsy"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "hori"
+      ]
+     },
+     "label": "Hori"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "recibo"
+      ]
+     },
+     "label": "Resguardo del archivo funerario"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/casa-panehsy.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.38,
+    "anchors": [
+     [
+      0.8,
+      0.78
+     ],
+     [
+      0.92,
+      0.9
+     ],
+     [
+      0.78,
+      0.93
+     ],
+     [
+      0.72,
+      0.98
+     ],
+     [
+      0.45,
+      0.97
+     ],
+     [
+      0.88,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "taller-tia"
+    ]
+   },
+   "order": 3,
+   "name": "Taller de Tia",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "tumbas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Vasija de alabastro",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "vasija"
+      ]
+     }
+    },
+    {
+     "label": "Antorchas",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "antorchas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tia"
+      ]
+     },
+     "label": "Tia"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "cuentas-tia"
+      ]
+     },
+     "label": "Las cuentas de una embalsamadora"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pluma-merit"
+      ]
+     },
+     "label": "Lo escrito en una pluma"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/taller-tia.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.48,
+    "anchors": [
+     [
+      0.62,
+      0.9
+     ],
+     [
+      0.78,
+      0.92
+     ],
+     [
+      0.52,
+      0.95
+     ],
+     [
+      0.88,
+      0.96
+     ],
+     [
+      0.7,
+      0.97
+     ],
+     [
+      0.42,
+      0.97
+     ],
+     [
+      0.56,
+      0.86
+     ],
+     [
+      0.92,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "casa-nefru"
+    ]
+   },
+   "order": 4,
+   "name": "Casa de Nefru",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "merit"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "nefru"
+      ]
+     },
+     "label": "Nefru"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "beset"
+      ]
+     },
+     "label": "Beset"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "henut"
+      ]
+     },
+     "label": "Henut"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "nota-nefru"
+      ]
+     },
+     "label": "Una frase junto a un brazalete"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/casa-nefru.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.46,
+    "anchors": [
+     [
+      0.62,
+      0.82
+     ],
+     [
+      0.3,
+      0.96
+     ],
+     [
+      0.45,
+      0.97
+     ],
+     [
+      0.65,
+      0.97
+     ],
+     [
+      0.75,
+      0.9
+     ],
+     [
+      0.85,
+      0.96
+     ],
+     [
+      0.9,
+      0.88
+     ],
+     [
+      0.55,
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "camino-chacales"
+    ]
+   },
+   "order": 5,
+   "name": "El camino de los chacales",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "tumbas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    },
+    {
+     "label": "Lamento de la Plañidera",
+     "icon": "face-sad-tear",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "planidera"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sombras de chacal"
+      ]
+     },
+     "label": "Sombras de chacal"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "borrados"
+      ]
+     },
+     "label": "Borrados"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/camino-chacales.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.4,
+    "anchors": [
+     [
+      0.25,
+      0.9
+     ],
+     [
+      0.45,
+      0.78
+     ],
+     [
+      0.6,
+      0.72
+     ],
+     [
+      0.55,
+      0.62
+     ],
+     [
+      0.7,
+      0.66
+     ],
+     [
+      0.8,
+      0.6
+     ],
+     [
+      0.5,
+      0.88
+     ],
+     [
+      0.75,
+      0.8
+     ],
+     [
+      0.15,
+      0.96
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "procesion"
+    ]
+   },
+   "order": 6,
+   "name": "La procesión funeraria",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "procesion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "servidores sin nombre"
+      ]
+     },
+     "label": "Servidores sin nombre"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/procesion.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.4,
+    "anchors": [
+     [
+      0.5,
+      0.78
+     ],
+     [
+      0.62,
+      0.74
+     ],
+     [
+      0.72,
+      0.7
+     ],
+     [
+      0.55,
+      0.86
+     ],
+     [
+      0.82,
+      0.78
+     ],
+     [
+      0.38,
+      0.9
+     ],
+     [
+      0.68,
+      0.86
+     ],
+     [
+      0.3,
+      0.82
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "pozo"
+    ]
+   },
+   "order": 7,
+   "name": "El pozo de las siete ranuras",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "laberinto"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puerta de piedra",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "piedra"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "custodios de la corte"
+      ]
+     },
+     "label": "Custodios de la corte"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "relieve-pozo"
+      ]
+     },
+     "label": "Dos puertas en la piedra"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "fragmento-cancion"
+      ]
+     },
+     "label": "La estrofa de la puerta"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/pozo.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.5,
+      0.9
+     ],
+     [
+      0.35,
+      0.93
+     ],
+     [
+      0.65,
+      0.93
+     ],
+     [
+      0.8,
+      0.9
+     ],
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.55,
+      0.97
+     ],
+     [
+      0.7,
+      0.78
+     ],
+     [
+      0.28,
+      0.78
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "laberinto"
+    ]
+   },
+   "order": 8,
+   "name": "El Laberinto",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "laberinto"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    },
+    {
+     "label": "Puerta de piedra",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "piedra"
+      ]
+     }
+    },
+    {
+     "label": "Lamento de la Plañidera",
+     "icon": "face-sad-tear",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "planidera"
+      ]
+     }
+    },
+    {
+     "label": "Sombra que se arrodilla",
+     "icon": "ghost",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sombra"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sombras de chacal"
+      ]
+     },
+     "label": "Sombras de chacal"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "servidores sin nombre"
+      ]
+     },
+     "label": "Servidores sin nombre"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "borrados"
+      ]
+     },
+     "label": "Borrados"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "plañideras"
+      ]
+     },
+     "label": "Plañideras"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/laberinto.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.5,
+      0.7
+     ],
+     [
+      0.46,
+      0.78
+     ],
+     [
+      0.58,
+      0.8
+     ],
+     [
+      0.4,
+      0.88
+     ],
+     [
+      0.66,
+      0.9
+     ],
+     [
+      0.52,
+      0.95
+     ],
+     [
+      0.78,
+      0.93
+     ],
+     [
+      0.3,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "entrada-palacio"
+    ]
+   },
+   "order": 9,
+   "name": "El umbral de la corte",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "banquete"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puerta de piedra",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "piedra"
+      ]
+     }
+    },
+    {
+     "label": "Antorchas",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "antorchas"
+      ]
+     }
+    },
+    {
+     "label": "Sistro lejano",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sistro"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "servidores sin nombre"
+      ]
+     },
+     "label": "Servidores sin nombre"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/entrada-palacio.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.55,
+      0.78
+     ],
+     [
+      0.45,
+      0.84
+     ],
+     [
+      0.65,
+      0.84
+     ],
+     [
+      0.4,
+      0.92
+     ],
+     [
+      0.7,
+      0.92
+     ],
+     [
+      0.55,
+      0.97
+     ],
+     [
+      0.3,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "banquete"
+    ]
+   },
+   "order": 10,
+   "name": "El banquete",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "banquete"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Vasija de alabastro",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "vasija"
+      ]
+     }
+    },
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "La corte se inclina",
+     "icon": "crown",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "corte"
+      ]
+     }
+    },
+    {
+     "label": "Libación de agua",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "libacion"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "neb-sekhem"
+      ]
+     },
+     "label": "Neb-Sekhem"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "khety"
+      ]
+     },
+     "label": "Khety"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "invitacion"
+      ]
+     },
+     "label": "Una invitación a cenar"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/banquete.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.46,
+    "anchors": [
+     [
+      0.5,
+      0.68
+     ],
+     [
+      0.2,
+      0.95
+     ],
+     [
+      0.34,
+      0.96
+     ],
+     [
+      0.5,
+      0.955
+     ],
+     [
+      0.66,
+      0.96
+     ],
+     [
+      0.8,
+      0.95
+     ],
+     [
+      0.1,
+      0.88
+     ],
+     [
+      0.9,
+      0.88
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "galeria-rostros"
+    ]
+   },
+   "order": 11,
+   "name": "La galería de los rostros borrados",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "tumbas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    },
+    {
+     "label": "El testimonio permanece",
+     "icon": "feather",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pluma"
+      ]
+     }
+    },
+    {
+     "label": "Cincel sobre la piedra",
+     "icon": "hammer",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "cincel"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "merit"
+      ]
+     },
+     "label": "Merit"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "inscripcion-merit"
+      ]
+     },
+     "label": "Bajo el rostro velado"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/galeria-rostros.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.7,
+      0.68
+     ],
+     [
+      0.62,
+      0.74
+     ],
+     [
+      0.8,
+      0.76
+     ],
+     [
+      0.65,
+      0.88
+     ],
+     [
+      0.72,
+      0.86
+     ],
+     [
+      0.88,
+      0.92
+     ],
+     [
+      0.6,
+      0.97
+     ],
+     [
+      0.78,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "dormitorio-victimas"
+    ]
+   },
+   "order": 12,
+   "name": "El dormitorio de las víctimas",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "merit"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    },
+    {
+     "label": "Puerta que se cierra con llave",
+     "icon": "lock",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "cerrojo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "hori"
+      ]
+     },
+     "label": "Hori"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "paser"
+      ]
+     },
+     "label": "Paser"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tamerit"
+      ]
+     },
+     "label": "Tamerit"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "kasa"
+      ]
+     },
+     "label": "Kasa"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "beset"
+      ]
+     },
+     "label": "Beset"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "dedi"
+      ]
+     },
+     "label": "Dedi"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "borrados"
+      ]
+     },
+     "label": "Borrados"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pesadores"
+      ]
+     },
+     "label": "Pesadores"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/dormitorio-victimas.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.36,
+    "anchors": [
+     [
+      0.5,
+      0.66
+     ],
+     [
+      0.42,
+      0.74
+     ],
+     [
+      0.56,
+      0.76
+     ],
+     [
+      0.5,
+      0.86
+     ],
+     [
+      0.35,
+      0.9
+     ],
+     [
+      0.65,
+      0.9
+     ],
+     [
+      0.5,
+      0.97
+     ],
+     [
+      0.22,
+      0.97
+     ],
+     [
+      0.78,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "sala-vasijas"
+    ]
+   },
+   "order": 13,
+   "name": "La sala de las vasijas",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "pesaje"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Vasija de alabastro",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "vasija"
+      ]
+     }
+    },
+    {
+     "label": "Ruptura del sello",
+     "icon": "stamp",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sello"
+      ]
+     }
+    },
+    {
+     "label": "Puerta que se cierra con llave",
+     "icon": "lock",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "cerrojo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "custodios de la corte"
+      ]
+     },
+     "label": "Custodios de la corte"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "hori"
+      ]
+     },
+     "label": "Hori"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "paser"
+      ]
+     },
+     "label": "Paser"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tamerit"
+      ]
+     },
+     "label": "Tamerit"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "kasa"
+      ]
+     },
+     "label": "Kasa"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "beset"
+      ]
+     },
+     "label": "Beset"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "dedi"
+      ]
+     },
+     "label": "Dedi"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pesadores"
+      ]
+     },
+     "label": "Pesadores"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/sala-vasijas.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.5,
+      0.97
+     ],
+     [
+      0.35,
+      0.98
+     ],
+     [
+      0.65,
+      0.98
+     ],
+     [
+      0.2,
+      0.97
+     ],
+     [
+      0.8,
+      0.97
+     ],
+     [
+      0.1,
+      0.99
+     ],
+     [
+      0.9,
+      0.99
+     ],
+     [
+      0.43,
+      0.93
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "inscripcion-merit"
+    ]
+   },
+   "order": 14,
+   "name": "El testimonio de Merit",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "merit"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "El testimonio permanece",
+     "icon": "feather",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pluma"
+      ]
+     }
+    },
+    {
+     "label": "Antorchas",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "antorchas"
+      ]
+     }
+    },
+    {
+     "label": "Cincel sobre la piedra",
+     "icon": "hammer",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "cincel"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "merit"
+      ]
+     },
+     "label": "Merit"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "iru"
+      ]
+     },
+     "label": "Iru"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "inscripcion-merit"
+      ]
+     },
+     "label": "Bajo el rostro velado"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/inscripcion-merit.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.3,
+      0.6
+     ],
+     [
+      0.2,
+      0.66
+     ],
+     [
+      0.38,
+      0.62
+     ],
+     [
+      0.12,
+      0.7
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "merit-eco"
+    ]
+   },
+   "order": 15,
+   "name": "Merit · El eco que elige",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "merit"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "El testimonio permanece",
+     "icon": "feather",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pluma"
+      ]
+     }
+    },
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "merit"
+      ]
+     },
+     "label": "Merit"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "carta-merit"
+      ]
+     },
+     "label": "Una carta que no pide regreso"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/merit-eco.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.93
+     ],
+     [
+      0.35,
+      0.95
+     ],
+     [
+      0.1,
+      0.96
+     ],
+     [
+      0.48,
+      0.97
+     ],
+     [
+      0.25,
+      0.86
+     ],
+     [
+      0.4,
+      0.82
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "pesaje"
+    ]
+   },
+   "order": 16,
+   "name": "La Cámara del Pesaje",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "pesaje"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    },
+    {
+     "label": "Ruptura del sello",
+     "icon": "stamp",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sello"
+      ]
+     }
+    },
+    {
+     "label": "Lámpara que se apaga",
+     "icon": "fire-flame-simple",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "lampara"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "neb-sekhem"
+      ]
+     },
+     "label": "Neb-Sekhem"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "merit"
+      ]
+     },
+     "label": "Merit"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "khety"
+      ]
+     },
+     "label": "Khety"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pesadores"
+      ]
+     },
+     "label": "Pesadores"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "notas-khety"
+      ]
+     },
+     "label": "Una hoja doblada muchas veces"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/pesaje.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.42,
+      0.86
+     ],
+     [
+      0.58,
+      0.86
+     ],
+     [
+      0.35,
+      0.93
+     ],
+     [
+      0.65,
+      0.93
+     ],
+     [
+      0.5,
+      0.97
+     ],
+     [
+      0.22,
+      0.9
+     ],
+     [
+      0.78,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "neb-sekhem"
+    ]
+   },
+   "order": 17,
+   "name": "Neb-Sekhem · La invitación del rey",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "banquete"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "Antorchas",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "antorchas"
+      ]
+     }
+    },
+    {
+     "label": "La corte se inclina",
+     "icon": "crown",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "corte"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "neb-sekhem"
+      ]
+     },
+     "label": "Neb-Sekhem"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "custodios de la corte"
+      ]
+     },
+     "label": "Custodios de la corte"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/neb-sekhem.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.52,
+    "anchors": [
+     [
+      0.55,
+      0.72
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.3,
+      0.95
+     ],
+     [
+      0.7,
+      0.95
+     ],
+     [
+      0.1,
+      0.96
+     ],
+     [
+      0.9,
+      0.96
+     ],
+     [
+      0.4,
+      0.98
+     ],
+     [
+      0.6,
+      0.98
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "coronacion"
+    ]
+   },
+   "order": 18,
+   "name": "Coronación · El triunfo de la sed",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "coronacion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Ruptura del sello",
+     "icon": "stamp",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sello"
+      ]
+     }
+    },
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "Lámpara que se apaga",
+     "icon": "fire-flame-simple",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "lampara"
+      ]
+     }
+    },
+    {
+     "label": "La corte se inclina",
+     "icon": "crown",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "corte"
+      ]
+     }
+    },
+    {
+     "label": "Sistro lejano",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sistro"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "neb-sekhem"
+      ]
+     },
+     "label": "Neb-Sekhem"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "khety"
+      ]
+     },
+     "label": "Khety"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "custodios de la corte"
+      ]
+     },
+     "label": "Custodios de la corte"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "borrados"
+      ]
+     },
+     "label": "Borrados"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "plañideras"
+      ]
+     },
+     "label": "Plañideras"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pesadores"
+      ]
+     },
+     "label": "Pesadores"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/coronacion.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.52,
+    "anchors": [
+     [
+      0.5,
+      0.9
+     ],
+     [
+      0.3,
+      0.92
+     ],
+     [
+      0.7,
+      0.92
+     ],
+     [
+      0.15,
+      0.95
+     ],
+     [
+      0.85,
+      0.95
+     ],
+     [
+      0.42,
+      0.98
+     ],
+     [
+      0.6,
+      0.98
+     ],
+     [
+      0.5,
+      0.8
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "amanecer"
+    ]
+   },
+   "order": 19,
+   "name": "El último amanecer",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "amanecer"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "henut"
+      ]
+     },
+     "label": "Henut"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "hori"
+      ]
+     },
+     "label": "Hori"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "nefru"
+      ]
+     },
+     "label": "Nefru"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "panehsy"
+      ]
+     },
+     "label": "Panehsy"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/amanecer.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.55,
+      0.66
+     ],
+     [
+      0.45,
+      0.74
+     ],
+     [
+      0.62,
+      0.72
+     ],
+     [
+      0.35,
+      0.84
+     ],
+     [
+      0.7,
+      0.84
+     ],
+     [
+      0.5,
+      0.92
+     ],
+     [
+      0.25,
+      0.93
+     ],
+     [
+      0.8,
+      0.93
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "corte"
+    ]
+   },
+   "order": 20,
+   "name": "La Corte · Plano de orientación",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "banquete"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puerta de piedra",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "piedra"
+      ]
+     }
+    },
+    {
+     "label": "Antorchas",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "antorchas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "servidores sin nombre"
+      ]
+     },
+     "label": "Servidores sin nombre"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/corte.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.55,
+      0.78
+     ],
+     [
+      0.45,
+      0.84
+     ],
+     [
+      0.65,
+      0.84
+     ],
+     [
+      0.4,
+      0.92
+     ],
+     [
+      0.7,
+      0.92
+     ],
+     [
+      0.55,
+      0.97
+     ],
+     [
+      0.3,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "map-muhar"
+    ]
+   },
+   "order": 21,
+   "name": "Muhar · Plano de rutas",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "muhar"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "panehsy"
+      ]
+     },
+     "label": "Panehsy"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "nefru"
+      ]
+     },
+     "label": "Nefru"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tia"
+      ]
+     },
+     "label": "Tia"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/map-muhar.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.6,
+      0.76
+     ],
+     [
+      0.7,
+      0.82
+     ],
+     [
+      0.55,
+      0.86
+     ],
+     [
+      0.8,
+      0.9
+     ],
+     [
+      0.45,
+      0.93
+     ],
+     [
+      0.92,
+      0.95
+     ],
+     [
+      0.65,
+      0.96
+     ],
+     [
+      0.3,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "map-pozo"
+    ]
+   },
+   "order": 22,
+   "name": "Pozo · Plano de las siete ranuras",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "laberinto"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puerta de piedra",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "piedra"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "custodios de la corte"
+      ]
+     },
+     "label": "Custodios de la corte"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "relieve-pozo"
+      ]
+     },
+     "label": "Dos puertas en la piedra"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/map-pozo.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.5,
+      0.9
+     ],
+     [
+      0.35,
+      0.93
+     ],
+     [
+      0.65,
+      0.93
+     ],
+     [
+      0.8,
+      0.9
+     ],
+     [
+      0.2,
+      0.9
+     ],
+     [
+      0.55,
+      0.97
+     ],
+     [
+      0.7,
+      0.78
+     ],
+     [
+      0.28,
+      0.78
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "lamina-funeral"
+    ]
+   },
+   "order": 23,
+   "name": "Lámina · El funeral imposible",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "procesion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "panehsy"
+      ]
+     },
+     "label": "Panehsy"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "henut"
+      ]
+     },
+     "label": "Henut"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tia"
+      ]
+     },
+     "label": "Tia"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "serekh"
+      ]
+     },
+     "label": "Serekh"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-funeral.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.6,
+    "anchors": [
+     [
+      0.64,
+      0.9
+     ],
+     [
+      0.78,
+      0.94
+     ],
+     [
+      0.52,
+      0.95
+     ],
+     [
+      0.88,
+      0.9
+     ],
+     [
+      0.22,
+      0.82
+     ],
+     [
+      0.3,
+      0.93
+     ],
+     [
+      0.17,
+      0.9
+     ],
+     [
+      0.68,
+      0.98
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "lamina-procesion"
+    ]
+   },
+   "order": 24,
+   "name": "Lámina · El descenso a la corte",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "procesion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la tumba",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "servidores sin nombre"
+      ]
+     },
+     "label": "Servidores sin nombre"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-procesion.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.4,
+    "anchors": [
+     [
+      0.5,
+      0.78
+     ],
+     [
+      0.62,
+      0.74
+     ],
+     [
+      0.72,
+      0.7
+     ],
+     [
+      0.55,
+      0.86
+     ],
+     [
+      0.82,
+      0.78
+     ],
+     [
+      0.38,
+      0.9
+     ],
+     [
+      0.68,
+      0.86
+     ],
+     [
+      0.3,
+      0.82
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "lamina-nombres"
+    ]
+   },
+   "order": 25,
+   "name": "Lámina · Los nombres cautivos",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "pesaje"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Vasija de alabastro",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "vasija"
+      ]
+     }
+    },
+    {
+     "label": "Ruptura del sello",
+     "icon": "stamp",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sello"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "custodios de la corte"
+      ]
+     },
+     "label": "Custodios de la corte"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "hori"
+      ]
+     },
+     "label": "Hori"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "paser"
+      ]
+     },
+     "label": "Paser"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "tamerit"
+      ]
+     },
+     "label": "Tamerit"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "kasa"
+      ]
+     },
+     "label": "Kasa"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "beset"
+      ]
+     },
+     "label": "Beset"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "dedi"
+      ]
+     },
+     "label": "Dedi"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-nombres.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.5,
+      0.97
+     ],
+     [
+      0.35,
+      0.98
+     ],
+     [
+      0.65,
+      0.98
+     ],
+     [
+      0.2,
+      0.97
+     ],
+     [
+      0.8,
+      0.97
+     ],
+     [
+      0.1,
+      0.99
+     ],
+     [
+      0.9,
+      0.99
+     ],
+     [
+      0.43,
+      0.93
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "lamina-corazon"
+    ]
+   },
+   "order": 26,
+   "name": "Lámina · El corazón y la balanza",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "pesaje"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    },
+    {
+     "label": "Ruptura del sello",
+     "icon": "stamp",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "sello"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "neb-sekhem"
+      ]
+     },
+     "label": "Neb-Sekhem"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "merit"
+      ]
+     },
+     "label": "Merit"
+    },
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "khety"
+      ]
+     },
+     "label": "Khety"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-corazon.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.42,
+      0.86
+     ],
+     [
+      0.58,
+      0.86
+     ],
+     [
+      0.35,
+      0.93
+     ],
+     [
+      0.65,
+      0.93
+     ],
+     [
+      0.5,
+      0.97
+     ],
+     [
+      0.22,
+      0.9
+     ],
+     [
+      0.78,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "lamina-merit"
+    ]
+   },
+   "order": 27,
+   "name": "Lámina · La negativa de Merit",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "merit"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "El testimonio permanece",
+     "icon": "feather",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "pluma"
+      ]
+     }
+    },
+    {
+     "label": "Agua en la cámara",
+     "icon": "water",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "agua"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "merit"
+      ]
+     },
+     "label": "Merit"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "carta-merit"
+      ]
+     },
+     "label": "Una carta que no pide regreso"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-merit.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.5,
+    "anchors": [
+     [
+      0.2,
+      0.93
+     ],
+     [
+      0.35,
+      0.95
+     ],
+     [
+      0.1,
+      0.96
+     ],
+     [
+      0.48,
+      0.97
+     ],
+     [
+      0.25,
+      0.86
+     ],
+     [
+      0.4,
+      0.82
+     ]
+    ]
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "lamina-khety"
+    ]
+   },
+   "order": 28,
+   "name": "Lámina · La falsa promesa de Khety",
+   "reading": {
+    "sceneFlag": [
+     "mr-trono-de-la-sed",
+     "direction"
+    ]
+   },
+   "music": {
+    "flag": [
+     "mr-trono-de-la-sed",
+     "slug",
+     "procesion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campana funeraria",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "campana"
+      ]
+     }
+    },
+    {
+     "label": "Vasija de alabastro",
+     "icon": "wine-bottle",
+     "sound": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "vasija"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "khety"
+      ]
+     },
+     "label": "Khety"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "flag": [
+       "mr-trono-de-la-sed",
+       "slug",
+       "notas-khety"
+      ]
+     },
+     "label": "Una hoja doblada muchas veces"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-khety.webp",
+   "stage": {
+    "method": "manual",
+    "mode": "horizon",
+    "eye": 0.45,
+    "anchors": [
+     [
+      0.3,
+      0.9
+     ],
+     [
+      0.5,
+      0.93
+     ],
+     [
+      0.15,
+      0.95
+     ],
+     [
+      0.65,
+      0.9
+     ],
+     [
+      0.4,
+      0.97
+     ],
+     [
+      0.8,
+      0.95
+     ]
+    ]
+   }
+  }
+ ]
+}

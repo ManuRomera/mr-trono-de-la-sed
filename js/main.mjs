@@ -1,6 +1,6 @@
 /** MR · El Trono de la Sed. Narrative tools around the official Mist Engine. */
 import { MODULE_ID as MOD, escapeHTML as esc, normalizeMemories, nativeStatuses,
-  initialCampaign, normalizeCampaign, discardUpdates } from './state.mjs';
+  initialCampaign, normalizeCampaign, discardUpdates, PARTS } from './state.mjs';
 import {createPrivateKey, encryptCampaign, decryptCampaign, makeCampaignBackup, parseCampaignBackup} from './private-store.mjs';
 
 import {registerPresentation} from './presentation.mjs';
@@ -8,7 +8,8 @@ import {upgradeArtwork} from './art-upgrade.mjs';
 import {upgradeEditorial} from './editorial-upgrade.mjs';
 import {upgradeDirection} from './direction-upgrade.mjs';
 import {registerHitos,setupHitos} from './hitos.mjs';
-import {registerDirector,setupDirector,openSceneGuide,dispatchDirector} from './director.mjs';
+import {registrarPrimerPlano} from './primer-plano.mjs';
+import {registerDirector,setupDirector,openSceneGuide,dispatchDirector,direccion} from './director.mjs';
 
 const PACK = `${MOD}.aventura`;
 const { ApplicationV2, DialogV2 } = foundry.applications.api;
@@ -241,6 +242,7 @@ export async function importAdventure() {
     // Use the Adventure workflow so folder ordering and references remain native.
     await adventure.import({dialog: false});
     await game.settings.set(MOD, 'imported', true);
+    await ponerPortada();
     await upgradeArtwork();
     await upgradeDirection();
     await upgradeEditorial();
@@ -314,7 +316,7 @@ class BookBase extends ApplicationV2 {
     if (action === 'activateScene') {
       if (!game.user.isGM) return;
       const scene = game.scenes.get(target.dataset.id);
-      if (scene) await scene.activate();
+      if (scene) { const api = direccion(); await (api ? api.dispatch('activate', scene.id) : scene.activate()); }
     }
     if (action === 'show') {
       if (!game.user.isGM) return;
@@ -356,16 +358,16 @@ class BookGM extends BookBase {
     if (campaignLocked || !campaignCache) return this.header(t('BookOfDead'),t('NarratorOnly')) + backupForm({locked:true});
     const state = campaign();
     let body = '';
-    if (this.page === 'home') body = `<div class="mr-grid"><section class="mr-paper"><h2>${esc(t('Campaign'))}</h2>${this.stateForm(state)}</section><section class="mr-paper"><h2>${esc(t('Sessions'))}</h2>${this.documentList('journal', docs('journal').filter(doc => /sesión|sesion|guía|guia|desenlace|epílogo/i.test(doc.name)))}<h3>${esc(t('Installation'))}</h3>${button('import', t('ImportTitle'))}<p class="mr-help">${esc(t('ImportHelp'))}</p></section></div>`;
-    if (this.page === 'altar') body = `<form data-campaign><h2>${esc(t('Altar'))}</h2><p>${esc(t('AltarHelp'))}</p><div class="mr-altar">${state.vessels.map((v, i) => `<section class="mr-vessel" data-state="${v.state}"><img class="mr-vessel-art" src="modules/mr-trono-de-la-sed/assets/objects/vasija-${['hori','paser','tamerit','kasa','beset','dedi','septima'][i]}.webp" alt="" loading="lazy"><h3>${esc(v.name)}</h3>${i === 6 ? field('vessel6name', t('SeventhName'), v.name) : ''}${select(`vessel${i}state`, t('Situation'), v.state, ['captive','freed','lost','empty'])}${field(`vessel${i}notes`, t('VictimNotes'), v.notes, true)}</section>`).join('')}</div>${this.saveButtons('saveAltar')}</form>`;
-    if (this.page === 'heroes') body = `<div class="mr-grid">${heroActors().map(actor => `<section class="mr-paper"><h2>${esc(actor.name)}</h2>${button('document', t('OfficialSheet'), `data-collection="actors" data-id="${actor.id}"`)} ${button('memories', t('BookOfMemories'), `data-actor="${actor.id}"`)}${this.statusList(actor)}</section>`).join('')}</div><section class="mr-paper"><h2>${esc(t('Challenges'))}</h2>${this.documentList('actors', docs('actors').filter(actor => !heroActors().includes(actor)))}</section>`;
+    if (this.page === 'home') body = `<div class="mr-grid"><section class="mr-paper"><h2>${esc(t('Campaign'))}</h2>${this.stateForm(state)}</section><section class="mr-paper"><h2>${esc(t('Sessions'))}</h2>${this.documentList('journal', ['direccion','sesion1','sesion2','sesion3','visitas','finales','consulta'].map(slug => docs('journal').find(doc => doc.getFlag(MOD, 'slug') === slug)).filter(Boolean))}<h3>${esc(t('Installation'))}</h3>${button('import', t('ImportTitle'))}<p class="mr-help">${esc(t('ImportHelp'))}</p></section></div>`;
+    if (this.page === 'altar') body = `<form data-campaign><h2>${esc(t('Altar'))}</h2><p>${esc(t('AltarHelp'))}</p><div class="mr-altar">${state.vessels.map((v, i) => `<section class="mr-vessel" data-state="${v.state}"><img class="mr-vessel-art" src="modules/mr-trono-de-la-sed/assets/objects/vasija-${['hori','paser','tamerit','kasa','beset','dedi','septima'][i]}.webp" alt="" loading="lazy"><h3>${esc(v.name)}</h3>${i === 6 ? field('vessel6name', t('SeventhName'), v.name) : ''}${select(`vessel${i}state`, t('Situation'), v.state, ['captive','freed','lost','empty'])}${field(`vessel${i}where`, t('VictimWhere'), v.where)}${field(`vessel${i}vesselAt`, t('VesselWhere'), v.vesselAt)}${field(`vessel${i}company`, t('VictimCompany'), v.company)}${field(`vessel${i}notes`, t('VictimNotes'), v.notes, true)}</section>`).join('')}</div>${this.saveButtons('saveAltar')}</form>`;
+    if (this.page === 'heroes') body = `<div class="mr-grid">${heroActors().map(actor => `<section class="mr-paper"><h2>${esc(actor.name)}</h2><p>${button('toggleInPlay', t(actor.getFlag(MOD, 'benched') ? 'Benched' : 'InPlay'), `data-id="${actor.id}" aria-pressed="${!actor.getFlag(MOD, 'benched')}" title="${esc(t('InPlayHelp'))}"`)}</p>${button('document', t('OfficialSheet'), `data-collection="actors" data-id="${actor.id}"`)} ${button('memories', t('BookOfMemories'), `data-actor="${actor.id}"`)}${this.statusList(actor)}</section>`).join('')}</div><section class="mr-paper"><h2>${esc(t('Challenges'))}</h2>${this.documentList('actors', docs('actors').filter(actor => !heroActors().includes(actor)))}</section>`;
     if (this.page === 'documents') body = `<div class="mr-grid"><section class="mr-paper"><h2>${esc(t('Scenes'))}</h2>${this.documentList('scenes')}<h2>${esc(t('Sound'))}</h2>${docs('playlists').map(p => button('playlist', `${t(p.playing ? 'Stop' : 'Play')}: ${p.name}`, `data-id="${p.id}"`)).join('') || empty()}</section><section class="mr-paper"><h2>${esc(t('Journals'))}</h2>${this.documentList('journal')}<h2>${esc(t('ObjectsTechniques'))}</h2>${this.documentList('items')}</section></div>`;
     if (this.page === 'neb') body = `<div class="mr-grid"><section class="mr-paper"><h2>${esc(t('NebPanel'))}</h2>${this.documentList('actors', docs('actors').filter(doc => /Neb.Sekhem|Khety|Merit|Serekh/.test(doc.name)))}${this.documentList('journal', docs('journal').filter(doc => /Neb.Sekhem|banquete|verdad|secreto|Merit|desenlace/i.test(doc.name)))}<p class="mr-help">${esc(t('NebPanelHelp'))}</p></section><section class="mr-paper"><form data-campaign>${field('nebNotes', t('Tentations'), state.nebNotes, true)}${this.saveButtons('saveNeb')}</form></section></div>`;
     if (this.page === 'guide') body = this.guide() + backupForm();
     return this.header(t('BookOfDead'), t('NarratorOnly')) + this.navigation([['home','Campaign'],['altar','Altar'],['heroes','Heroes'],['documents','Documents'],['neb','NebPanel'],['guide','Guide']]) + body + this.live();
   }
   stateForm(state) {
-    return `<form data-campaign>${select('session', t('Session'), state.session, ['1','2','3','epilogue'])}<div class="mr-grid">${select('ritual', t('Ritual'), state.ritual, ['preparation','seventh','coronation','stopped'])}${select('meritSeal', t('MeritSeal'), state.meritSeal, ['intact','threatened','broken','renewed'])}${select('priestSeal', t('PriestSeal'), state.priestSeal, ['intact','threatened','broken','renewed'])}${select('heart', t('Heart'), state.heart, ['protected','exposed','destroyed','taken'])}</div>${field('threats', t('ActiveThreats'), state.threats, true)}${field('clues', t('DiscoveredClues'), state.clues, true)}${field('notes', t('NarratorNotes'), state.notes, true)}${this.saveButtons('saveState')}</form>`;
+    return `<form data-campaign>${select('part', t('Part'), state.part, PARTS)}<div class="mr-grid">${select('ritual', t('Ritual'), state.ritual, ['preparation','seventh','coronation','stopped'])}${select('meritSeal', t('MeritSeal'), state.meritSeal, ['intact','threatened','broken','renewed'])}${select('priestSeal', t('PriestSeal'), state.priestSeal, ['intact','threatened','broken','renewed'])}${select('heart', t('Heart'), state.heart, ['protected','exposed','destroyed','taken'])}</div>${field('threats', t('ActiveThreats'), state.threats, true)}${field('clues', t('DiscoveredClues'), state.clues, true)}${field('jornadas', t('Jornadas'), state.jornadas, true, t('JornadasHelp'))}${field('notes', t('NarratorNotes'), state.notes, true)}${this.saveButtons('saveState')}</form>`;
   }
   saveButtons(action) {
     return `<div class="mr-actions">${button(action, t('Save'), activeNarrator() ? '' : 'disabled')}${button('discard', t('Discard'))}</div>${!activeNarrator() ? `<p>${esc(t('ActiveGMOnly'))}</p>` : ''}`;
@@ -379,11 +381,12 @@ class BookGM extends BookBase {
   }
   async action(action, target) {
     if (!game.user.isGM) return;
+    if (action === 'toggleInPlay') { const actor = game.actors.get(target.dataset.id); if (actor) await actor.setFlag(MOD, 'benched', !actor.getFlag(MOD, 'benched')); return this.render({force:true}); }
     if (['saveState','saveAltar','saveNeb'].includes(action)) {
       const data = new FormData(target.closest('form'));
       const state = campaign();
-      if (action === 'saveState') for (const key of ['session','ritual','meritSeal','priestSeal','heart','threats','clues','notes']) state[key] = data.get(key);
-      if (action === 'saveAltar') state.vessels = state.vessels.map((v,i) => ({name: i === 6 ? data.get('vessel6name') : v.name, state: data.get(`vessel${i}state`), notes: data.get(`vessel${i}notes`)}));
+      if (action === 'saveState') for (const key of ['part','ritual','meritSeal','priestSeal','heart','threats','clues','jornadas','notes']) state[key] = data.get(key);
+      if (action === 'saveAltar') state.vessels = state.vessels.map((v,i) => ({name: i === 6 ? data.get('vessel6name') : v.name, state: data.get(`vessel${i}state`), notes: data.get(`vessel${i}notes`), where: data.get(`vessel${i}where`), vesselAt: data.get(`vessel${i}vesselAt`), company: data.get(`vessel${i}company`)}));
       if (action === 'saveNeb') state.nebNotes = data.get('nebNotes');
       await saveCampaign(state); this.dirty = false; this.message = t('Saved'); return this.render({force:true});
     }
@@ -526,6 +529,7 @@ Hooks.once('init', () => {
   game.settings.register(MOD, 'registryId', {scope:'world', config:false, type:String, default:''});
   game.settings.register(MOD, 'offered', {scope:'client', config:false, type:Boolean, default:false});
   game.settings.register(MOD, 'positions', {scope:'client', config:false, type:Object, default:{}});
+  game.settings.register(MOD,'piel',{name:'MRTRONO.Skin',hint:'MRTRONO.SkinHelp',scope:'client',config:true,type:Boolean,default:true,onChange:v=>document.body.classList.toggle('mr-trono-piel',v)});
   game.settings.register(MOD, 'animations', {name:'MRTRONO.Animations', hint:'MRTRONO.AnimationsHelp', scope:'client', config:true, type:Boolean, default:false, onChange: () => refreshBooks()});
   game.settings.registerMenu(MOD, 'gmBook', {name:'MRTRONO.BookOfDead', label:'MRTRONO.Open', hint:'MRTRONO.NarratorOnly', icon:'fa-solid fa-book-skull', type:BookGM, restricted:true});
   game.settings.registerMenu(MOD, 'tutorials', {name:'MRTRONO.Tutorials', label:'MRTRONO.Open', hint:'MRTRONO.TutorialsHelp', icon:'fa-solid fa-graduation-cap', type:TutorialMenu, restricted:false});
@@ -548,6 +552,8 @@ Hooks.on('updateJournalEntry', async document => {
 Hooks.once('ready', async () => {
   game.modules.get(MOD).api = Object.freeze({openGMBook, openMemories, importAdventure, startTutorial,openSceneGuide,dispatchDirector});
   if (game.system.id !== 'mist-engine-fvtt') { ui.notifications.error(t('WrongSystem')); return; }
+  globalThis.document?.body?.classList.toggle('mr-trono-piel',game.settings.get(MOD,'piel'));
+  if (game.user.isGM && game.settings.get(MOD,'imported')) await ponerPortada();
   await upgradeArtwork();
   if (globalThis.Scene) {
     try {await upgradeDirection();await upgradeEditorial();}
@@ -563,4 +569,24 @@ Hooks.once('ready', async () => {
   } else if (game.user.isGM && game.settings.get(MOD,'imported')) await ensureRegistry();
 });
 
-Hooks.once('init',()=>{registerPresentation();registerDirector();registerHitos();});
+/** Portada y descripción del mundo, solo si el mundo no tiene ya las suyas (pantalla de unirse). */
+async function ponerPortada(){
+  const cambios={};
+  // El mundo nuevo hereda el fondo del sistema: eso también se sustituye; una portada elegida por el Narrador, no.
+  if(!game.world.background||game.world.background===game.system.background)cambios.background=`modules/${MOD}/assets/portada-mundo.webp`;
+  if(!game.world.description?.trim())cambios.description=t('WorldDescription');
+  if(!Object.keys(cambios).length)return;
+  try{await foundry.utils.fetchJsonWithTimeout(foundry.utils.getRoute('setup'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'editWorld',id:game.world.id,...cambios})});}
+  catch(e){console.warn(`${MOD} | portada del mundo`,e);}
+}
+Hooks.once('init',()=>{registerPresentation();registerDirector();registerHitos();registrarPrimerPlano();});
+// MR- Dirección: si está activa, el Trono le entrega su paquete (escenas, música, efectos por escena, reparto, ayudas y perspectiva)
+// y deja de pintar su propia barra. Sin ella, la barra del Trono sigue funcionando igual.
+let direccionRegistrada=false;
+async function registrarDireccion(api){
+  if(direccionRegistrada||!api?.registerPack)return;
+  try{api.registerPack(await (await fetch(`modules/${MOD}/content/direccion-es.json`)).json());direccionRegistrada=true;}
+  catch(e){console.error(`${MOD} | no se pudo registrar el paquete de MR- Dirección`,e);}
+}
+Hooks.on('mrDireccion.ready',registrarDireccion);
+Hooks.once('ready',()=>{const d=game.modules.get('mr-direccion');if(d?.active&&d.api)registrarDireccion(d.api);});

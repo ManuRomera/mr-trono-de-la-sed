@@ -24,4 +24,9 @@ export async function upgradeDirection(){
   if(Object.keys(p).length>1)patches.push(p);
  }
  if(patches.length)await Scene.updateDocuments(patches);
+ // Baldosas nuevas de la 2.0 (marca MR animada y primeros planos) en mundos importados antes: solo las que falten, por id.
+ for(const s of game.scenes.contents){const t=targets.get(s.id);if(!t||s.getFlag(MOD,'source')!==MOD)continue;
+  const faltan=(t.tiles??[]).filter(x=>(x.flags?.[MOD]?.marca||x.flags?.[MOD]?.primerPlano!==undefined)&&!s.tiles.has(x._id));
+  if(faltan.length)await s.createEmbeddedDocuments('Tile',faltan,{keepId:true});
+ }
 }

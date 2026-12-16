@@ -24,4 +24,25 @@ Las piezas instrumentales son de Kevin MacLeod (incompetech.com), bajo Creative 
 - **Esperanza**: «Eternal Hope» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
 - **Latido del corazón**: «Heart of the Beast» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20the%20Beast.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
 
-Los efectos son síntesis originales del Proyecto MR, sin voces ni muestras externas. Licencia CC BY-NC-SA 4.0.
+## Efectos y ambientes
+
+Grabaciones de [Freesound](https://freesound.org) con licencia [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (dominio público). Recortadas, con fundidos, normalizadas y codificadas en Ogg Opus; los ambientes, en bucle sin costura.
+
+- **Viento sobre la arena**: «Desert sand - Dune atmosphere» — Vrymaa ([freesound.org/s/825860](https://freesound.org/s/825860/)), CC0 1.0.
+- **Antorchas**: «torch ambience loop» — LordStirling ([freesound.org/s/483692](https://freesound.org/s/483692/)), CC0 1.0.
+- **Agua en la cámara**: «Ambiance_Atmosphere_Cave_Loop_Stereo.ogg» — Nox_Sound ([freesound.org/s/553080](https://freesound.org/s/553080/)), CC0 1.0.
+- **Puerta de piedra**: «Heavy stone door opens 2» — PostProdDog ([freesound.org/s/578491](https://freesound.org/s/578491/)), CC0 1.0.
+- **Campana funeraria**: «funeral bell-cloche funèbre.wav» — aoristos ([freesound.org/s/329324](https://freesound.org/s/329324/)), CC0 1.0.
+- **Vasija de alabastro**: «Amphora - Hitting jar & wooden lid» — Vrymaa ([freesound.org/s/770042](https://freesound.org/s/770042/)), CC0 1.0.
+- **Latido del corazón cautivo**: «SLOW HEARTBEAT» — daandraait ([freesound.org/s/249716](https://freesound.org/s/249716/)), CC0 1.0.
+- **Ruptura del sello**: «STONE BREAKING» — jsabcyan ([freesound.org/s/884959](https://freesound.org/s/884959/)), CC0 1.0.
+- **El testimonio permanece**: «Shine Chime» — Qvantor ([freesound.org/s/879797](https://freesound.org/s/879797/)), CC0 1.0.
+- **Lamento de la Plañidera**: «Ghost Woman 1» — ParadiseCheeseburger ([freesound.org/s/884111](https://freesound.org/s/884111/)), CC0 1.0.
+- **Cincel sobre la piedra**: «Stone or Brick Chisel Writing» — black_trillium ([freesound.org/s/718918](https://freesound.org/s/718918/)), CC0 1.0.
+- **Puerta que se cierra con llave**: «Unlocking - Locking Door and Keys Rattling.wav» — nickrandomsounds ([freesound.org/s/615287](https://freesound.org/s/615287/)), CC0 1.0.
+- **Lámpara que se apaga**: «Candle blow.wav» — JacobEmanuelMadrid ([freesound.org/s/656818](https://freesound.org/s/656818/)), CC0 1.0.
+- **Libación de agua**: «R23-22-Water Poured from Bottle.wav» — craigsmith ([freesound.org/s/482857](https://freesound.org/s/482857/)), CC0 1.0.
+- **Sistro lejano**: «sistrum.wav» — memexikon ([freesound.org/s/699](https://freesound.org/s/699/)), CC0 1.0.
+- **La corte se inclina**: «Generic Interior Walla» — brunoboselli ([freesound.org/s/757318](https://freesound.org/s/757318/)), CC0 1.0.
+- **Sombra que se arrodilla**: «Spectral Ghost Whisper Breeze Whoosh» — brktkrgll ([freesound.org/s/856169](https://freesound.org/s/856169/)), CC0 1.0.
+- **Pasos en la tumba**: «Footsteps stone floor» — HenKonen ([freesound.org/s/757207](https://freesound.org/s/757207/)), CC0 1.0.

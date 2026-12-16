@@ -12,7 +12,7 @@ Se han utilizado herramientas de IA para redacción, programación e ilustració
 
 La música es de Kevin MacLeod (incompetech.com), con licencia Creative Commons Attribution 4.0. Los nueve temas conservan su licencia propia. Se han recortado, adaptado a bucle y normalizado. El detalle de títulos, fuentes y cambios figura en AUDIO-CREDITS.md y en el diario Créditos · Música y sonido. No son composiciones originales del Proyecto MR.
 
-Los diez efectos y ambientes son síntesis originales del Proyecto MR, sin voces ni muestras externas. La reproducción utiliza las listas nativas de Foundry VTT; no requiere servicios de audio externos.
+Los 18 efectos y ambientes son grabaciones de Freesound con licencia CC0 1.0 (dominio público); autor y ficha de cada una en AUDIO-CREDITS.md. La reproducción utiliza las listas nativas de Foundry VTT; no requiere servicios de audio externos.
 
 ## Tipografía
 

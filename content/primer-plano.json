@@ -1,0 +1,108 @@
+{
+ "banquete": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/banquete-1.webp",
+   "x": 0.16822916666666668,
+   "y": 0.5972222222222222,
+   "w": 0.7338541666666667,
+   "h": 0.2657407407407407,
+   "base": 0.86
+  }
+ ],
+ "casa-nefru": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-nefru-1.webp",
+   "x": 0.15833333333333333,
+   "y": 0.5564814814814815,
+   "w": 0.4635416666666667,
+   "h": 0.26666666666666666,
+   "base": 0.82
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-nefru-2.webp",
+   "x": 0.11458333333333333,
+   "y": 0.7564814814814815,
+   "w": 0.5296875,
+   "h": 0.24259259259259258,
+   "base": 1.0
+  }
+ ],
+ "casa-panehsy": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-panehsy-1.webp",
+   "x": 0.0005208333333333333,
+   "y": 0.5435185185185185,
+   "w": 0.48125,
+   "h": 0.387037037037037,
+   "base": 0.97
+  }
+ ],
+ "dormitorio-victimas": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-1.webp",
+   "x": 0.0005208333333333333,
+   "y": 0.49722222222222223,
+   "w": 0.2713541666666667,
+   "h": 0.2657407407407407,
+   "base": 0.76
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-2.webp",
+   "x": 0.6677083333333333,
+   "y": 0.49722222222222223,
+   "w": 0.33177083333333335,
+   "h": 0.2962962962962963,
+   "base": 0.79
+  }
+ ],
+ "funeral": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1.webp",
+   "x": 0.5484375,
+   "y": 0.5972222222222222,
+   "w": 0.4234375,
+   "h": 0.2462962962962963,
+   "base": 0.84
+  }
+ ],
+ "inscripcion-merit": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/inscripcion-merit-1.webp",
+   "x": 0.22604166666666667,
+   "y": 0.562962962962963,
+   "w": 0.6260416666666667,
+   "h": 0.4361111111111111,
+   "base": 1.0
+  }
+ ],
+ "merit-eco": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/merit-eco-1.webp",
+   "x": 0.6182291666666667,
+   "y": 0.5685185185185185,
+   "w": 0.38125,
+   "h": 0.4305555555555556,
+   "base": 1.0
+  }
+ ],
+ "sala-vasijas": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-1.webp",
+   "x": 0.0005208333333333333,
+   "y": 0.3972222222222222,
+   "w": 0.9989583333333333,
+   "h": 0.4759259259259259,
+   "base": 0.87
+  }
+ ],
+ "taller-tia": [
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-1.webp",
+   "x": 0.23802083333333332,
+   "y": 0.5351851851851852,
+   "w": 0.515625,
+   "h": 0.20833333333333334,
+   "base": 0.74
+  }
+ ]
+}

@@ -38,9 +38,9 @@ Elige uno por escena y déjalo aparecer sin explicarlo. Un símbolo bien colocad
 | **Ibis y halcón** | Tapas de vasija | Tot, el que escribe, y Horus, el que ve; Tamerit y Dedi llevan sus tapas porque escriben y miran. |
 | **Cobra** | Corona con una serpiente alzada | La realeza que muerde. La corona de Neb la lleva siempre vuelta hacia quien habla. |
 | **Disco solar alado** | Sobre las puertas del palacio | El dios del que Neb se cree heredero; el cielo de estrellas caídas es su burla. |
-| **Lámpara de aceite** | Siete en el altar | El reloj de la corte (ver capítulo 1). Cada una que se apaga acerca la coronación. |
+| **Lámpara de aceite** | Siete en el altar | Seis llevan la marca de un cautivo y se encienden cuando recupera su nombre; la séptima no tiene marca (capítulo 1). |
 | **Loto** | Flor azul sobre agua | Nacimiento y sed saciada; aparece en el dormitorio de las víctimas, sola, como una promesa. |
-| **Agua** | Cuenco, jarra, libación | La ofrenda más pequeña y la más poderosa; el arma de los vivos contra la sed. |
+| **Agua** | Cuenco, jarra, libación | La ofrenda más pequeña y la más poderosa; el arma de los vivos contra la sed y la forma más sencilla de cuidar a alguien. |
 
 ### Las vasijas no son canopes… pero casi
 Los antiguos guardaban los órganos de un muerto en cuatro vasijas con tapa de animal: los hijos de Horus. Las siete vasijas de Neb-Sekhem las imitan y las **deforman**: en lugar de órganos guardan **nombres**, y tienen siete tapas porque las de Muhar eran cuatro y Neb añadió tres. Usa esa referencia cuando un héroe con buen ojo examine una: «Os resulta familiar. Tiene la forma de un recipiente funerario, y eso no es un consuelo».

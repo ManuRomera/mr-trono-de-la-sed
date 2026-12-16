@@ -139,7 +139,7 @@ section.mr-box p,section.mr-npc p,section.mr-doc p{margin:0 0 6px;color:#2a2630}
 #mr-trono-hitos b{color:#caa66b;font-weight:700}
 #mr-trono-hitos i{position:absolute;left:0;bottom:0;height:3px;width:var(--p);background:linear-gradient(90deg,#9a3f58,#caa66b)}
 #mr-trono-hitos:hover,#mr-trono-hitos:focus-visible{border-color:#caa66b;outline:2px solid #f0d28f;outline-offset:2px}
-#mr-trono-hitos-panel{position:fixed;left:16px;bottom:154px;z-index:61;width:310px;padding:14px 16px;color:#f4e9d2;background:rgba(27,23,34,.97);border:1px solid rgba(202,166,107,.55);border-radius:12px;box-shadow:0 14px 30px #000c}
+#mr-trono-hitos-panel{position:fixed;left:16px;bottom:154px;z-index:66;width:310px;padding:14px 16px;color:#f4e9d2;background:rgba(27,23,34,.97);border:1px solid rgba(202,166,107,.55);border-radius:12px;box-shadow:0 14px 30px #000c}
 #mr-trono-hitos-panel[hidden]{display:none}
 #mr-trono-hitos-panel h3{margin:0 0 4px;font:700 13px Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:#caa66b;border:0}
 #mr-trono-hitos-panel .mr-hitos-help{margin:0 0 10px;font-size:11.5px;color:#cdbf9f;line-height:1.4}
@@ -207,3 +207,19 @@ section.mr-box p,section.mr-npc p,section.mr-doc p{margin:0 0 6px;color:#2a2630}
 .mr-scene-preview{position:fixed;z-index:200;width:260px;pointer-events:none;padding:6px;border-radius:14px;background:rgba(24,20,32,.78);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid rgba(255,255,255,.3);box-shadow:0 14px 34px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.4);color:#f4e9d2;font:600 12px/1.3 var(--font-primary,sans-serif)}
 .mr-scene-preview img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:9px}
 .mr-scene-preview span{display:block;padding:6px 4px 2px;text-align:center}
+
+/* Piel del Trono (ajuste de cliente «Piel del Trono», activo por defecto): fichas y tiradas de Legend in the Mist en lapislázuli, oro
+   viejo y rojo de sello. Solo marco, cabecera, pestañas, botones y tarjetas de chat: las cartas de tema del sistema son imágenes y no
+   se tocan, así que nada pierde contraste. Tema oscuro de Foundry = noche de la necrópolis; tema claro = papiro. */
+body.mr-trono-piel { --trono-lapis:#1f3a68; --trono-oro:#caa66b; --trono-sello:#8f2a2e; --trono-noche:#15131c; --trono-papiro:#efe2c2; }
+body.mr-trono-piel .application.mist-engine.sheet { border:1px solid color-mix(in srgb,var(--trono-oro) 55%,transparent); box-shadow:0 0 0 1px #0008,0 10px 34px #000a; }
+body.mr-trono-piel .application.mist-engine.sheet > .window-header { background:linear-gradient(90deg,var(--trono-noche),color-mix(in srgb,var(--trono-lapis) 70%,var(--trono-noche)) 55%,var(--trono-noche)); border-bottom:1px solid color-mix(in srgb,var(--trono-oro) 60%,transparent); }
+body.mr-trono-piel .application.mist-engine.sheet > .window-header .window-title { color:var(--trono-oro); font-family:Georgia,'Times New Roman',serif; letter-spacing:.06em; }
+body.mr-trono-piel .mist-engine.sheet nav.sheet-tabs { background:linear-gradient(180deg,color-mix(in srgb,var(--trono-lapis) 55%,transparent),#0009); border-top:1px solid color-mix(in srgb,var(--trono-oro) 45%,transparent); border-bottom:1px solid color-mix(in srgb,var(--trono-oro) 45%,transparent); }
+body.mr-trono-piel .mist-engine.sheet nav.sheet-tabs a.active { color:var(--trono-oro); text-shadow:0 0 8px color-mix(in srgb,var(--trono-oro) 40%,transparent); box-shadow:inset 0 -2px 0 var(--trono-oro); }
+body.mr-trono-piel .mist-engine.sheet .roll-button { background:linear-gradient(180deg,#a2363c,var(--trono-sello)); border:1px solid color-mix(in srgb,var(--trono-oro) 70%,transparent); color:#fbf3df; }
+body.mr-trono-piel .mist-engine.sheet .roll-button:hover { background:linear-gradient(180deg,#2c4d86,var(--trono-lapis)); box-shadow:0 0 8px color-mix(in srgb,var(--trono-oro) 45%,transparent); }
+body.mr-trono-piel .chat-message:has(.roll-card) { background:linear-gradient(180deg,#221d2a,var(--trono-noche)); border:1px solid color-mix(in srgb,var(--trono-oro) 50%,transparent); border-left:3px solid var(--trono-sello); color:#eadfc6; }
+body.mr-trono-piel .chat-message:has(.roll-card) .card-title, body.mr-trono-piel .chat-message:has(.roll-card) .heading { color:var(--trono-oro); font-family:Georgia,'Times New Roman',serif; }
+body.mr-trono-piel.theme-light .chat-message:has(.roll-card) { background:linear-gradient(180deg,#f6ecd4,var(--trono-papiro)); color:#2a2118; border-left-color:var(--trono-lapis); }
+body.mr-trono-piel.theme-light .chat-message:has(.roll-card) .card-title, body.mr-trono-piel.theme-light .chat-message:has(.roll-card) .heading { color:var(--trono-sello); }

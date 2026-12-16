@@ -17,6 +17,21 @@ export function audioVolume(level,quiet){const n=Number(level);return Math.min(1
 export function missingCast(existing,actors){const ids=new Set(existing.map(t=>t.actorId));return actors.filter(a=>!ids.has(a.id));}
 function enqueue(fn){tail=tail.catch(()=>{}).then(fn);return tail;}
 function warn(key){ui.notifications.warn(label(key));}
+/** MR- Dirección, si está activa: entonces ella lleva la barra y el audio (paquete content/direccion-es.json) y el Trono le pasa las órdenes. */
+export function direccion(){const m=game.modules?.get('mr-direccion');return m?.active&&m.api?.dispatch?m.api:null;}
+/** Traduce una orden del Trono (guías de escena, enlaces @Trono) a MR- Dirección. null = la resuelve el propio Trono. */
+export function toDireccion(action,arg,{sceneId,cueIndex=-1,global=false}={}){
+ const id=sceneId??'';
+ switch(action){
+  case 'activate':case 'music':case 'quiet':return id?[action,id]:null;
+  case 'stop':case 'stop-effects':return [action,''];
+  case 'level':return [action,arg];
+  case 'motif':{const [m]=arg.split('~');return ['motif',`${m}~${id}`];}
+  case 'ambient':{const [,key]=arg.split('~');return id?['ambient',`${id}~${key}`]:null;}
+  case 'effect':return global?['effect',`g~${arg}`]:cueIndex>=0&&id?['effect',`${id}~${cueIndex}`]:null;
+  default:return null;
+ }
+}
 function mix(){return game.settings.get(MOD,'sceneMix')??{level:.3,quiet:false};}
 function subject(){return owned(canvas?.scene)?canvas.scene:sceneFor(bar?.querySelector('select')?.value);}
 export async function openSceneGuide(slug){
@@ -73,6 +88,15 @@ export async function dispatchDirector(action,arg=''){
  if(action==='book'){game.modules.get(MOD).api.openGMBook();return true;}
  if(action==='view'){await sceneFor(arg)?.view();return true;}
  const valid=['activate','music','quiet','stop','stop-effects','effect','heroes','token','level','presentation','resize','resize-selected','ambient','motif'];if(!valid.includes(action))return false;
+ const api=direccion();
+ if(api){
+  const slug=['activate','music','quiet'].includes(action)?arg:action==='ambient'||action==='motif'?arg.split('~')[action==='motif'?1:0]:null;
+  const scene=slug?sceneFor(slug):owned(canvas?.scene)?canvas.scene:null;
+  const cues=action==='effect'?(api.sceneConfig?.(scene)?.cues??[]):[];
+  const cueIndex=cues.findIndex(c=>c.sound?.flag?.[2]===arg),global=action==='effect'&&(api.globalSettings?.().effects??[]).some(e=>e.id===arg);
+  const order=toDireccion(action,arg,{sceneId:scene?.id,cueIndex,global});
+  if(order)return api.dispatch(...order);
+ }
  return enqueue(async()=>{
   if(!activeGM())return false;
   if(action==='presentation'){const [key,value]=arg.split('~');await setPresentation(key,key==='tokenPixels'?Number(value):value==='true');}
@@ -86,7 +110,7 @@ export async function dispatchDirector(action,arg=''){
   if(action==='stop')await stopAudio();
   if(action==='stop-effects')await playlistFor('sfx')?.stopAll();
   if(action==='effect')await effect(arg);
-  if(action==='heroes')await placeActors(sceneFor(arg),game.actors.filter(a=>owned(a)&&a.type==='litm-character'));
+  if(action==='heroes')await placeActors(sceneFor(arg),game.actors.filter(a=>owned(a)&&a.type==='litm-character'&&!a.getFlag(MOD,'benched')));
   if(action==='token'){const [slug,person]=arg.split('~');const a=game.actors.find(a=>owned(a)&&a.getFlag(MOD,'slug')===person);if(a)await placeActors(sceneFor(slug),[a]);}
   refreshDirector();return true;
  });
@@ -125,7 +149,7 @@ function enableDrag(){
  window.addEventListener('resize',applyBarPosition);
 }
 function renderDirector(){
- if(!game.user.isGM||!game.settings.get(MOD,'directorVisible')){bar?.remove();bar=null;return;}
+ if(!game.user.isGM||!game.settings.get(MOD,'directorVisible')||direccion()){bar?.remove();bar=null;return;}
  const scenes=game.scenes.filter(owned);if(!scenes.length){bar?.remove();bar=null;return;}
  const selected=subject()??scenes[0];const slug=selected.getFlag(MOD,'slug');const d=direction(selected);if(!d)return;
  if(!bar){bar=document.createElement('aside');bar.id='mr-trono-director';bar.setAttribute('aria-label',label('Title'));bar.setAttribute('role','region');document.body.append(bar);
@@ -162,7 +186,7 @@ export function setupDirector(){
  refreshDirector();
  for(const h of ['mrTronoPresentationChanged','canvasReady','updateScene','createScene','deleteScene','updatePlaylist','updatePlaylistSound','createPlaylist'])Hooks.on(h,refreshDirector);
  // Sincroniza el volumen de lectura también cuando la reproducción empieza por enlace nativo de escena.
- Hooks.on('updateScene',(scene,changes)=>{const linked=typeof scene.playlist==='string'?scene.playlist:scene.playlist?.id;if(changes.active&&owned(scene)&&activeGM()&&linked===playlistFor('music')?.id)dispatchDirector('music',scene.getFlag(MOD,'slug')).catch(reportError);});
+ Hooks.on('updateScene',(scene,changes)=>{const linked=typeof scene.playlist==='string'?scene.playlist:scene.playlist?.id;if(changes.active&&owned(scene)&&activeGM()&&!direccion()&&linked===playlistFor('music')?.id)dispatchDirector('music',scene.getFlag(MOD,'slug')).catch(reportError);});
 }
 export function registerDirector(){
  game.settings.register(MOD,'directorVisible',{name:'MRTRONO.Director.Visible',hint:'MRTRONO.Director.VisibleHelp',scope:'client',config:true,type:Boolean,default:true,onChange:refreshDirector});

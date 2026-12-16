@@ -42,6 +42,8 @@ for a in actors:
   a['img']=prefix+'assets/'+visual+'.webp'
 for c in story['chapters']:
  pages=[];md.append('# '+c['title'])
+ # 2.0: la entrada del capítulo también llega a Foundry, antes de las secciones (ids de sección intactos).
+ if c.get('intro'):pages.append({'_id':uid('edition-2.0/'+c['id']+'/intro'),'name':c['title'],'type':'text','sort':-100000,'title':{'show':True,'level':1},'text':{'format':1,'content':c['intro']}});md.extend([re.sub('<[^>]+>','',c['intro']),''])
  for i,s in enumerate(c['sections']):
   body=s['body'];pages.append({'_id':uid('edition-1.1/'+c['id']+'/'+str(i)),'name':s['title'],'type':'text','sort':i*100000,'title':{'show':True,'level':1},'text':{'format':1,'content':body}})
   md.extend(['## '+s['title'],re.sub('<[^>]+>','',body),''])
@@ -85,6 +87,26 @@ for scene in scenes:scene['folder']=folder_id('maps' if scene['flags'][mod]['slu
 macro['folder']=folder_id('tools')
 import runpy
 playlists=runpy.run_path(str(root/'tools/director-content.py'))['add_direction'](root,uid,flags,prefix,actors,items,story,journals,scenes,folders)
+# Marca MR animada: brillo mr-marca.webm justo encima del monograma de esquina (marca común), por encima de todo.
+import sys as _sys;_sys.path.insert(0,'/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca')
+from marca import caja_animada
+for sc in scenes:
+ x,y,w,h=caja_animada(sc['width'],sc['height'])
+ sc.setdefault('tiles',[]).append({'_id':uid('marca/'+sc['_id']),'texture':{'src':prefix+'assets/brand/mr-marca.webm'},'x':x,'y':y,'width':w,'height':h,'elevation':1000,'sort':1000,'locked':True,'alpha':1,
+  'video':{'loop':True,'autoplay':True,'volume':0},'occlusion':{'mode':0,'alpha':0},'restrictions':{'light':False,'weather':False},'flags':{mod:{'marca':True}}})
+# Primeros planos (tools/profundidad.py): cada objeto recortado es una baldosa a elevación base×100; js/primer-plano.mjs da a cada
+# ficha la elevación de sus pies, así quien está detrás de la mesa queda tapado y quien está delante, encima.
+pp=json.loads((root/'content/primer-plano.json').read_text())
+for sc in scenes:
+ slug=sc['flags'][mod]['slug']
+ for n,o in enumerate(pp.get(slug,[])):
+  sc['tiles'].append({'_id':uid(f'primer-plano/{slug}/{n}'),'texture':{'src':o['src']},'x':round(o['x']*sc['width']),'y':round(o['y']*sc['height']),
+   'width':round(o['w']*sc['width']),'height':round(o['h']*sc['height']),'elevation':o['base']*100,'sort':10+n,'locked':True,'alpha':1,
+   'occlusion':{'mode':0,'alpha':0},'restrictions':{'light':False,'weather':False},'flags':{mod:{'primerPlano':o['base']}}})
+# Ningún actor sin imagen de ficha: los desafíos y el tema compartido usan su emblema.
+for a in actors:
+ tok=a.setdefault('prototypeToken',{}).setdefault('texture',{})
+ if not tok.get('src') or tok['src'].startswith('icons/'):tok['src']=a['img']
 adv={'_id':uid('adventure/trono'),'img':prefix+'assets/emblems/portada.webp','name':'MR · El Trono de la Sed — La Corte del Rey sin Nombre','description':'<p>Aventura completa con dirección de escenas, lecturas enlazadas y audio instrumental. La importación añade documentos ausentes y conserva los existentes.</p>','actors':actors,'items':items,'journal':journals,'scenes':scenes,'macros':[macro],'folders':folders,'playlists':playlists,'tables':[],'cards':[],'flags':flags('aventura')}
 (root/'_data').mkdir(exist_ok=True);(root/'_data/aventura.json').write_text(json.dumps([adv],ensure_ascii=False,indent=2));(root/'docs/manuscrito.md').write_text('\n\n'.join(md))
 print(json.dumps({'actors':len(actors),'items':len(items),'journals':len(journals),'scenes':len(scenes),'words':len(' '.join(md).split())}))

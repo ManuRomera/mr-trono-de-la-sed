@@ -476,326 +476,417 @@
   {
     "distributed": "assets/audio/sfx/agua.ogg",
     "format": "ogg",
-    "bytes": 340360,
-    "sha256": "80f51654b23b2e92cc75216ae9f619c7df53d4d3279a58077ab2931de85cd95d",
+    "bytes": 883031,
+    "sha256": "2c562d1afc8278b3bdb3a94e62ec0d5aa366e250c4993d9ea750aebbb96ecf8c",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/agua.ogg",
-    "seconds": 22.0065,
+    "seconds": 54.0065,
     "slug": "agua",
     "name": "Agua en la cámara",
     "kind": "sfx",
     "repeat": true,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "Nox_Sound",
+    "license": "CC0 1.0",
+    "title": "Ambiance_Atmosphere_Cave_Loop_Stereo.ogg",
+    "source": "https://freesound.org/s/553080/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus; bucle con fundido circular de 3 s."
   },
   {
     "distributed": "assets/audio/sfx/antorchas.ogg",
     "format": "ogg",
-    "bytes": 192508,
-    "sha256": "752b06db8752e55012c8c3308094ab950d77b65a495a6d21c5380dcc3a9d8d39",
+    "bytes": 1051739,
+    "sha256": "6539544961af54493da5893db97cca789b3833268ec871f1e891660275ca68b6",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/antorchas.ogg",
-    "seconds": 30.0065,
+    "seconds": 87.0065,
     "slug": "antorchas",
     "name": "Antorchas",
     "kind": "sfx",
     "repeat": true,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "LordStirling",
+    "license": "CC0 1.0",
+    "title": "torch ambience loop",
+    "source": "https://freesound.org/s/483692/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus; bucle con fundido circular de 3 s."
   },
   {
     "distributed": "assets/audio/sfx/campana.ogg",
     "format": "ogg",
-    "bytes": 100933,
-    "sha256": "7940d76c714eebfe53e2206b5879763b79d2dd632f876dcb6a178bbe00b6311f",
+    "bytes": 337710,
+    "sha256": "730f35bff5775e1f2dbe8a600cd5141d03698627c9e571c2f48518a34c93a7d4",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/campana.ogg",
-    "seconds": 7.0065,
+    "seconds": 20.0065,
     "slug": "campana",
     "name": "Campana funeraria",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "aoristos",
+    "license": "CC0 1.0",
+    "title": "funeral bell-cloche funèbre.wav",
+    "source": "https://freesound.org/s/329324/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/cerrojo.ogg",
     "format": "ogg",
-    "bytes": 58353,
-    "sha256": "6d4a1d2e4a54cb3412f392c20450c85d967d6cfcd15c35cc8301b6e094054771",
+    "bytes": 107163,
+    "sha256": "7d393b3c3064283061bc16c8e3c24752b597f178fa85a66f1c661ee045e66146",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/cerrojo.ogg",
-    "seconds": 4.0065,
+    "seconds": 6.0065,
     "slug": "cerrojo",
     "name": "Puerta que se cierra con llave",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "nickrandomsounds",
+    "license": "CC0 1.0",
+    "title": "Unlocking - Locking Door and Keys Rattling.wav",
+    "source": "https://freesound.org/s/615287/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/cincel.ogg",
     "format": "ogg",
-    "bytes": 59319,
-    "sha256": "c9dfcfbafe2172ca6f4fec02daf1ceed3cecb70abf28eeb8375785138958fbc4",
+    "bytes": 140986,
+    "sha256": "64fb1e83d099cbcfbe22b11238bc4691dde12111f1a0055332c5ee0370f42f0c",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/cincel.ogg",
-    "seconds": 5.0065,
+    "seconds": 10.0065,
     "slug": "cincel",
     "name": "Cincel sobre la piedra",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "black_trillium",
+    "license": "CC0 1.0",
+    "title": "Stone or Brick Chisel Writing",
+    "source": "https://freesound.org/s/718918/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/corazon.ogg",
     "format": "ogg",
-    "bytes": 70901,
-    "sha256": "e9b72cc6ce817c7262903730dcd69ec2594dc0d0bcaa36568b68b71e8b3a422d",
+    "bytes": 135980,
+    "sha256": "9c265015ac69db329278bc30be7509fbefb03955d6b40693672df77b4b3f333f",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/corazon.ogg",
-    "seconds": 6.0065,
+    "seconds": 14.6065,
     "slug": "corazon",
     "name": "Latido del corazón cautivo",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "daandraait",
+    "license": "CC0 1.0",
+    "title": "SLOW HEARTBEAT",
+    "source": "https://freesound.org/s/249716/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/corte.ogg",
     "format": "ogg",
-    "bytes": 87987,
-    "sha256": "d637c3952bc4c165dac56e1972c97373de71044092bddc03a8fb82e1b72f40b2",
+    "bytes": 112847,
+    "sha256": "1d9671ee880111805c136b408e3167eb2bcaaf96f7bc2389ec681eda228b8d72",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/corte.ogg",
-    "seconds": 8.0065,
+    "seconds": 9.0065,
     "slug": "corte",
     "name": "La corte se inclina",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "brunoboselli",
+    "license": "CC0 1.0",
+    "title": "Generic Interior Walla",
+    "source": "https://freesound.org/s/757318/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/lampara.ogg",
     "format": "ogg",
-    "bytes": 20170,
-    "sha256": "68ee92375dcd389869c8547d12bbaa51bd089aa24fe6eabb1d8fe58385ce582b",
+    "bytes": 35987,
+    "sha256": "d858df53013688b1728a8f34ec652d07cd7b6b2e1cb03801f10c44cb36187952",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/lampara.ogg",
-    "seconds": 3.0065,
+    "seconds": 3.5065,
     "slug": "lampara",
     "name": "Lámpara que se apaga",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "JacobEmanuelMadrid",
+    "license": "CC0 1.0",
+    "title": "Candle blow.wav",
+    "source": "https://freesound.org/s/656818/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/libacion.ogg",
     "format": "ogg",
-    "bytes": 201283,
-    "sha256": "a03721c35c98020054ae8a68e4af6ecaac33c78e127fbc9e682a104bf221b939",
+    "bytes": 102686,
+    "sha256": "801c2009cfcfcebdef5056ad7b16c585f837d2c6d694bb9dce9a1eefb37ddad2",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/libacion.ogg",
-    "seconds": 10.0065,
+    "seconds": 9.0065,
     "slug": "libacion",
     "name": "Libación de agua",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "craigsmith",
+    "license": "CC0 1.0",
+    "title": "R23-22-Water Poured from Bottle.wav",
+    "source": "https://freesound.org/s/482857/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/pasos.ogg",
     "format": "ogg",
-    "bytes": 56500,
-    "sha256": "7ff8bf9b525e0887b2f284c5a7ba08a09357c4da447114936d553cf90245da39",
+    "bytes": 61267,
+    "sha256": "cdc5b68ae59e24c8bb007862de046371df0b80b13cf9cc0bdb24dbbd4d265f2e",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/pasos.ogg",
-    "seconds": 6.0065,
+    "seconds": 4.2065,
     "slug": "pasos",
     "name": "Pasos en la tumba",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "HenKonen",
+    "license": "CC0 1.0",
+    "title": "Footsteps stone floor",
+    "source": "https://freesound.org/s/757207/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/piedra.ogg",
     "format": "ogg",
-    "bytes": 53870,
-    "sha256": "958e26bb7f102b882d5460f5d27ca5d807e17081d80b8ffb1d72d7a28e3e3ee6",
+    "bytes": 236256,
+    "sha256": "8f3abfcd990f390f050af8bc4d213769f33924e43abdd2afd5028689de0c4ebc",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/piedra.ogg",
-    "seconds": 5.0065,
+    "seconds": 14.0065,
     "slug": "piedra",
     "name": "Puerta de piedra",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "PostProdDog",
+    "license": "CC0 1.0",
+    "title": "Heavy stone door opens 2",
+    "source": "https://freesound.org/s/578491/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/planidera.ogg",
     "format": "ogg",
-    "bytes": 78811,
-    "sha256": "9fafd77847bd17d11e0cef0ad3a3c7cd5f350491112623f079aa98f58159c6cd",
+    "bytes": 91217,
+    "sha256": "abc3b04d0eedb121c6f5b3d5d4a3833a822a8ff88b672e0981e53e992715d7fd",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/planidera.ogg",
-    "seconds": 6.0065,
+    "seconds": 5.6065,
     "slug": "planidera",
     "name": "Lamento de la Plañidera",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "ParadiseCheeseburger",
+    "license": "CC0 1.0",
+    "title": "Ghost Woman 1",
+    "source": "https://freesound.org/s/884111/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/pluma.ogg",
     "format": "ogg",
-    "bytes": 48707,
-    "sha256": "a93bed23d55512eee78c75b87a49feeca305c9d0a3c9c4977f0b89a3b13b8123",
+    "bytes": 43221,
+    "sha256": "45a89eca99d3adeb4790a7472ac9aabd9cfd7a7f1eef0cd2d601a65a20afc199",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/pluma.ogg",
-    "seconds": 4.0065,
+    "seconds": 2.3738,
     "slug": "pluma",
     "name": "El testimonio permanece",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "Qvantor",
+    "license": "CC0 1.0",
+    "title": "Shine Chime",
+    "source": "https://freesound.org/s/879797/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/sello.ogg",
     "format": "ogg",
-    "bytes": 47597,
-    "sha256": "f48392c8293dd7ded1874fdf3c4d27aa2985797f4b73eae257dcc8027a62821e",
+    "bytes": 115956,
+    "sha256": "655b4d551c1951b67c005a9e1794764a2ec6dcedf07650fda1dccf0b2f6647fe",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/sello.ogg",
-    "seconds": 5.0065,
+    "seconds": 8.0065,
     "slug": "sello",
     "name": "Ruptura del sello",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "jsabcyan",
+    "license": "CC0 1.0",
+    "title": "STONE BREAKING",
+    "source": "https://freesound.org/s/884959/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/sistro.ogg",
     "format": "ogg",
-    "bytes": 32003,
-    "sha256": "0acfed620e3a06220e19e7a172e9b6a00cd540a7a3445c22d0124318026cdd4d",
+    "bytes": 12494,
+    "sha256": "edc9edec837bfa5798c5cd8c36e8c0769c6ecf0d108380dbff22c8f8f3be92ff",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/sistro.ogg",
-    "seconds": 3.0065,
+    "seconds": 0.5982,
     "slug": "sistro",
     "name": "Sistro lejano",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "memexikon",
+    "license": "CC0 1.0",
+    "title": "sistrum.wav",
+    "source": "https://freesound.org/s/699/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/sombra.ogg",
     "format": "ogg",
-    "bytes": 84532,
-    "sha256": "658092a3d3222270c279dd8a3400e88b5059cae13e7ce2d1ce04853516638981",
+    "bytes": 47839,
+    "sha256": "45878634970b26f374ed53970283a4f2f367d5dc2cb69c010aad29b345a63092",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/sombra.ogg",
-    "seconds": 8.0065,
+    "seconds": 3.0065,
     "slug": "sombra",
     "name": "Sombra que se arrodilla",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "brktkrgll",
+    "license": "CC0 1.0",
+    "title": "Spectral Ghost Whisper Breeze Whoosh",
+    "source": "https://freesound.org/s/856169/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/vasija.ogg",
     "format": "ogg",
-    "bytes": 55826,
-    "sha256": "9323852440c6267a377d22b2a0f2ab72aeec6932b061fe88b558935804ee5e30",
+    "bytes": 114428,
+    "sha256": "0eec905e4baa0744675f6a261012b3f1f854a53893e148a42a3f0b4ce647b355",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/vasija.ogg",
-    "seconds": 3.0065,
+    "seconds": 7.0065,
     "slug": "vasija",
     "name": "Vasija de alabastro",
     "kind": "sfx",
     "repeat": false,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "Vrymaa",
+    "license": "CC0 1.0",
+    "title": "Amphora - Hitting jar & wooden lid",
+    "source": "https://freesound.org/s/770042/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus."
   },
   {
     "distributed": "assets/audio/sfx/viento.ogg",
     "format": "ogg",
-    "bytes": 324676,
-    "sha256": "c6cf068304b2d2a822b03c338b8adb3976e47cb92fcb0d7b874ee44a8709acae",
+    "bytes": 956483,
+    "sha256": "cf77976ac3f64f4878a0bc52865da7ac455c6112804266346bed101bff5b2cca",
     "documents": [
       "playlists:MR · Efectos y ambientes"
     ],
     "path": "assets/audio/sfx/viento.ogg",
-    "seconds": 30.0065,
+    "seconds": 87.0065,
     "slug": "viento",
     "name": "Viento sobre la arena",
     "kind": "sfx",
     "repeat": true,
-    "author": "Proyecto MR · Manuel Romera",
-    "license": "CC BY-NC-SA 4.0",
-    "method": "Diseño sonoro sintetizado, sin voces ni muestras externas."
+    "author": "Vrymaa",
+    "license": "CC0 1.0",
+    "title": "Desert sand - Dune atmosphere",
+    "source": "https://freesound.org/s/825860/",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Recorte, fundidos, normalización y codificación Ogg Opus; bucle con fundido circular de 3 s."
+  },
+  {
+    "distributed": "assets/brand/mr-marca.webm",
+    "format": "webm",
+    "bytes": 31036,
+    "sha256": "211304286184d88dad588705b0b97f46ea1f76bd8e9a774716f87d2cd6776130",
+    "documents": [
+      "scenes:Casa de Nefru",
+      "scenes:Casa de Panehsy",
+      "scenes:Coronación · El triunfo de la sed",
+      "scenes:El Laberinto",
+      "scenes:El banquete",
+      "scenes:El camino de los chacales",
+      "scenes:El dormitorio de las víctimas",
+      "scenes:El funeral imposible",
+      "scenes:El pozo de las siete ranuras",
+      "scenes:El testimonio de Merit",
+      "scenes:El umbral de la corte",
+      "scenes:El último amanecer",
+      "scenes:La Corte · Plano de orientación",
+      "scenes:La Cámara del Pesaje",
+      "scenes:La galería de los rostros borrados",
+      "scenes:La procesión funeraria",
+      "scenes:La sala de las vasijas",
+      "scenes:Lámina · El corazón y la balanza",
+      "scenes:Lámina · El descenso a la corte",
+      "scenes:Lámina · El funeral imposible",
+      "scenes:Lámina · La falsa promesa de Khety",
+      "scenes:Lámina · La negativa de Merit",
+      "scenes:Lámina · Los nombres cautivos",
+      "scenes:Merit · El eco que elige",
+      "scenes:Muhar al anochecer",
+      "scenes:Muhar · Plano de rutas",
+      "scenes:Neb-Sekhem · La invitación del rey",
+      "scenes:Pozo · Plano de las siete ranuras",
+      "scenes:Taller de Tia"
+    ]
   },
   {
     "distributed": "assets/characters/iru-portrait.webp",
@@ -1415,8 +1506,8 @@
   {
     "distributed": "assets/maps/corte-piedra.webp",
     "format": "webp",
-    "bytes": 863050,
-    "sha256": "e37c7258c3040ce559d3443e8b360a0c72f312a80dc214a297396871465f65ac",
+    "bytes": 862974,
+    "sha256": "5671f37d78119431c94b61d1b919ecc7b5c1277c1478b7af9973e4d66e176484",
     "documents": [
       "Mapa grabado incrustado: corte"
     ],
@@ -1431,8 +1522,8 @@
   {
     "distributed": "assets/maps/corte.svg",
     "format": "svg",
-    "bytes": 1150926,
-    "sha256": "943256c49fc46163161b262b4921a143e49aa0a23c7bd179526fca21902f6e6f",
+    "bytes": 1150822,
+    "sha256": "f6b310cec6d5e002fbbd8be3b1c69e871e6841d92774462af91627d879c2343b",
     "documents": [
       "scenes:La Corte · Plano de orientación"
     ],
@@ -1443,8 +1534,8 @@
   {
     "distributed": "assets/maps/muhar-piedra.webp",
     "format": "webp",
-    "bytes": 785204,
-    "sha256": "e3399f60a60713a0311ade1a4a1f4067954cd9cac6587d6d81d20e526c909068",
+    "bytes": 785172,
+    "sha256": "2a23c338c73bf5009418fce0a33665a5a679fad427e1dae6a36087ac6d2801aa",
     "documents": [
       "Mapa grabado incrustado: muhar"
     ],
@@ -1459,8 +1550,8 @@
   {
     "distributed": "assets/maps/muhar.svg",
     "format": "svg",
-    "bytes": 1047130,
-    "sha256": "b3b019f49bfea28aa60a7506abd2a813ed382e5c9caf7885ed2af86b678333e3",
+    "bytes": 1047086,
+    "sha256": "aa00698a55a4f7aad787375ad86d23820b11a9931b7bbc0c6037985b76227b29",
     "documents": [
       "scenes:Muhar · Plano de rutas"
     ],
@@ -1471,8 +1562,8 @@
   {
     "distributed": "assets/maps/pozo-piedra.webp",
     "format": "webp",
-    "bytes": 856526,
-    "sha256": "79b8c0ee600876cbe0cbb7426fcfe51ee21a27413f45b903a6f60c21cc330021",
+    "bytes": 856578,
+    "sha256": "8099d012fca7054bacc2e0a1739466866643d7e5f443a698dad30d898208a408",
     "documents": [
       "Mapa grabado incrustado: pozo"
     ],
@@ -1487,8 +1578,8 @@
   {
     "distributed": "assets/maps/pozo.svg",
     "format": "svg",
-    "bytes": 1142226,
-    "sha256": "1282deda5fa03481b3f53bc821b8987267243a401990e9981c2b633f12fa0317",
+    "bytes": 1142294,
+    "sha256": "69f1924d9bc4db1a5ea2a03387b966d0aaade5bdbd093b9731c69a691c001e6a",
     "documents": [
       "scenes:Pozo · Plano de las siete ranuras"
     ],
@@ -2602,10 +2693,152 @@
     "use": "Objeto de juego"
   },
   {
+    "distributed": "assets/portada-mundo.webp",
+    "format": "webp",
+    "bytes": 496520,
+    "sha256": "c86eb4d11f687aa21b28b9cb747027dd582e35df5c0f7199d6822a2510202310",
+    "documents": [],
+    "width": 1920,
+    "height": 1080,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/banquete-1.webp",
+    "format": "webp",
+    "bytes": 91164,
+    "sha256": "1a1cc2e36ba96e5bd2ce699a37602d1885214cc4e27d808877db4df987f75914",
+    "documents": [
+      "scenes:El banquete"
+    ],
+    "width": 1409,
+    "height": 287,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-nefru-1.webp",
+    "format": "webp",
+    "bytes": 64822,
+    "sha256": "58a30efb78b572716ef230716db32c3e6a1aac12121e2dc0f0f62d508a3e43b2",
+    "documents": [
+      "scenes:Casa de Nefru"
+    ],
+    "width": 890,
+    "height": 288,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-nefru-2.webp",
+    "format": "webp",
+    "bytes": 66760,
+    "sha256": "3f013306ae3ae5856b38fb689e0c89b1c084561052d42084a35ce026819816a5",
+    "documents": [
+      "scenes:Casa de Nefru"
+    ],
+    "width": 1017,
+    "height": 262,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-panehsy-1.webp",
+    "format": "webp",
+    "bytes": 64556,
+    "sha256": "823fa014d58db4811ad0c970d6e3504083d23f77f0a118e8dcd536b16b00ef29",
+    "documents": [
+      "scenes:Casa de Panehsy"
+    ],
+    "width": 924,
+    "height": 418,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/dormitorio-victimas-1.webp",
+    "format": "webp",
+    "bytes": 32050,
+    "sha256": "55a303bf5b29379dfa1af991d4dce47b8a0c22db5c354eb2857d1e3a271ef19c",
+    "documents": [
+      "scenes:El dormitorio de las víctimas"
+    ],
+    "width": 521,
+    "height": 287,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/dormitorio-victimas-2.webp",
+    "format": "webp",
+    "bytes": 48700,
+    "sha256": "9b3312c70922a6d0753fff85b31d06f10aea894f4271c42cb8d7dacdda57caa1",
+    "documents": [
+      "scenes:El dormitorio de las víctimas"
+    ],
+    "width": 637,
+    "height": 320,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1.webp",
+    "format": "webp",
+    "bytes": 64916,
+    "sha256": "600f80d9731c5dedd95fec333a1fead6c80cd83b6d74e5344381462dcafc7ac3",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 813,
+    "height": 266,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/inscripcion-merit-1.webp",
+    "format": "webp",
+    "bytes": 121574,
+    "sha256": "1307d6aab3fd1a56adb3c57e956a3118434eb2c44fb1b6f16aae69e0c50ad160",
+    "documents": [
+      "scenes:El testimonio de Merit"
+    ],
+    "width": 1202,
+    "height": 471,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/merit-eco-1.webp",
+    "format": "webp",
+    "bytes": 98808,
+    "sha256": "fcc723a68784fecbf7ef81d77ead57087e293ef1ea8aac2fb41e40da8f7212fd",
+    "documents": [
+      "scenes:Merit · El eco que elige"
+    ],
+    "width": 732,
+    "height": 465,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-1.webp",
+    "format": "webp",
+    "bytes": 290588,
+    "sha256": "6c986ba0991b0f75e22b262d0caf435d7fc1e3593922a68c5e4203bda63cd4dd",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 1918,
+    "height": 514,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-1.webp",
+    "format": "webp",
+    "bytes": 47396,
+    "sha256": "cf1b088c29a47582e0afc0f9d352cb3000cd6d41b40477cec969b031182f63c4",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 990,
+    "height": 225,
+    "source": null
+  },
+  {
     "distributed": "assets/scenes/amanecer.webp",
     "format": "webp",
-    "bytes": 577508,
-    "sha256": "bf867cc9482636baaa4623d707b26070d0bcea8abca47b4ecfa76fdc5ee957ef",
+    "bytes": 577492,
+    "sha256": "3ffbe270764876a121f410482abfe5f08c30ff899a74a93bd742f26556b38c80",
     "documents": [
       "scenes:El último amanecer"
     ],
@@ -2620,8 +2853,8 @@
   {
     "distributed": "assets/scenes/banquete.webp",
     "format": "webp",
-    "bytes": 543240,
-    "sha256": "70062aeeb1005684d462306b9597d65d22be0a633caca8d8c56c61008e87a083",
+    "bytes": 543042,
+    "sha256": "5342aac40aa11b8f221df8ff169f9a85f85e87cdc916d7648bab0382c5304b43",
     "documents": [
       "scenes:El banquete"
     ],
@@ -2636,8 +2869,8 @@
   {
     "distributed": "assets/scenes/camino-chacales.webp",
     "format": "webp",
-    "bytes": 582346,
-    "sha256": "6e2fb4717a2f6e2ae69ded7c0a867fbc3b101e424494ca12cfb5c29811bf751e",
+    "bytes": 582232,
+    "sha256": "ca087d6fb82fa515cad878a8fd41d2dc4b537b50a4f438281d7439cb9aaeb8f1",
     "documents": [
       "scenes:El camino de los chacales"
     ],
@@ -2652,8 +2885,8 @@
   {
     "distributed": "assets/scenes/casa-nefru.webp",
     "format": "webp",
-    "bytes": 660446,
-    "sha256": "698e57b417a9c016e0785ed744e3922aaa750c756759f00af767f7896afe3894",
+    "bytes": 660266,
+    "sha256": "e3b95f25f9edd2396224b0d321f97bad7521752120ed6987bce2b73ab16760e0",
     "documents": [
       "scenes:Casa de Nefru"
     ],
@@ -2668,8 +2901,8 @@
   {
     "distributed": "assets/scenes/casa-panehsy.webp",
     "format": "webp",
-    "bytes": 502570,
-    "sha256": "c9887c6dd3b202f41e572521734278cac0f79a59ea326432fd3f431a605ad7fc",
+    "bytes": 502500,
+    "sha256": "5ed00d739d610268b6809ea006435d49e8614dad2ad8bd363e27f429ef8db949",
     "documents": [
       "scenes:Casa de Panehsy"
     ],
@@ -2684,8 +2917,8 @@
   {
     "distributed": "assets/scenes/coronacion.webp",
     "format": "webp",
-    "bytes": 644636,
-    "sha256": "0347927be9d7e9eeeb91bd11cf6b4b4dd40c2ac8d612bfa4e7105154ff1311d7",
+    "bytes": 644498,
+    "sha256": "ce47d98326e1705adbe37285a1da55ff5ae5d76dcc2f8fee6653a54354fb013e",
     "documents": [
       "scenes:Coronación · El triunfo de la sed"
     ],
@@ -2700,8 +2933,8 @@
   {
     "distributed": "assets/scenes/dormitorio-victimas.webp",
     "format": "webp",
-    "bytes": 551666,
-    "sha256": "81abb602bd63c12ab07561a63581f8c036e3c1a16004e7bfa38df5700754fde7",
+    "bytes": 551582,
+    "sha256": "4e30a2a73fdbcaef559f01da09b059d115b1ef37c27ce6bacec26deb87da4b33",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
@@ -2716,8 +2949,8 @@
   {
     "distributed": "assets/scenes/entrada-palacio.webp",
     "format": "webp",
-    "bytes": 673706,
-    "sha256": "2b4577f90a938fb5dd7382bbc634b6bd99d75a35c4c0c0d1c3d0fdc9ab1f22c7",
+    "bytes": 673794,
+    "sha256": "6a338b354d4ab61266d228b8489a1c245b58826aa5f0220e29795630ba99e767",
     "documents": [
       "scenes:El umbral de la corte"
     ],
@@ -2732,8 +2965,8 @@
   {
     "distributed": "assets/scenes/funeral.webp",
     "format": "webp",
-    "bytes": 632642,
-    "sha256": "8ff46cc82949af6a9760b1039b692b8a834e6ace6f05b68849f623bfa28f4818",
+    "bytes": 632436,
+    "sha256": "dc0b21a094f3111b433817b76531bfa3533709444d3cd018ff2309e1d14437c7",
     "documents": [
       "scenes:El funeral imposible"
     ],
@@ -2748,8 +2981,8 @@
   {
     "distributed": "assets/scenes/galeria-rostros.webp",
     "format": "webp",
-    "bytes": 713836,
-    "sha256": "37cfdcf96877ee4bd5633e9aaa8677766a1f09463611e0a6bcf7fcd0420a91d0",
+    "bytes": 713742,
+    "sha256": "0ea011a840c05236215969c1dbef89239cc835d8c4bf57f8ef703a8116ad4d0b",
     "documents": [
       "scenes:La galería de los rostros borrados"
     ],
@@ -2764,8 +2997,8 @@
   {
     "distributed": "assets/scenes/inscripcion-merit.webp",
     "format": "webp",
-    "bytes": 537896,
-    "sha256": "b15096e15e2e15912c02f1dc15c50073069ed410ae5b72823c1acf0f16f7d1dd",
+    "bytes": 537726,
+    "sha256": "c627ed2e96289b4dd2ae2aaaf2ce130190ee04b82268018168953717a7199147",
     "documents": [
       "scenes:El testimonio de Merit"
     ],
@@ -2780,8 +3013,8 @@
   {
     "distributed": "assets/scenes/laberinto.webp",
     "format": "webp",
-    "bytes": 610448,
-    "sha256": "af6b30f3e8e6bac95a9053f8c1c4707df2cb43c5dc9a5675c8431b2881429185",
+    "bytes": 610304,
+    "sha256": "d3c6c38196c74ee394325d10721b8d8090df557d3101de57419debbf24e3b61f",
     "documents": [
       "scenes:El Laberinto"
     ],
@@ -2796,8 +3029,8 @@
   {
     "distributed": "assets/scenes/lamina-corazon.webp",
     "format": "webp",
-    "bytes": 725672,
-    "sha256": "3e1f8a9e5fac8f70e3c2b9c2f9acfa16421bed8034c439b480955b57cc77281d",
+    "bytes": 725508,
+    "sha256": "c042282f1167d8bea9c8451584645f2bd770897121c25f9b8a98e9954d3948bd",
     "documents": [
       "scenes:Lámina · El corazón y la balanza"
     ],
@@ -2812,8 +3045,8 @@
   {
     "distributed": "assets/scenes/lamina-funeral.webp",
     "format": "webp",
-    "bytes": 733876,
-    "sha256": "f8a3d6ce3a458ca5e066c190bfa64f0ac6dc9405d43bdc2d51287d3c3ea0d2b1",
+    "bytes": 733798,
+    "sha256": "ed4fd026a6bb85f78297a7fc9967ea6b400b12b43c5b51e211ff2469e77ffd06",
     "documents": [
       "scenes:Lámina · El funeral imposible"
     ],
@@ -2828,8 +3061,8 @@
   {
     "distributed": "assets/scenes/lamina-khety.webp",
     "format": "webp",
-    "bytes": 711244,
-    "sha256": "1d81aaaba4fc0bc25b8fc17ddee27a66e77bffff78359108aadd9ce3d93f1cc7",
+    "bytes": 711136,
+    "sha256": "c0e9e27c48f9ae69073d555dc856048ea7828f25a6d56cb9053053869685a327",
     "documents": [
       "scenes:Lámina · La falsa promesa de Khety"
     ],
@@ -2844,8 +3077,8 @@
   {
     "distributed": "assets/scenes/lamina-merit.webp",
     "format": "webp",
-    "bytes": 736264,
-    "sha256": "f537b4509c41a33b73795ab6896e2917822b2fd808737d77bd5f6a4499af779f",
+    "bytes": 736048,
+    "sha256": "729a2a206cf42afd80ecfa6fe905b225a6d348463119fa948e411f2f91b5f3e4",
     "documents": [
       "scenes:Lámina · La negativa de Merit"
     ],
@@ -2860,8 +3093,8 @@
   {
     "distributed": "assets/scenes/lamina-nombres.webp",
     "format": "webp",
-    "bytes": 767800,
-    "sha256": "e5ce48369fb4668f55fd793f56379b4675a2a5ad117c5273aad419e23e1b6ee9",
+    "bytes": 768896,
+    "sha256": "36d1f10c47e7f77fdc9b5518389e6a7539c4144a6ce9932b4627440098e50d10",
     "documents": [
       "scenes:Lámina · Los nombres cautivos"
     ],
@@ -2876,8 +3109,8 @@
   {
     "distributed": "assets/scenes/lamina-procesion.webp",
     "format": "webp",
-    "bytes": 665858,
-    "sha256": "4478083a4b22f894f09032c75973ac94a7f52391bfd1e874a8f208034d9d2dda",
+    "bytes": 665660,
+    "sha256": "9d947aefe48933f7b62546b6a1e736eab6c5f9b3c4ce56df516dd0f527c73b13",
     "documents": [
       "scenes:Lámina · El descenso a la corte"
     ],
@@ -2892,8 +3125,8 @@
   {
     "distributed": "assets/scenes/merit-eco.webp",
     "format": "webp",
-    "bytes": 617730,
-    "sha256": "3a6e48c1348fd56576584ffe29552cd85abb4efe67f172b581450bc3a833db8c",
+    "bytes": 617652,
+    "sha256": "e7eb1d55c702bde95a9c2a10f22defadf6aac80dedcd97cf8aa70d0510a1e718",
     "documents": [
       "scenes:Merit · El eco que elige"
     ],
@@ -2908,8 +3141,8 @@
   {
     "distributed": "assets/scenes/muhar.webp",
     "format": "webp",
-    "bytes": 564374,
-    "sha256": "0d8a168febd7d5d559f8eaa5c1250915b551c9d02022b4987590e63f326493ed",
+    "bytes": 564258,
+    "sha256": "5e61772ba735bdfd23c6bc3ab207a9b3cbc9f01a9af45e1a3fe8fcc8a18eb1ba",
     "documents": [
       "scenes:Muhar al anochecer"
     ],
@@ -2924,8 +3157,8 @@
   {
     "distributed": "assets/scenes/neb-sekhem.webp",
     "format": "webp",
-    "bytes": 663688,
-    "sha256": "e0c50123e75c2acd0ebfcda112643e0df36643858704de186b1ed668ae5e474b",
+    "bytes": 663524,
+    "sha256": "878ab2bd10c0ebe21d022423e04e7f6c751205e5201ddafdf60a77d10e8c127b",
     "documents": [
       "scenes:Neb-Sekhem · La invitación del rey"
     ],
@@ -2940,8 +3173,8 @@
   {
     "distributed": "assets/scenes/pesaje.webp",
     "format": "webp",
-    "bytes": 548982,
-    "sha256": "6226fd096151433e10fd6c8333a6e8e50d11b32dea165c7da487b4f04d0662c4",
+    "bytes": 548920,
+    "sha256": "02dc6cb0e53b751705fe676bf75c4db1e273e9a5a83262a30bc2c967f2a6c754",
     "documents": [
       "scenes:La Cámara del Pesaje"
     ],
@@ -2956,8 +3189,8 @@
   {
     "distributed": "assets/scenes/pozo.webp",
     "format": "webp",
-    "bytes": 611982,
-    "sha256": "98ef87ca91f0ebee66c0be11b662088209041fda7a4274c495c584d66f30b123",
+    "bytes": 611954,
+    "sha256": "8fab65a824ae2c0b21cdfddd73ebdc2348c0e4ee29b004ef7ecca72d5f554f9f",
     "documents": [
       "scenes:El pozo de las siete ranuras"
     ],
@@ -2972,8 +3205,8 @@
   {
     "distributed": "assets/scenes/procesion.webp",
     "format": "webp",
-    "bytes": 607452,
-    "sha256": "1f6033469fbe15b95b3c33594265428042a361daaffa2816d58f1e4ab423379b",
+    "bytes": 607270,
+    "sha256": "eb417e68049ce0f368292b145ab0bce1000fa8d19a58f080a27b0b8d8f10a434",
     "documents": [
       "scenes:La procesión funeraria"
     ],
@@ -2988,8 +3221,8 @@
   {
     "distributed": "assets/scenes/sala-vasijas.webp",
     "format": "webp",
-    "bytes": 673998,
-    "sha256": "d151bcca2ada9be13bad7f4e482cbe5a051f06cf2bfe28987a282a7a9df249c4",
+    "bytes": 673934,
+    "sha256": "3b3b9398a3add71267c3ec865f521a7578852ed37222909519bf252344683a4f",
     "documents": [
       "scenes:La sala de las vasijas"
     ],
@@ -3004,8 +3237,8 @@
   {
     "distributed": "assets/scenes/taller-tia.webp",
     "format": "webp",
-    "bytes": 620000,
-    "sha256": "c6c2db2854c73d08614733a1483694e1bad7a6ac61bfd56b8faca0ce7d867f5c",
+    "bytes": 619880,
+    "sha256": "d0c78a9885da271d67f525ce019e2c01f6119e42a65e0522aad1cce80026ad9d",
     "documents": [
       "scenes:Taller de Tia"
     ],

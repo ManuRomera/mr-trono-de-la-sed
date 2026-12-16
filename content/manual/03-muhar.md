@@ -44,11 +44,11 @@ La costumbre más importante es el agua. Cuando alguien muere, los vecinos dejan
 :::
 
 :::caja Las horas del agua
-Muhar mide el día por lo que se hace con el agua. **Hora del cántaro**: al amanecer, se llena. **Hora del cobre**: el sol da en los tejados y las calles se vacían. **Hora de la sed**: de mediodía a media tarde, nadie sale. **Hora del brocal**: la gente baja al pozo de ofrendas. **Hora de las lámparas**: la noche; solo trabajan los embalsamadores y los guardias. Úsalas para describir el paso del tiempo sin dar la hora.
+Muhar mide el día por lo que se hace con el agua. **Hora del cántaro**: al amanecer, se llena. **Hora del cobre**: el sol da en los tejados y las calles se vacían. **Hora de la sed**: de mediodía a media tarde, nadie sale. **Hora del brocal**: la gente baja al pozo de ofrendas. **Hora de las lámparas**: la noche; solo trabajan los embalsamadores y los guardias. Úsalas para describir el paso del tiempo sin dar la hora. Son ambiente, no plazos.
 :::
 
 ### Lo que se sabe y lo que se calla
-Todos saben que el sacerdote Khety cuida enfermos con una resina especial. Todos saben que hay un pozo al oeste donde no conviene detenerse. Casi nadie sabe cuántas personas han desaparecido, porque quien oye el nombre de un desaparecido lo olvida al cabo de unos días y deja una taza o una cama de más. Quien conserva el recuerdo, como Nefru, lo conserva por un objeto concreto: un brazalete, una sandalia, un nudo.
+Todos saben que el sacerdote Khety cuida enfermos con una resina especial. Todos saben que hay un pozo al oeste donde no conviene detenerse. Casi nadie sabe cuántas personas han desaparecido. Las lagunas se ven en costumbres y objetos: una taza o una cama de más, un taller que «siempre estuvo cerrado», una raya de carbón que nadie sabe explicar. Una verdad que los héroes hayan comprendido y conservado sigue siendo suya: el olvido de la ciudad no se la quita. Quien conserva el recuerdo, como Nefru, lo conserva por un objeto concreto: un brazalete, una sandalia, un nudo.
 
 ## Rumores de Muhar
 Tira un dado de ocho caras cada vez que los héroes escuchen conversaciones en una plaza, un mercado o un patio. *V* = verdadero, *M* = medio cierto, *F* = falso.
@@ -77,12 +77,13 @@ Tira un dado de seis caras cuando los héroes recorran Muhar y quieras añadir a
 | 6 | Una sombra con forma de chacal cruza la calle en dirección oeste. Nadie levanta la vista. |
 
 ## Lo que hay debajo
-Los lugares de las tres partes de la aventura, de menor a mayor peligro, son estos:
+Los tres lugares de la aventura, de menor a mayor poder del rey, son estos. Se pueden visitar en cualquier orden y tantas veces como se quiera.
 
 :::caja Mapa de la aventura
 | Parte | Lugar | Clave | Qué encontrarán |
 |---|---|---|---|
-| I | Funeral, archivo, taller, casa, camino y pozo | M1–M7 | Las pistas esenciales y la invitación |
-| II | Laberinto, vestíbulo, banquete, galería, dormitorio, vasijas y la inscripción | L, C1–C6 | La corte, sus ocupantes y sus tentaciones |
-| III | Khety, la Cámara del Pesaje, el príncipe y la coronación | P1–P5 | El desenlace |
+| I | Funeral, archivo, taller, casa, camino y pozo | M1–M7, A1 | Las pistas esenciales, los aliados y la invitación |
+| II | Laberinto, vestíbulo, banquete, galería, dormitorio, vasijas y la inscripción | L, C1–C6 (C1b, C4b, C5b) | La corte, sus ocupantes y sus tentaciones |
+| III | Khety, la Cámara del Pesaje, el príncipe, la coronación y la caída | P1–P6 | El corazón y lo que se decida con él |
+| IV | Donde la mesa quiera quedarse | V1–V6 | Las personas a las que han ayudado |
 :::

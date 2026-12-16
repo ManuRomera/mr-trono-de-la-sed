@@ -7,6 +7,8 @@ Uso:  python3 tools/brand.py [--force]
 from pathlib import Path
 import base64, hashlib, json, re, shutil, sys
 from PIL import Image
+sys.path.insert(0, '/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca')
+import marca  # marca común: el brillo animado mr-marca.webm cae justo encima (caja_animada)
 
 root = Path(__file__).resolve().parents[1]
 PRIS = root / 'art/pristine'
@@ -56,8 +58,8 @@ def on_clothing(im, frac=.03, alpha=.3):
 
 def targets():
     t = []
-    t += [(p, lambda im: corner(im, .045, .45)) for p in sorted((root / 'assets/scenes').glob('*.webp'))]
-    t += [(p, lambda im: corner(im, .045, .45)) for p in sorted((root / 'assets/maps').glob('*-piedra.webp'))]
+    t += [(p, marca.esquina) for p in sorted((root / 'assets/scenes').glob('*.webp'))]
+    t += [(p, marca.esquina) for p in sorted((root / 'assets/maps').glob('*-piedra.webp'))]
     t += [(p, lambda im: corner(im, .05, .5)) for p in sorted((root / 'editorial/plates').glob('*.webp'))]
     t += [(p, lambda im: corner(im, .11, .55, .03)) for p in sorted(list((root / 'assets/npc').glob('*-portrait.webp')) + list((root / 'assets/characters').glob('*-portrait.webp')))]
     t += [(p, lambda im: corner(im, .05, .5)) for p in sorted((root / 'assets/characters').glob('*-sheet.webp'))]
@@ -66,7 +68,7 @@ def targets():
     return t
 
 def save(img, path):
-    if img.getchannel('A').getextrema()[0] < 255:
+    if 'A' in img.getbands() and img.getchannel('A').getextrema()[0] < 255:
         img.save(path, 'WEBP', quality=92, method=6, alpha_quality=100)
     else:
         img.convert('RGB').save(path, 'WEBP', quality=90, method=6)

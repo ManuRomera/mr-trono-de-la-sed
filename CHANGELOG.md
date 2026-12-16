@@ -1,5 +1,29 @@
 # Cambios
 
+## 2.0.0 — 16 de diciembre de 2026
+
+Edición rehecha a partir de la evaluación de la 1.8.0: **campaña de duración abierta**.
+
+- **Sin reloj.** Las siete lámparas ya no cuentan hacia atrás: son **las siete luces del altar**, seis con la marca de un cautivo y una sin marca, y se encienden cuando ocurre lo que representan. El rito se resuelve por sus requisitos visibles; la sed es una decisión de cuidado y nunca llega a 5; la corte necesita vivos a sus cautivos. Pausar es gratis.
+- **Neb-Sekhem puede equivocarse:** tabla de lo que observa, deduce o solo saben los jugadores; demostraciones revisadas; se le puede hacer ceder terreno.
+- **Tres lugares que se pueden revisitar** (Muhar, la Corte, la Cámara) y una **Parte IV · Volver a casa** con seis escenas (V1–V6) y cómo salir de la corte y volver.
+- **Desenlace nuevo F0** para quien vuelve sin prometer nada, y una nueva pregunta de cierre.
+- **P6 corregida:** la corte solo se derrumba cuando se detiene el latido del corazón.
+- **Registro de cautivos** que separa cuerpo, vasija, nombre y compañía; tabla de protagonismo con una decisión que cada héroe puede adelantar; partida con cuatro personas; avisos de contenido y alternativa (mentor adulto, sello heredado).
+- **Límites de desafío reescritos** para no contar dos veces a la gente (huida del dormitorio, liberación de nombres, coronación, caída de la corte).
+- **Apéndice C:** al guardar una partida, jugar desde la superficie, edición breve para otras mesas y preguntas tras la primera prueba.
+- **Foundry:** selector «Parte de la aventura» (las campañas 1.x se migran solas), **registro de jornadas**, dónde está cada persona, su vasija y quién la acompaña en el altar, protagonistas **en juego / fuera de esta partida** («Traer protagonistas» respeta la elección), luces del altar vinculadas a nombres (el valor antiguo se conserva). El funeral trae a Henut en lugar de Hori.
+- La entrada de cada capítulo llega también a los diarios de Foundry (antes solo estaba en el PDF). El panel de hitos y luces queda por encima de la barra del Narrador.
+- **Integración con MR- Dirección 0.15** (recomendada): el Trono le entrega su paquete y queda una sola barra. Incluye las 29 escenas con su música, 64 efectos repartidos por escena, 12 motivos, el reparto de cada escena (87 figuras), las ayudas para enseñar, la lectura enlazada y la perspectiva. Los botones de la guía del Trono se delegan en Dirección; sin ella, la barra propia sigue funcionando.
+- **Efectos de sonido reales:** los 18 efectos y ambientes sintetizados se sustituyen por grabaciones de Freesound con licencia CC0. Están acreditadas en AUDIO-CREDITS.md y en el diario de créditos, y los ambientes se repiten en bucle sin hueco.
+- **Primeros planos con profundidad** en 9 escenas de interior (banquete, casas de Nefru y Panehsy, dormitorio, funeral, inscripción, eco de Merit, sala de las vasijas, taller de Tia). Mesas, camas y plintos tapan a quien queda detrás, y cada ficha toma la altura de sus pies.
+- **Marca MR animada** en las 29 escenas. **Portada y descripción del mundo** en la pantalla de unirse, salvo que el Narrador haya puesto las suyas. Los mundos ya importados reciben las baldosas nuevas sin perder nada.
+- **Piel del Trono** para fichas y tiradas de LitM: lapislázuli, oro y rojo de sello, con variante para el tema claro. Se quita con un ajuste de cliente.
+- Los desafíos y la compañía tienen ya imagen de ficha. En el Libro de los Muertos, las partes aparecen en orden de lectura.
+- Probada en Foundry 13.351 y 14.371 con mist-engine-fvtt 14.5.4 y MR- Dirección 0.15.1.
+
+**English.** Rebuilt edition as an **open-length campaign**: no clock (the seven lamps become seven altar lights that record events, one per captive plus an unmarked one); the rite resolves by visible requirements; Neb-Sekhem can be wrong; three revisitable places plus **Part IV · Going home** (scenes V1–V6); new ending F0; the court collapses only when the heart stops; captive registry (body, vessel, name, company); protagonism table and four-player play; content warnings with alternatives; rewritten challenge limits. In Foundry: *Part of the adventure* selector (1.x campaigns migrate), play log, per-captive location fields, heroes in play/benched, altar lights linked to names. Chapter introductions now reach the Foundry journals; the milestones panel sits above the Narrator bar. Tested on Foundry 13.351 and 14.371. Integrates with MR- Dirección 0.15 (one bar: 29 scenes, music, 64 per-scene effects, motifs, cast, handouts, reading and perspective). The 18 synthesized sound effects are replaced by CC0 Freesound recordings. Adds depth foregrounds in 9 interior scenes, an animated MR mark on every scene, a world cover and a Throne skin for LitM sheets and rolls. Tested on Foundry 13.351 and 14.371 with MR- Dirección 0.15.1.
+
 ## 1.8.0 — 22 de octubre de 2026
 
 - **Vista previa de escena:** el selector de la barra es ahora un menú propio; al dejar el cursor 2 s sobre una escena aparece su miniatura (260 px) junto a la lista, recolocada para no salirse de la pantalla vaya donde vaya la barra.

@@ -60,3 +60,12 @@ test('additive import suppresses all updates while preserving create data', () =
   assert.deepEqual(toCreate,{Actor:[{_id:'new'}]});
   assert.equal(MODULE_ID,'mr-trono-de-la-sed');
 });
+
+test('1.x campaigns migrate session to part and gain the 2.0 registry fields', () => {
+  assert.equal(normalizeCampaign({session:'2'}).part,'corte');
+  assert.equal(normalizeCampaign({session:'epilogue'}).part,'epilogue');
+  assert.equal(normalizeCampaign({part:'casa',session:'1'}).part,'casa');
+  const s=normalizeCampaign({vessels:[{state:'freed',where:'Casa de Panehsy',company:'Zahra'}]});
+  assert.equal(s.vessels[0].where,'Casa de Panehsy');assert.equal(s.vessels[0].company,'Zahra');assert.equal(s.vessels[0].vesselAt,'');
+  assert.equal(s.jornadas,'');assert.equal('session' in s,false);
+});

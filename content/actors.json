@@ -3922,7 +3922,7 @@
     {
      "name": "liberados",
      "value": "4",
-     "consequence": "Las identidades se reintegran a sus portadores y el grupo decide cómo acompañarlos."
+     "consequence": "Se supera la interferencia que impedía la restitución de los nombres preparados. Cada nombre necesita aún su vía de reconocimiento; el grupo decide cómo acompañar a cada persona."
     }
    ],
    "secrets": [],
@@ -4157,7 +4157,7 @@
     {
      "name": "interrumpida",
      "value": "4",
-     "consequence": "La ceremonia no completa la entrega y la víctima conserva su nombre."
+     "consequence": "El oficiante pierde la posibilidad de completar este intento. La víctima conserva su nombre."
     }
    ],
    "secrets": [],
@@ -4588,7 +4588,7 @@
     {
      "name": "salvados",
      "value": "6",
-     "consequence": "Una persona más sale del dormitorio."
+     "consequence": "El grupo al que estáis escoltando ha dejado atrás el cerco del dormitorio. Anotad hasta dónde llega y con quién."
     },
     {
      "name": "cerrados",
@@ -4803,7 +4803,7 @@
     {
      "name": "salidos",
      "value": "6",
-     "consequence": "Alguien más llega a la superficie."
+     "consequence": "Quienes estaban en este tramo han salido del peligro. No cuentes a quien ya estaba fuera."
     },
     {
      "name": "derrumbes",

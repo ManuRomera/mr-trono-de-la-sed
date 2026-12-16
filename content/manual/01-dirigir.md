@@ -2,33 +2,37 @@
 id: direccion
 title: Dirigir la aventura
 num: Introducción
-sub: Tres sesiones de horror gótico para cuatro o cinco protagonistas
+sub: Horror gótico de duración abierta para cuatro o cinco protagonistas
 run: Introducción
 ---
-Bajo las tumbas de Muhar hay una corte. Sus lámparas no dejan humo, sus servidores no recuerdan quién fueron y su señor recibe a los huéspedes por el nombre antes de que nadie se lo diga. Seis personas de la ciudad han desaparecido; después de cada desaparición, el mundo ha olvidado también que existieron. Una taza menos en una estantería, una línea en blanco en un registro, una sandalia sin dueño. Ese es el rastro, y es lo único que el miedo necesita.
+Bajo las tumbas de Muhar hay una corte. Sus lámparas no dejan humo, sus servidores no recuerdan quién fueron y su señor recibe a los huéspedes con una cortesía que lleva siglos ensayando. Seis personas de la ciudad han desaparecido; después de cada desaparición, el mundo ha olvidado también que existieron. Una taza menos en una estantería, una línea en blanco en un registro, una sandalia sin dueño. Ese es el rastro, y es lo único que el miedo necesita.
 
-*El Trono de la Sed* es una aventura de horror gótico para **Legend in the Mist** ambientada en Har’Akir, el dominio desértico de Ravenloft. Está pensada para un Narrador y cuatro o cinco jugadores, y se juega en tres sesiones de unas dos horas. Empieza con un funeral al que le falta el nombre del difunto y termina con una balanza que pesa un juramento. En medio hay una investigación, un banquete donde cada invitado recibe la tentación exacta que le corresponde y una elección moral sin respuesta correcta.
+*El Trono de la Sed* es una aventura de horror gótico para **Legend in the Mist** ambientada en Har’Akir, el dominio desértico de Ravenloft. Está pensada para un Narrador y cuatro o cinco jugadores, y **dura lo que la mesa necesite**: puede resolverse en una noche intensa o convertirse en una campaña de idas y vueltas entre Muhar y la corte. Empieza con un funeral al que le falta el nombre del difunto y termina cuando la mesa ha resuelto lo que decidió perseguir. En medio hay una investigación, un banquete donde cada invitado recibe la tentación exacta que le corresponde, personas rescatadas que vuelven a casa con opiniones propias y una elección moral sin respuesta correcta.
 
 ## Resumen de la historia
 Neb-Sekhem fue un príncipe mortal que convirtió la enfermedad de su esposa en licencia para disponer de otras vidas. Cuando alcanzó la inmortalidad, Merit ya había muerto; su poder logró retener un eco consciente de ella, pero no devolverle una vida libre. Merit descubrió los crímenes y se negó a agradecerlos: una noche, mientras él creía recibir su perdón, le arrancó el corazón con el encantamiento funerario que aún protege su cámara y dejó testimonio de su nombre y de su decisión. Después las Nieblas arrastraron la corte hasta Har’Akir, y los sacerdotes de Ankhtepot añadieron una segunda prisión a la primera: siete cavidades rituales en el acceso, listas para recibir siete nombres robados.
 
-Hace veinticuatro días, Khety, un sacerdote que acababa de enterrar a su hijo, encontró el pozo siguiendo una voz que imitaba la del niño. Neb-Sekhem le prometió devolvérselo a cambio de siete nombres. Khety ya ha entregado seis. El funeral de esta noche, el de Hori, es falso: el ataúd está vacío y el séptimo nombre aún no ha sido robado.
+Hace veinticuatro días, Khety, un sacerdote que acababa de enterrar a su hijo, encontró el pozo siguiendo una voz que imitaba la del niño. Neb-Sekhem le prometió devolvérselo a cambio de siete nombres. Khety ya ha entregado seis. El funeral de esta tarde, el de Hori, es falso: el ataúd está vacío y el séptimo nombre aún no ha sido robado.
 
-Los protagonistas descubren el rastro, siguen la procesión hasta el pozo y aceptan una invitación a cenar. En la corte aprenden que las víctimas siguen vivas, que el príncipe ofrece ecos y no resurrecciones y que hay dos prisiones distintas, una de las cuales depende de que alguien recuerde que Merit dijo no. En la Cámara del Pesaje deciden qué hacer con un corazón, con seis nombres cautivos y con una mujer que no quiere ser la llave de nadie.
+Los protagonistas descubren el rastro, siguen el cortejo hasta el pozo y reciben una invitación a cenar. En la corte aprenden que las víctimas siguen vivas, que el príncipe ofrece ecos y no resurrecciones y que hay dos prisiones distintas, una de las cuales depende de que alguien recuerde que Merit dijo no. Pueden sacar a alguien y volver a casa con él, regresar por otra puerta, negociar, esperar o actuar desde la superficie. En la Cámara del Pesaje, si llegan a ella, deciden qué hacer con un corazón, con los nombres que sigan cautivos y con una mujer que no quiere ser la llave de nadie.
 
-## Estructura de la aventura
-La aventura se divide en tres partes, una por sesión. Cada parte se abre con una portada ilustrada y reúne todas sus escenas bajo una clave de lugar:
+## Tres lugares que se pueden revisitar
+La aventura no se divide en sesiones. Se divide en **tres lugares**, y la profundidad del descenso señala cuánto poder tiene Neb-Sekhem en cada uno. La mesa entra y sale de ellos cuantas veces quiera; cada visita responde a una intención.
 
-| Parte | Lugares | Qué ocurre | Duración |
-|---|---|---|---|
-| I · Los nombres que se lleva la arena | **M1–M7**, Muhar | Funeral, investigación, procesión, pozo e invitación | 120 min |
-| II · La corte bajo la arena | **C1–C7**, la Corte | Banquete, tentaciones, galería, víctimas y vasijas | 120 min |
-| III · Dos reyes para una sola tumba | **P1–P5**, la Cámara del Pesaje | Khety, el corazón, Merit, el príncipe y el desenlace | 120 min |
+| Lugar | Claves | Cómo se entra | Qué cambia allí | Qué suele quedar pendiente |
+|---|---|---|---|---|
+| **Muhar** | **M1–M7**, A1 | Es la casa de todos | Las pistas, los aliados, el refugio de los rescatados | Henut, la séptima vasija, Serekh, las familias |
+| **La Corte** | **L**, **C1–C6** (con C1b, C4b, C5b) | Por el pozo, por el Laberinto o guiados por un servidor | La cena, los cautivos, las vasijas, el testimonio de Merit | Los nombres, los cuerpos, la confianza del rey |
+| **La Cámara del Pesaje** | **P1–P6** | Por el corredor que responde a un nombre liberado, la puerta de la pluma o la escalera de servicio | Khety, el corazón, Merit, el rito | Qué se hace con el corazón y con quien sigue dentro |
 
-No hay un orden obligatorio dentro de cada parte. Las escenas son lugares con gente dentro, no estaciones de un recorrido: los héroes pueden visitar el taller de Tia antes del archivo, saltarse la casa de Nefru o bajar al pozo sin esperar la invitación. Cada lugar ofrece una verdad esencial y, al menos, otra ruta que lleva a la misma verdad.
+La **Parte IV**, «Entre una visita y otra», reúne seis escenas sin clave fija (**V1–V6**) para cuando la mesa quiere quedarse con alguien: el sacerdote que venda a una anciana, la primera persona que se marcha de la cena, la cuenta de dos hermanas, la puerta que un servidor quería abrir, lo que Merit sí conservó y el séptimo trozo de pan. Ninguna desbloquea a la siguiente.
+
+No hay un orden obligatorio. Las escenas son lugares con gente dentro, no estaciones de un recorrido: los héroes pueden visitar el taller de Tia antes del archivo, saltarse la casa de Nefru, bajar al pozo sin esperar la invitación o no bajar nunca. Cada lugar ofrece una verdad esencial y, al menos, otra ruta que lleva a la misma verdad. Se puede cerrar la historia en cuanto se haya resuelto lo que la mesa decidió perseguir.
 
 ## Lo que cambia en esta edición
-Esta edición refuerza tres cosas. **Neb-Sekhem es un dios, no un enemigo:** el capítulo 1 explica cómo hacer que la mesa se sienta pequeña ante él. **Har’Akir se nota:** el capítulo 2 reúne los símbolos, las cinco partes del alma y las fórmulas que dan sabor egipcio. **Hay muertos y hay acción:** el capítulo 3 presenta a los Borrados, las Plañideras y los Pesadores, y cada parte incluye escenas de acción e infiltración (**A1**, **C4b**, **C5b**, **P5**, **P6**). Un **reloj de siete lámparas** da urgencia a todo ello.
+La edición 2.0 rehace la aventura para que dure lo que la mesa quiera. **No hay reloj:** las siete lámparas del altar ya no cuentan hacia atrás; cuentan lo que ha ocurrido (capítulo 1). **El rito se resuelve por sus requisitos**, no por una hora secreta. **La sed es una decisión de cuidado**, no un castigo por entretenerse. **Neb-Sekhem puede equivocarse:** sabe lo que ha visto o le han contado, deduce lo demás y puede ser engañado. **La corte necesita vivos a sus cautivos**, de modo que nadie muere porque la mesa se quede a cenar con alguien. **Volver a casa es jugable**, con un registro de dónde está cada persona, cada vasija y cada nombre. Y hay un desenlace nuevo, **F0**, para quien vuelve sin prometer nada.
+
+Se conservan el horror gótico, la escala divina de Neb-Sekhem, Har’Akir, los Borrados, Plañideras y Pesadores, y las escenas de acción (**A1**, **C4b**, **C5b**, **P5**, **P6**), ahora desencadenadas por lo que alguien quiere y puede hacer.
 
 ## Cómo usar este libro
 Tu mesa necesita tres cosas de este libro: **lo que ocurre**, **lo que cambia** y **lo que se dice en voz alta**. El texto está organizado para encontrarlas deprisa.
@@ -46,42 +50,33 @@ La aventura usa como marco Har’Akir, el dominio desértico de Ravenloft, Muhar
 :::
 
 ## Las herramientas de Foundry
-La barra del Narrador reúne lo que usarás en mesa: **Leer escena**, **Mostrar a todos**, música, modo lectura, efectos, **Figuras** y un menú de **Ambiente** (claro, penumbra, oscuro) que cambia a la vez la luz de la escena y el volumen del fondo. Se mueve con el botón derecho pulsado y recuerda su sitio. Las figuras se colocan sobre puntos reales de cada fondo y **escalan por profundidad**: al alejarse se hacen pequeñas y al acercarse, grandes.
+La barra del Narrador reúne lo que usarás en mesa: **Leer escena**, **Mostrar a todos**, música, modo lectura, efectos, **Figuras** y un menú de **Ambiente** (claro, penumbra, oscuro) que cambia a la vez la luz de la escena y el volumen del fondo. Se mueve con el botón derecho pulsado y recuerda su sitio. Las figuras se colocan sobre puntos reales de cada fondo y **escalan por profundidad**. «Colocar protagonistas» solo coloca a los que estén **en juego**: con cuatro jugadores, retira al quinto desde la página Protagonistas del Libro de los Muertos.
 
-Los **Hitos** (Alt+H) son la memoria visible de la mesa: doce descubrimientos sin spoilers que marcas tú y que todos ven. Úsalos como pausa natural al final de una escena: «¿qué ha cambiado para vosotros?». Hay un tutorial guiado para el Narrador, otro para la barra de escena y otro para los jugadores (Configuración → MR · El Trono de la Sed → Tutoriales).
+Los **Hitos** (Alt+H) son la memoria visible de la mesa: doce descubrimientos sin spoilers que marcas tú y que todos ven. Úsalos como pausa natural al final de una escena: «¿qué ha cambiado para vosotros?». En el mismo panel, solo para ti, están **las siete luces del altar**: seis con la marca de cada cautivo y una sin marca. Enciéndelas cuando ocurra lo que representan; no son un reloj.
+
+El **Libro de los Muertos** (Alt+B) guarda, cifrado en tu navegador, el estado de la campaña: el lugar de la aventura donde estáis, un **registro de jornadas** que conserva lo anterior, los dos sellos, el corazón y, en el Altar, **por separado**, dónde está cada persona, dónde está su vasija, qué ha pasado con su nombre y quién la acompaña.
 
 El apéndice de este libro incluye además las **tarjetas de PNJ** recortables (un PDF aparte) y existe una **edición de imprenta** con 3 mm de sangrado.
 
 ## Preparación en quince minutos
 Lee tres cosas: «El rey sin nombre», la escena del banquete (**C2**) y la Cámara del Pesaje (**P2**). Son los tres apoyos del misterio. Después:
 
-- Reparte los cinco protagonistas. Con cuatro jugadores, el héroe sobrante cuida de Tia en Muhar; no lo conviertas en portavoz de soluciones.
-- Acuerda con la mesa los vínculos amenazables y anótalos en el Libro de los Recuerdos.
-- Reserva para cada héroe una tentación, una ocasión de ayudar a otro y una pregunta de epílogo (todo ello está en las fichas y en el capítulo de epílogos).
-- Pon las **siete lámparas** del capítulo 1 en el panel (Alt+H) y decide cuándo se apaga la primera.
-- Fija los **cuatro hechos** que moverás durante la partida: dónde está la séptima vasija, quién protege a Henut, qué testimonios de Merit sobreviven y quién controla el corazón. El panel del Narrador los registra.
-- Si quieres variar la partida, haz la **Lectura de la Arena** (capítulo siguiente).
-
-## Ritmo de tres sesiones
-Los tiempos son de mesa, no límites impuestos a los héroes.
-
-| Sesión | Reparto del tiempo |
-|---|---|
-| I · 120 min | Bienvenida y vínculos, 10 · funeral, 20 · registros y una segunda visita, 35 · presión de Serekh, 10 · procesión y pozo, 30 · invitación y cierre, 15 |
-| II · 120 min | Entrada y protocolo, 15 · banquete, 40 · galería y una estancia elegida, 35 · verdad de Merit, 20 · descanso y cierre, 10 |
-| III · 120 min | Khety, 20 · víctimas y preparación, 20 · Cámara del Pesaje, 45 · conflicto final, 20 · epílogos, 15 |
-
-Si la conversación del funeral se alarga, entrega la dirección de Nefru junto con los registros y deja que Tia se una a la visita. Cada sesión debe terminar con una decisión de los héroes, no con un resumen tuyo. Si hace falta recortar, elimina un obstáculo repetido y conserva siempre una decisión moral.
+- Reparte los protagonistas. Con cuatro jugadores, el quinto héroe no está en la historia; consulta «Con cuatro personas» en el apéndice C.
+- Acuerda con la mesa los vínculos amenazables y los límites (incluida la muerte del hijo de Khety; hay alternativa en el apéndice C) y anótalos en el Libro de los Recuerdos.
+- Reserva para cada héroe una tentación, una decisión que pueda adelantar y una pregunta de epílogo.
+- Copia la **tabla de los cautivos** (apéndice B) en tus notas o usa el Altar del Libro de los Muertos.
+- Fija los **cuatro hechos** que moverás durante la partida: dónde está la séptima vasija, quién protege a Henut, qué testimonios de Merit sobreviven y quién controla el corazón.
+- Si quieres variar la partida, haz la **Lectura de la Arena** (capítulo 1).
 
 ## Seguridad en la mesa
-La aventura habla de personas que desaparecen, de recuerdos que se vuelven dudosos y de una autoridad que presenta el abuso como cuidado. Antes de empezar, la mesa debe haber hablado de ello (el cuaderno de protagonistas ofrece una guía breve). Tres principios sostienen todo el libro:
+La aventura habla de personas que desaparecen, de recuerdos que se vuelven dudosos, de la muerte de un niño, de una voz que imita a un hijo y de una autoridad que presenta el encierro como cuidado. Antes de empezar, la mesa debe haber hablado de ello (el cuaderno de protagonistas ofrece una guía breve). Tres principios sostienen todo el libro:
 
 1. **Los jugadores deciden lo que sienten sus héroes.** Describe el olvido desde fuera —una taza de más, una palabra escrita dos veces, la sensación de que una canción necesita otra voz— y pregunta después qué nota el héroe.
 2. **Toda pérdida duradera tiene una salida.** Antes de presentarla, ofrece una forma de actuar: proteger un objeto, pedir a otro que atestigüe, aceptar un coste distinto, actuar contra la fuente de la amenaza. Un recuerdo recuperado debe cambiar una escena posterior.
 3. **Rechazar es jugar.** Quien rechaza una tentación no pierde nada. El horror está en la elección, no en el castigo.
 
 ## Cómo describir el horror
-Una ráfaga de aire frío sube por la escalera de un pozo que no tiene cuerda. Debajo, alguien coloca una copa sobre una mesa con la misma delicadeza que si la cena fuera a empezar. Así es el horror gótico de Muhar: no el monstruo, sino el cuidado con que se prepara su llegada, y la oscura certeza de que todo será revelado cuando ya no se pueda hacer nada. Estas siete herramientas te ayudarán a sostenerlo.
+Una ráfaga de aire frío sube por la escalera de un pozo que no tiene cuerda. Debajo, alguien coloca una copa sobre una mesa con la misma delicadeza que si la cena fuera a empezar. Así es el horror gótico de Muhar: no el monstruo, sino el cuidado con que se prepara su llegada, y la oscura certeza de que todo será revelado. Estas siete herramientas te ayudarán a sostenerlo.
 
 ### La ausencia
 Aquí el miedo nace de lo que falta. Una silla con el asiento pulido y la de al lado intacta. Una tapa de vasija que raspa desde dentro. Un recibo con seis cantidades iguales y un séptimo espacio sin nombre. Describe el hueco antes que el objeto; deja que los héroes lo rellenen y después compruébalo.
@@ -93,7 +88,7 @@ Antes de que algo ocurra, haz que se note. El viento que silba por los hocicos r
 Todo en Muhar está gastado por el polvo y por el roce de manos que ya no se recuerdan: el asiento del archivo, el borde de una vasija, la piedra alrededor de una puerta tallada. Si un héroe se mira en un espejo o en el agua quieta de un cuenco, encuentra un rostro algo más cansado que el suyo.
 
 ### La luz
-Una historia sin luz es una condena. Dedica un momento a la belleza —una flor entre las losas del dormitorio, el agua fresca en una taza, una canción que se recupera— y asegúrate de que los héroes conocen a gente decente: Tia, Nefru, Panehsy, las víctimas rescatadas. El miedo es más fuerte cuando hay algo que proteger.
+Una historia sin luz es una condena. Dedica un momento a la belleza —una flor entre las losas del dormitorio, el agua fresca en una taza, una canción que se recupera— y asegúrate de que los héroes conocen a gente decente: Tia, Nefru, Panehsy, las víctimas rescatadas. El miedo es más fuerte cuando hay algo que proteger, y una cena tranquila en casa de alguien es una escena de horror si todos saben quién falta.
 
 ### La personificación
 Convierte lo corriente en inquietante dándole intención. Las cortinas de la entrada respiran. La arena borra las huellas por los bordes, con paciencia. Las estatuas de chacal «prueban» el viento. Una lámpara cubierta se inclina hacia quien habla. Las cosas escuchan antes de que sus dueños lo hagan.
@@ -108,11 +103,17 @@ Un poco de humor negro deja respirar al terror. Tia tiene una respuesta seca par
 Las lecturas están divididas en tres movimientos: lugar y materia, una acción humana y un detalle que entrega la escena al grupo. Haz una pausa breve al cambiar de párrafo. Lee con voz contenida y reserva el descenso de volumen para la última imagen. Permite interrupciones y responde antes de continuar; si la mesa ya conoce el lugar, abrevia el primer párrafo. Las presentaciones de personajes describen lo que se puede observar y nada más: lee solo cuando esa persona entre en escena y adapta gestos, heridas y compañía a lo ocurrido.
 
 ## La verdad nunca depende de una tirada
-Las pistas esenciales se obtienen al realizar una acción razonable: examinar la página en blanco, escuchar a Nefru, seguir las huellas del cortejo. Usa las acciones del sistema cuando haya incertidumbre y consecuencias interesantes —encontrar la salida antes que los perseguidores, convencer a un testigo de que se arriesgue, copiar una inscripción mientras avanza un incendio—. Fallar cambia el coste, la posición o quién conoce el descubrimiento; no hace desaparecer el único acceso a la aventura.
+Las pistas esenciales se obtienen al realizar una acción razonable: examinar la página en blanco, escuchar a Nefru, seguir las huellas del cortejo. Usa las acciones del sistema cuando haya incertidumbre y consecuencias interesantes —encontrar la salida antes que los perseguidores, convencer a un testigo de que se arriesgue, copiar una inscripción mientras los custodios se acercan—. Fallar cambia el coste, la posición o quién conoce el descubrimiento; no hace desaparecer el único acceso a la aventura.
 
 Ante una propuesta inesperada, pregunta qué quiere lograr el héroe y qué se lo permite. Si la idea hace irrelevante una escena prevista, deja que la supere: un grupo que rescata a las víctimas durante la cena no necesita encontrarlas de nuevo en el dormitorio. Traslada el conflicto a la custodia de sus nombres, que sigue sin resolverse.
 
-## Tensión sin reloj obligatorio
-El ritual avanza por hechos visibles, no por el número de habitaciones visitadas ni por cada tirada fallida. Khety prepara la séptima vasija cuando logra trasladarla al pozo. Puede capturar a Henut si nadie responde a la advertencia explícita de Nefru. El séptimo nombre solo entra en el recipiente mediante un rito presenciado e interrumpible. Destruir los testimonios de Merit requiere acciones separadas. La coronación no sucede porque haya llegado una hora secreta.
+## Sin reloj: pausar es gratis
+Cambiar de sesión, investigar, improvisar una cena, preguntar a un PNJ, hacer una pausa de seguridad o dejar que dos héroes se reconcilien **no tiene coste automático**. Si se interrumpe la partida con la mano de Khety sobre el altar, se vuelve a esa misma mano. Las horas del agua de Muhar sirven para ambientar; nunca cuentan hacia una desgracia.
 
-Cada cambio en los cuatro hechos debe tener causa en la ficción y una señal que los héroes puedan percibir.
+**El mundo conserva iniciativa.** Cuando alguien vaya a actuar, decide qué quiere, cómo se ha enterado, de qué medios dispone y qué señal llegará a los héroes. Si la mesa deja deliberadamente una amenaza concreta sin respuesta, resuelve lo que ese adversario puede conseguir. Un intento de secuestro se juega. Dormir en casa de Tia jamás equivale a consentirlo. Un periodo de calma puede transcurrir entero sin una nueva desgracia. La tabla «Qué hacen los demás» (Parte IV) dice qué necesita cada uno para actuar.
+
+**El rito avanza por hechos visibles.** Khety prepara la séptima vasija cuando logra trasladarla al pozo. Puede intentar llevarse a Henut si sabe dónde está y tiene acceso; si está protegida, ese intento se juega. El séptimo nombre solo entra en el recipiente mediante un rito presenciado e interrumpible. Destruir los testimonios de Merit requiere localizarlos y enviar a alguien capaz de alcanzarlos. La coronación no sucede porque haya llegado una hora secreta. Cada cambio en los cuatro hechos debe tener causa en la ficción y una señal que los héroes puedan percibir.
+
+**Cómo saber si conviene seguir en una escena.** Quédate mientras alguien tenga curiosidad por una persona, esté disfrutando de la conversación o quiera intentar algo. Cuando empiecen a repetir una discusión porque les falta un dato, aclara qué saben y dónde podrían averiguar el resto. Si un trayecto conocido ya no despierta interés, resúmelo y pregunta con quién desean hablar al llegar. Una escena de descanso puede ser lo mejor de esa noche.
+
+Si tu mesa quiere una partida cerrada en una o dos noches, el apéndice C incluye una **edición breve**.

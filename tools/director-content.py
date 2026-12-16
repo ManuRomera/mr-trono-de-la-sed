@@ -24,7 +24,7 @@ def add_direction(root,uid,flags,prefix,actors,items,story,journals,scenes,folde
   body+='<h2>Reparto en esta escena</h2><p>Abre las fichas o coloca figuras completas cuando la ficción lo justifique.</p><ul>'
   for a in cast:
    ak=a['flags'][mod]['slug'];body+='<li>'+action('actor',ak,a['name'])+' · '+action('token',slug+'~'+ak,'Colocar figura')+'</li>'
-  body+='</ul><p>'+action('heroes',slug,'Colocar los cinco protagonistas')+'</p>'
+  body+='</ul><p>'+action('heroes',slug,'Colocar los protagonistas en juego')+'</p>'
   body+='<h2>Presentar a quienes están presentes</h2><p>Lee solo las apariciones que correspondan a lo ocurrido. Ajusta la postura y el lugar; detente si intervienen los jugadores.</p>'
   for a in cast:
    if a['name'] in presentations:body+='<details class="mr-cast-presentation"><summary>'+html.escape(a['name'])+'</summary><blockquote>'+''.join('<p>'+p+'</p>' for p in presentations[a['name']])+'</blockquote></details>'
@@ -36,6 +36,6 @@ def add_direction(root,uid,flags,prefix,actors,items,story,journals,scenes,folde
   scene.update(journal=jid,journalEntryPage=pageid,playlist=uid('playlist/music'),playlistSound=soundids['music/'+d['music']])
   scene['flags'][mod]['direction']={'journalId':jid,'pageId':pageid,'music':d['music'],'actors':[a['_id'] for a in cast],'effects':sfx,'items':[a['_id'] for a in props]}
  # Créditos accesibles dentro del propio módulo, no solo en GitHub.
- credits='<h2>Música instrumental</h2><p>Kevin MacLeod (incompetech.com). Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Piezas recortadas, adaptadas a bucle y normalizadas.</p><ul>'+''.join('<li>'+html.escape(d['name'])+' — «'+html.escape(d['title'])+'», Kevin MacLeod. <a href="'+d['source']+'">Ficha original</a>.</li>' for d in audio if d['kind']=='music')+'</ul><p>Los efectos de sonido se han sintetizado para el Proyecto MR, sin voces ni muestras externas.</p>'
+ credits='<h2>Música instrumental</h2><p>Kevin MacLeod (incompetech.com). Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Piezas recortadas, adaptadas a bucle y normalizadas.</p><ul>'+''.join('<li>'+html.escape(d['name'])+' — «'+html.escape(d['title'])+'», Kevin MacLeod. <a href="'+d['source']+'">Ficha original</a>.</li>' for d in audio if d['kind']=='music')+'</ul><h2>Efectos y ambientes</h2><p>Grabaciones de Freesound con licencia CC0 1.0 (dominio público), recortadas y normalizadas.</p><ul>'+''.join('<li>'+html.escape(d['name'])+' — «'+html.escape(d['title'])+'», '+html.escape(d['author'])+'. <a href="'+d['source']+'">Ficha original</a>.</li>' for d in audio if d['kind']=='sfx')+'</ul>'
  journals.append({'_id':uid('journal/audio-credits'),'name':'Créditos · Música y sonido','folder':folder,'pages':[{'_id':uid('page/audio-credits'),'name':'Atribución','type':'text','text':{'format':1,'content':credits}}],'ownership':{'default':2},'flags':flags('audio-credits','players')})
  return playlists
