@@ -7,8 +7,6 @@ Uso:  python3 tools/brand.py [--force]
 from pathlib import Path
 import base64, hashlib, json, re, shutil, sys
 from PIL import Image
-sys.path.insert(0, '/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca')
-import marca  # marca común: el brillo animado mr-marca.webm cae justo encima (caja_animada)
 
 root = Path(__file__).resolve().parents[1]
 PRIS = root / 'art/pristine'
@@ -57,6 +55,8 @@ def on_clothing(im, frac=.03, alpha=.3):
     out.alpha_composite(layer); return out
 
 def targets():
+    # La marca común vive fuera del repo: solo hace falta al volver a marcar imágenes, no al compilar (CI importa este módulo).
+    sys.path.insert(0, '/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca'); import marca
     t = []
     t += [(p, marca.esquina) for p in sorted((root / 'assets/scenes').glob('*.webp'))]
     t += [(p, marca.esquina) for p in sorted((root / 'assets/maps').glob('*-piedra.webp'))]
