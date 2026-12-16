@@ -88,8 +88,10 @@ macro['folder']=folder_id('tools')
 import runpy
 playlists=runpy.run_path(str(root/'tools/director-content.py'))['add_direction'](root,uid,flags,prefix,actors,items,story,journals,scenes,folders)
 # Marca MR animada: brillo mr-marca.webm justo encima del monograma de esquina (marca común), por encima de todo.
-import sys as _sys;_sys.path.insert(0,'/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca')
-from marca import caja_animada
+# Geometría copiada de Trabajo LOGO/marca/marca.py (caja_animada) para que el repo compile solo, también en CI.
+def caja_animada(w,h):
+ alto=max(18,round(min(w,h)*.055));ancho=round(501*alto/373);m=round(min(w,h)*.03);p=round(alto*.35)
+ return w-m-ancho-p,h-m-alto-p,ancho+2*p,alto+2*p
 for sc in scenes:
  x,y,w,h=caja_animada(sc['width'],sc['height'])
  sc.setdefault('tiles',[]).append({'_id':uid('marca/'+sc['_id']),'texture':{'src':prefix+'assets/brand/mr-marca.webm'},'x':x,'y':y,'width':w,'height':h,'elevation':1000,'sort':1000,'locked':True,'alpha':1,
