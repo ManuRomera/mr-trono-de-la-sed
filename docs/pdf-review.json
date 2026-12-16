@@ -1,20 +1,47 @@
 [
   {
-    "file": "output/pdf/El-Trono-de-la-Sed-Manual.pdf",
-    "pages": 73,
-    "rendered": 73,
-    "bytes": 27300173,
+    "file": "output/pdf/El-Trono-de-la-Sed-Ayudas-de-Juego.pdf",
+    "pages": 13,
+    "rendered": 13,
+    "bytes": 7558167,
     "clipped_text": [],
-    "bounds_checked": true,
+    "bounds_checked": false,
+    "empty_text_pages": []
+  },
+  {
+    "file": "output/pdf/El-Trono-de-la-Sed-Manual-Imprenta.pdf",
+    "pages": 102,
+    "rendered": 102,
+    "bytes": 31685659,
+    "clipped_text": [],
+    "bounds_checked": false,
+    "empty_text_pages": []
+  },
+  {
+    "file": "output/pdf/El-Trono-de-la-Sed-Manual.pdf",
+    "pages": 102,
+    "rendered": 102,
+    "bytes": 31683689,
+    "clipped_text": [],
+    "bounds_checked": false,
     "empty_text_pages": []
   },
   {
     "file": "output/pdf/El-Trono-de-la-Sed-Material-de-Juego.pdf",
-    "pages": 9,
-    "rendered": 9,
-    "bytes": 4668642,
+    "pages": 11,
+    "rendered": 11,
+    "bytes": 5365517,
     "clipped_text": [],
-    "bounds_checked": true,
+    "bounds_checked": false,
+    "empty_text_pages": []
+  },
+  {
+    "file": "output/pdf/El-Trono-de-la-Sed-Tarjetas-de-PNJ.pdf",
+    "pages": 3,
+    "rendered": 3,
+    "bytes": 7454819,
+    "clipped_text": [],
+    "bounds_checked": false,
     "empty_text_pages": []
   }
 ]

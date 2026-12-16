@@ -1,23 +1,24 @@
 {
-  "narrative_paragraphs_checked": 532,
+  "narrative_paragraphs_checked": 617,
   "missing_content": [],
   "empty_content_pages": [],
   "sparse_content_pages": [],
-  "manual_pages": 87,
-  "player_pages": 10,
+  "manual_pages": 102,
+  "player_pages": 11,
   "full_page_art_manual": [
     1,
-    8,
-    19,
-    26,
-    35,
-    45,
+    10,
+    22,
+    30,
+    40,
     51,
-    55,
-    58,
-    66,
-    86,
-    87
+    63,
+    67,
+    71,
+    81,
+    82,
+    101,
+    102
   ],
   "new_artworks": 63,
   "pages": [
@@ -30,516 +31,606 @@
     {
       "book": "Manual",
       "page": 2,
-      "content_characters": 1010,
+      "content_characters": 989,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 3,
-      "content_characters": 859,
+      "content_characters": 1116,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 4,
-      "content_characters": 3044,
+      "content_characters": 136,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 5,
-      "content_characters": 3354,
+      "content_characters": 3329,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 6,
-      "content_characters": 3327,
+      "content_characters": 3873,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 7,
-      "content_characters": 2914,
+      "content_characters": 3399,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 8,
-      "content_characters": 102,
-      "full_page_art": true
+      "content_characters": 3892,
+      "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 9,
-      "content_characters": 3384,
+      "content_characters": 480,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 10,
-      "content_characters": 2998,
-      "full_page_art": false
+      "content_characters": 102,
+      "full_page_art": true
     },
     {
       "book": "Manual",
       "page": 11,
-      "content_characters": 2968,
+      "content_characters": 3415,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 12,
-      "content_characters": 3512,
+      "content_characters": 3780,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 13,
-      "content_characters": 3423,
+      "content_characters": 3572,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 14,
-      "content_characters": 2579,
+      "content_characters": 3433,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 15,
-      "content_characters": 2160,
+      "content_characters": 3716,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 16,
-      "content_characters": 2364,
+      "content_characters": 3824,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 17,
-      "content_characters": 2713,
+      "content_characters": 2486,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 18,
-      "content_characters": 1013,
+      "content_characters": 2251,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 19,
-      "content_characters": 89,
-      "full_page_art": true
+      "content_characters": 2364,
+      "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 20,
-      "content_characters": 2614,
+      "content_characters": 2651,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 21,
-      "content_characters": 2274,
+      "content_characters": 1145,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 22,
-      "content_characters": 752,
-      "full_page_art": false
+      "content_characters": 89,
+      "full_page_art": true
     },
     {
       "book": "Manual",
       "page": 23,
-      "content_characters": 1791,
+      "content_characters": 2665,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 24,
-      "content_characters": 2494,
+      "content_characters": 2490,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 25,
-      "content_characters": 1619,
+      "content_characters": 918,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 26,
-      "content_characters": 88,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 27,
-      "content_characters": 3201,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 28,
-      "content_characters": 3402,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 29,
-      "content_characters": 3039,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 30,
-      "content_characters": 3286,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 31,
-      "content_characters": 3664,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 32,
-      "content_characters": 1692,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 33,
-      "content_characters": 1175,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 34,
-      "content_characters": 3340,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 35,
-      "content_characters": 97,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 36,
-      "content_characters": 1492,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 37,
-      "content_characters": 3540,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 38,
-      "content_characters": 3864,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 39,
-      "content_characters": 4142,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 40,
-      "content_characters": 3503,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 41,
-      "content_characters": 3289,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 42,
-      "content_characters": 3282,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 43,
-      "content_characters": 3567,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 44,
-      "content_characters": 2840,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 45,
-      "content_characters": 81,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 46,
-      "content_characters": 3485,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 47,
-      "content_characters": 3556,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 48,
-      "content_characters": 3898,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 49,
-      "content_characters": 2968,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 50,
-      "content_characters": 2946,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 51,
-      "content_characters": 81,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 52,
-      "content_characters": 2814,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 53,
-      "content_characters": 2810,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 54,
-      "content_characters": 2629,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 55,
-      "content_characters": 73,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 56,
-      "content_characters": 2268,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 57,
-      "content_characters": 2939,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 58,
-      "content_characters": 110,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 59,
-      "content_characters": 3617,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 60,
-      "content_characters": 3753,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 61,
-      "content_characters": 1128,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 62,
-      "content_characters": 1703,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 63,
-      "content_characters": 3525,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 64,
-      "content_characters": 4024,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 65,
-      "content_characters": 2008,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 66,
-      "content_characters": 112,
-      "full_page_art": true
-    },
-    {
-      "book": "Manual",
-      "page": 67,
-      "content_characters": 2190,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 68,
-      "content_characters": 2031,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 69,
-      "content_characters": 2113,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 70,
-      "content_characters": 2112,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 71,
-      "content_characters": 2201,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 72,
-      "content_characters": 863,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 73,
-      "content_characters": 3814,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 74,
-      "content_characters": 3842,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 75,
-      "content_characters": 4065,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 76,
-      "content_characters": 4156,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 77,
-      "content_characters": 2293,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 78,
-      "content_characters": 2994,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 79,
-      "content_characters": 3202,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 80,
-      "content_characters": 3296,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 81,
-      "content_characters": 3316,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 82,
-      "content_characters": 2574,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 83,
-      "content_characters": 1917,
-      "full_page_art": false
-    },
-    {
-      "book": "Manual",
-      "page": 84,
       "content_characters": 1791,
       "full_page_art": false
     },
     {
       "book": "Manual",
+      "page": 27,
+      "content_characters": 2509,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 28,
+      "content_characters": 1489,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 29,
+      "content_characters": 442,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 30,
+      "content_characters": 87,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 31,
+      "content_characters": 3167,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 32,
+      "content_characters": 3671,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 33,
+      "content_characters": 3354,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 34,
+      "content_characters": 3276,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 35,
+      "content_characters": 3659,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 36,
+      "content_characters": 2857,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 37,
+      "content_characters": 1175,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 38,
+      "content_characters": 3548,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 39,
+      "content_characters": 234,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 40,
+      "content_characters": 93,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 41,
+      "content_characters": 1265,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 42,
+      "content_characters": 3301,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 43,
+      "content_characters": 3923,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 44,
+      "content_characters": 4136,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 45,
+      "content_characters": 3978,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 46,
+      "content_characters": 3444,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 47,
+      "content_characters": 3561,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 48,
+      "content_characters": 3836,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 49,
+      "content_characters": 3263,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 50,
+      "content_characters": 2107,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 51,
+      "content_characters": 80,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 52,
+      "content_characters": 3510,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 53,
+      "content_characters": 3437,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 54,
+      "content_characters": 4092,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 55,
+      "content_characters": 3078,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 56,
+      "content_characters": 3554,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 57,
+      "content_characters": 3511,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 58,
+      "content_characters": 485,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 59,
+      "content_characters": 2781,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 60,
+      "content_characters": 3127,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 61,
+      "content_characters": 3591,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 62,
+      "content_characters": 2156,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 63,
+      "content_characters": 81,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 64,
+      "content_characters": 2814,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 65,
+      "content_characters": 2810,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 66,
+      "content_characters": 2629,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 67,
+      "content_characters": 73,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 68,
+      "content_characters": 2024,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 69,
+      "content_characters": 2977,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 70,
+      "content_characters": 2013,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 71,
+      "content_characters": 106,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 72,
+      "content_characters": 3406,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 73,
+      "content_characters": 3604,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 74,
+      "content_characters": 2897,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 75,
+      "content_characters": 1895,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 76,
+      "content_characters": 1946,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 77,
+      "content_characters": 2960,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 78,
+      "content_characters": 3998,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 79,
+      "content_characters": 4007,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 80,
+      "content_characters": 1827,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 81,
+      "content_characters": 112,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 82,
+      "content_characters": 2190,
+      "full_page_art": true
+    },
+    {
+      "book": "Manual",
+      "page": 83,
+      "content_characters": 2031,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 84,
+      "content_characters": 2113,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
       "page": 85,
-      "content_characters": 3424,
+      "content_characters": 2112,
       "full_page_art": false
     },
     {
       "book": "Manual",
       "page": 86,
+      "content_characters": 2201,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 87,
+      "content_characters": 863,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 88,
+      "content_characters": 3814,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 89,
+      "content_characters": 3842,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 90,
+      "content_characters": 4152,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 91,
+      "content_characters": 4180,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 92,
+      "content_characters": 2401,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 93,
+      "content_characters": 2994,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 94,
+      "content_characters": 3202,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 95,
+      "content_characters": 3296,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 96,
+      "content_characters": 3316,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 97,
+      "content_characters": 2574,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 98,
+      "content_characters": 1917,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 99,
+      "content_characters": 1791,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 100,
+      "content_characters": 3535,
+      "full_page_art": false
+    },
+    {
+      "book": "Manual",
+      "page": 101,
       "content_characters": 387,
       "full_page_art": true
     },
     {
       "book": "Manual",
-      "page": 87,
+      "page": 102,
       "content_characters": 108,
       "full_page_art": true
     },
@@ -552,54 +643,60 @@
     {
       "book": "Protagonistas",
       "page": 2,
-      "content_characters": 3057,
+      "content_characters": 3241,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 3,
-      "content_characters": 3021,
+      "content_characters": 1054,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 4,
-      "content_characters": 2160,
+      "content_characters": 3021,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 5,
-      "content_characters": 2031,
+      "content_characters": 2160,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 6,
-      "content_characters": 2113,
+      "content_characters": 2031,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 7,
-      "content_characters": 2112,
+      "content_characters": 2113,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 8,
-      "content_characters": 2201,
+      "content_characters": 2112,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 9,
-      "content_characters": 1252,
+      "content_characters": 2201,
       "full_page_art": false
     },
     {
       "book": "Protagonistas",
       "page": 10,
+      "content_characters": 1252,
+      "full_page_art": false
+    },
+    {
+      "book": "Protagonistas",
+      "page": 11,
       "content_characters": 387,
       "full_page_art": true
     }

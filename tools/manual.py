@@ -202,6 +202,24 @@ def sync():
     pres = json.loads((root / 'content/presentations.json').read_text())
     story['chapters'].append({'id': 'presentaciones', 'title': 'Rostros ante la lámpara', 'audience': 'gm', 'sections': [
         {'title': n, 'body': '<blockquote>' + ''.join(f'<p>{p}</p>' for p in ps) + '</blockquote>'} for n, ps in pres.items()]})
+    # Las tablas de consulta de Foundry (diarios «figure/…») salen de las tablas del Markdown: antes eran copia a mano y se quedaron
+    # en la 1.x (el sello aún se rompía «matando a alguien»). (id, archivo, línea que precede a la tabla)
+    def md_table(fname, marker):
+        lines = (root / 'content/manual' / fname).read_text().split('\n')
+        i = next(k for k, l in enumerate(lines) if l.strip() == marker)
+        rows = []
+        for l in lines[i + 1:]:
+            if not l.startswith('|'):
+                if rows: break
+                continue
+            rows.append([re.sub(r'[*_`]', '', c).strip() for c in l.strip().strip('|').split('|')])
+        return rows[0], [r for r in rows[2:]]
+    for fig in story.get('figures', []):
+        fname, marker = {'cronologia': ('10-herramientas.md', '## Cronología de los hechos'),
+                         'matriz-pistas': ('10-herramientas.md', '## Matriz de pistas y rutas redundantes'),
+                         'sellos': ('02-rey.md', ':::caja Qué rompe cada sello'),
+                         'relaciones': ('10-herramientas.md', '## Qué quiere cada voz')}[fig['id']]
+        fig['headers'], fig['rows'] = md_table(fname, marker)
     (root / 'content/narrative.json').write_text(json.dumps(story, ensure_ascii=False, indent=1))
     direction = json.loads((root / 'content/direction.json').read_text())
     where = {}
@@ -564,7 +582,7 @@ def build_manual(name='El-Trono-de-la-Sed-Manual'):
     story = load('content/narrative.json'); actors = load('content/actors.json'); secrets = load('content/personal-secrets.json')
     heroes = [a for a in actors if a['type'] == 'litm-character']
     front = ('<div class="front"><h1>Índice</h1><div class="lead">Un funeral sin nombre, una corte bajo la arena y la decisión de quién merece ser recordado.</div>@@TOC@@'
-             '<p style="margin-top:8mm;font-size:9.4pt;text-align:left">MANUEL ROMERA · PROYECTO MR · Edición 1.2.0 · Para Legend in the Mist en Foundry VTT.</p></div>')
+             '<p style="margin-top:8mm;font-size:9.4pt;text-align:left">MANUEL ROMERA · PROYECTO MR · Edición 2.0.0 · Para Legend in the Mist en Foundry VTT.</p></div>')
     body = [chapter_html(c) for c in chapters]
     body.append(plate_html('lamina-corazon', 'Lo que aún puede salvarse', 'Los protagonistas', 'La piedra recuerda el peso de cada nombre. Vosotros decidís quién vuelve a pronunciarlo.'))
     body.append('<div class="chapter"><div class="head" data-run="LOS CINCO PROTAGONISTAS"><div class="num">APÉNDICE D</div><h1 id="heroes">Los cinco protagonistas</h1></div>' + hero_sheet(heroes[0], secrets, True) + '</div>')

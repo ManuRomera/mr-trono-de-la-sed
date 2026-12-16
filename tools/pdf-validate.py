@@ -49,7 +49,11 @@ for name,doc in [('Manual',manual),('Protagonistas',players)]:
   chars=[w for w in page.get_text('words') if 42<w[1] and w[3]<r.height-43]
   nchars=sum(len(w[4]) for w in chars)
   if nchars<20 and not big:empty.append(name+' '+str(i+1))
-  if nchars<500 and not big:sparse.append(name+' '+str(i+1))
+  # Última página de un capítulo, parte o del índice: puede quedar corta porque lo siguiente abre página. Una página corta en
+  # mitad de un capítulo sí es un desborde.
+  sig=doc[i+1].get_text().replace(' ','') if i+1<len(doc) else ''
+  fin=any(k in sig for k in ('CAPÍTULO','PARTE','INTRODUCCIÓN','APÉNDICE','EPÍLOGO'))
+  if nchars<500 and not big and not fin:sparse.append(name+' '+str(i+1))
   pages.append({'book':name,'page':i+1,'content_characters':nchars,'full_page_art':big})
 report={'narrative_paragraphs_checked':paragraphs,'missing_content':missing,'empty_content_pages':empty,'sparse_content_pages':sparse,'manual_pages':len(manual),'player_pages':len(players),'full_page_art_manual':[p['page'] for p in pages if p['book']=='Manual' and p['full_page_art']],'new_artworks':len({d['source'] for d in json.loads((root/'docs/art-v3-assets.json').read_text())}),'pages':pages}
 (root/'docs/pdf-source-coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps({k:v for k,v in report.items() if k!='pages'},ensure_ascii=False));raise SystemExit(bool(missing or empty or sparse))

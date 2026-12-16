@@ -132,7 +132,7 @@
     },
     {
      "title": "Ganchos de aventura",
-     "body": "<p>La aventura empieza con los protagonistas en el funeral de Hori. Si quieres jugarla con otros personajes o integrarla en una campaña, estos cinco ganchos pueden sustituir a la primera escena:</p><ul><li><b>Un funeral al que llaman.</b> Panehsy, el escriba, ha organizado una ceremonia y no consigue decir el nombre del difunto. Pide ayuda a quien conozca los registros del templo, o a quien tenga fama de saber guardar silencio. <i>Hace entrar a los héroes en M1.</i></li><li><b>Una deuda con Tia.</b> La embalsamadora debe a los héroes un favor y necesita que alguien compruebe una resina que ella misma vendió y que no debía usarse para un entierro. <i>Los lleva al taller (M3).</i></li><li><b>Una taza de más.</b> Nefru lleva ocho días poniendo dos platos en la mesa. Pide a alguien de confianza que le diga si está perdiendo la razón. <i>Los lleva a M4.</i></li><li><b>Una carta sin respuesta.</b> Un familiar de uno de los héroes escribió desde Muhar hace semanas y nadie ha vuelto a mencionarlo. Cuando el héroe llega, nadie lo recuerda. <i>Los lleva a M2, con Panehsy.</i></li><li><b>Un encargo del templo.</b> Serekh necesita a alguien ajeno a su jerarquía que investigue el uso fraudulento de un sello funerario. Paga por adelantado y promete discreción. <i>Los lleva a M5.</i></li></ul>"
+     "body": "<p>La aventura empieza con los protagonistas en el funeral de Hori. Si quieres jugarla con otros personajes o integrarla en una campaña, estos cinco ganchos pueden sustituir a la primera escena:</p><ul><li><b>Un funeral al que llaman.</b> Panehsy, el escriba, ha organizado una ceremonia y no consigue decir el nombre del difunto. Pide ayuda a quien conozca los registros del templo o sepa guardar silencio. <i>Hace entrar a los héroes en M1.</i></li><li><b>Una deuda con Tia.</b> La embalsamadora debe un favor a los héroes: quiere que comprueben una resina que vendió y que no debía usarse en un entierro. <i>Los lleva al taller (M3).</i></li><li><b>Una taza de más.</b> Nefru lleva ocho días poniendo dos platos en la mesa. Pide a alguien de confianza que le diga si está perdiendo la razón. <i>Los lleva a M4.</i></li><li><b>Una carta sin respuesta.</b> Un familiar de un héroe escribió desde Muhar hace semanas y nadie ha vuelto a nombrarlo. Cuando el héroe llega, nadie lo recuerda. <i>Los lleva a M2, con Panehsy.</i></li><li><b>Un encargo del templo.</b> Serekh necesita a alguien ajeno al templo que investigue el uso fraudulento de un sello funerario. Paga por adelantado. <i>Los lleva a M5.</i></li></ul>"
     }
    ]
   },
@@ -915,27 +915,27 @@
    "rows": [
     [
      "Las víctimas siguen vivas",
-     "Comida en los registros",
-     "Testimonio de Nefru",
-     "Huellas de la procesión"
+     "El pan devuelto del resguardo (M1, M2)",
+     "Resina para cuerpos que respiran (M3) y testimonio de Nefru (M4)",
+     "Respiraciones y pan en el cortejo (M5b)"
     ],
     [
      "El príncipe ofrece ecos",
-     "Falso Nebu sin reflejo",
-     "El eco no conoce un recuerdo privado",
-     "Voluntad independiente de Merit"
+     "La voz del Laberinto repite un error (L)",
+     "La voz de Seneb no sabe cambiar de respuesta (C2)",
+     "Khety elige su propia prueba (P1); Merit sí cambia de opinión"
     ],
     [
      "Existen dos prisiones",
-     "Siete ranuras del pozo",
-     "Inscripciones de Merit",
-     "Notas del rito de Khety"
+     "Siete ranuras y dos puertas del pozo (M6)",
+     "Inscripciones de Merit (C3, C6)",
+     "Notas del rito de Khety (P1)"
     ],
     [
      "Merit se negó libremente",
-     "Texto de la pluma al limpiar la cera",
-     "Inscripción de la galería",
-     "Testimonio del eco ante el cofre"
+     "Texto de la pluma al limpiar la cera (M3)",
+     "Inscripción de la galería (C3)",
+     "Testimonio del eco ante el cofre (P3)"
     ]
    ],
    "note": "Una acción razonable obtiene la pista esencial. Una tirada decide el coste, la posición o el peligro, nunca elimina la única vía de investigación."
@@ -947,19 +947,19 @@
     "Elemento",
     "Cómo se mantiene",
     "Qué puede romperlo",
-    "Qué NO basta"
+    "Qué no basta"
    ],
    "rows": [
     [
      "Sello de los sacerdotes",
      "Impedir que el séptimo nombre llegue al altar",
-     "Séptimo nombre robado, contenido en la vasija ritual y presentado",
-     "Matar a alguien o reunir siete comensales"
+     "Séptimo nombre robado, contenido en la vasija ritual y presentado por un sacerdote consagrado",
+     "Matar a alguien, reunir siete comensales o que se apague una luz"
     ],
     [
      "Sello de Merit",
      "Conservar un testimonio auténtico de su identidad y su negativa",
-     "Destruir soportes y quebrar a los testigos mediante hechos jugados",
+     "Destruir todos los soportes y quebrar a todos los testigos mediante hechos jugados",
      "Que Neb-Sekhem escuche su nombre"
     ],
     [
@@ -972,7 +972,7 @@
      "Corazón y nombres",
      "Resolver cada problema de forma independiente",
      "Destruir el corazón elimina al príncipe; liberar las vasijas restituye identidades",
-     "Destruir al vampiro no abre automáticamente las vasijas"
+     "Destruir al vampiro no abre las vasijas"
     ]
    ]
   },
