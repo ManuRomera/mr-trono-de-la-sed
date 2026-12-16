@@ -67,7 +67,7 @@ Neb-Sekhem no es un villano al que se derrota: es un **rey que se cree dios**, y
 
 El panel de hitos incluye, solo para el Narrador, **las siete luces del altar**: seis con la marca de un cautivo, que se encienden cuando recupera su nombre, y una sin marca. Cuentan lo que ha ocurrido, no el tiempo:
 
-<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="Panel con las siete luces del altar y los hitos" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="El banquete con la barra de MR- Dirección, sus efectos de escena y el panel con las siete luces del altar y los hitos" width="100%"></p>
 
 ## 🌘 Ambiente y hitos
 
