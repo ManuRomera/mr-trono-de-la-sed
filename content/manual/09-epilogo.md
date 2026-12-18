@@ -6,7 +6,9 @@ sub: Lo que vuelve a Muhar depende de los nombres que hayan sido sostenidos. Sie
 plate: scene-amanecer | Nadie debería ser una ausencia | EPÍLOGO · LOS AMANECERES | Lo que vuelve a Muhar depende de los nombres que hayan sido sostenidos.
 run: Epílogo
 ---
-Esta aventura no termina con una victoria: termina con una consecuencia. Antes de escoger el final, comprueba los **cuatro hechos** —corazón, personas y nombres, testimonio de Merit, custodia— y combina los resultados. Los finales que siguen no son compartimentos estancos: un corazón destruido con tres nombres liberados da una victoria incompleta, y eso está bien. Cada uno termina con una escena para las víctimas, otra para los aliados y una pregunta para cada héroe. Un final puede llegar después de muchas visitas o en la primera noche; puede ser también una pausa larga de la que la mesa decida volver.
+Esta aventura no termina con una victoria: termina con una consecuencia. Antes de escoger el final, comprueba los **cuatro hechos** —corazón, personas y nombres, testimonio de Merit, custodia— y combina los resultados. Los finales que siguen no son compartimentos estancos: un corazón destruido con tres nombres liberados da una victoria incompleta, y eso está bien.
+
+Cada uno termina con una escena para las víctimas, otra para los aliados y una pregunta para cada héroe. Un final puede llegar después de muchas visitas o en la primera noche; puede ser también una pausa larga de la que la mesa decida volver.
 
 ## F0. Los que volvieron sin prometer nada
 **Cuándo.** El grupo ha salvado a varias personas, ha impedido la coronación y vuelve a casa. El corazón sigue allí. Nadie firma un pacto, se entrega a la custodia ni se lo lleva. Si sobrevive algún sello, el príncipe sigue preso. Es un final completo, y en una partida abierta tiene un valor especial: la mesa puede cerrar aquí o volver por decisión propia.
@@ -28,7 +30,9 @@ Si ya están todos a salvo y reconocidos, el segundo montón contiene el registr
 >
 > Hori se detiene donde empieza la arena del camino. Dice su nombre antes de que nadie se lo pregunte. La voz le sale áspera. Lo repite una vez, más bajo, con una mano en el pecho. Panehsy espera sin adelantarse a terminar la frase. Por encima de los tejados, el primer borde del sol toca los toldos. Esta vez, cuando alguien llama desde una puerta, hay una respuesta.
 
-Las seis personas vuelven con dificultades, amistades y exigencias propias. Panehsy reconstruye los registros mediante varias manos. Nefru y Beset discuten sobre quién cargó con el miedo de la otra. Tia coloca un cuenco de agua en el umbral sin explicación. Si Khety vive, declara lo que hizo y afronta la respuesta de quienes dañó. Serekh puede intentar apropiarse del relato, pero el grupo conserva testigos. La victoria no borra el duelo de los héroes: demuestra que no necesitan repetir el crimen para responder a él.
+Las seis personas vuelven con dificultades, amistades y exigencias propias. Panehsy reconstruye los registros mediante varias manos. Nefru y Beset discuten sobre quién cargó con el miedo de la otra. Tia coloca un cuenco de agua en el umbral sin explicación.
+
+Si Khety vive, declara lo que hizo y afronta la respuesta de quienes dañó. Serekh puede intentar apropiarse del relato, pero el grupo conserva testigos. La victoria no borra el duelo de los héroes: demuestra que no necesitan repetir el crimen para responder a él.
 
 ## F2. El corazón roto
 **Cuándo.** El corazón se destruye, pero quedan nombres atrapados o dispersos. Neb-Sekhem ya no puede recuperarlos ni alimentar su corte. Las víctimas están a salvo de él, aunque su reconocimiento siga incompleto. No conviertas este desenlace en una condena eterna salvo que el grupo destruya de forma consciente todas las rutas de recuperación y acepte ese tono: las marcas, objetos y relaciones dejan un trabajo posible.
@@ -49,21 +53,27 @@ Merit no llama hermoso al sacrificio ni promete que el tiempo lo hará fácil. A
 
 > El príncipe firma al final de la hoja. No parece derrotado. Tampoco parece satisfecho. Por primera vez en toda la noche, alguien ha conseguido que escriba exactamente lo que prometió.
 
-Los héroes conservan una vida moralmente incómoda, no una etiqueta de maldad impuesta por el Narrador. Serekh puede denunciar el acuerdo; las víctimas pueden agradecer su libertad y cuestionar el precio. Khety ve que un trato verificado no equivale a su fe ciega. Merit decide si su eco permanece para vigilar los términos o si existe otra custodia. El epílogo debe mostrar una primera demanda del pacto y preguntar cómo se preparan para responder. No consumas inmediatamente el peor futuro posible: deja que la decisión tenga historia.
+Los héroes conservan una vida moralmente incómoda, no una etiqueta de maldad impuesta por el Narrador. Serekh puede denunciar el acuerdo; las víctimas pueden agradecer su libertad y cuestionar el precio. Khety ve que un trato verificado no equivale a su fe ciega.
+
+Merit decide si su eco permanece para vigilar los términos o si existe otra custodia. El epílogo debe mostrar una primera demanda del pacto y preguntar cómo se preparan para responder. No consumas inmediatamente el peor futuro posible: deja que la decisión tenga historia.
 
 ## F5. Dos reyes para una sola tumba
 **Cuándo.** Serekh o los servidores de Ankhtepot obtienen el corazón intacto. El príncipe puede continuar preso mientras exista el testimonio de Merit; si el sello sacerdotal ha caído, la custodia del corazón se vuelve una herramienta política. Explica qué saben los héroes y evita afirmar que el traslado concede por sí solo un poder no establecido.
 
 > Los custodios envuelven el cofre con tanto cuidado que parece una criatura dormida. Serekh recibe el peso entre las manos. «Esto ya no os concierne», dice. La madera responde con un latido.
 
-Las víctimas pueden quedar libres y Muhar puede celebrar una victoria real. A la vez, los registros del operativo podrían clasificarse o desaparecer. Panehsy decide si conserva una copia; Tia pide que alguien recuerde dónde fue llevado el cofre. Nefru insiste en que los salvados no deban gratitud política. Merit advierte que cambiar de custodio no convierte el dominio en consentimiento. Los héroes describen si aceptan el orden impuesto, guardan pruebas o preparan una vigilancia. Ankhtepot no aparece para agradecerles ni castigarlos personalmente.
+Las víctimas pueden quedar libres y Muhar puede celebrar una victoria real. A la vez, los registros del operativo podrían clasificarse o desaparecer. Panehsy decide si conserva una copia; Tia pide que alguien recuerde dónde fue llevado el cofre.
+
+Nefru insiste en que los salvados no deban gratitud política. Merit advierte que cambiar de custodio no convierte el dominio en consentimiento. Los héroes describen si aceptan el orden impuesto, guardan pruebas o preparan una vigilancia. Ankhtepot no aparece para agradecerles ni castigarlos personalmente.
 
 ## F6. La noche sin final
 **Cuándo.** Los siete nombres han roto el sello sacerdotal y todos los testimonios auténticos de Merit han sido destruidos o borrados por acontecimientos jugados. Si un héroe conserva conscientemente la verdad, este final todavía no puede producirse: no olvides una copia para conseguir el desenlace más oscuro. Neb cruza el pozo y puede extender su corte por Har’Akir, sin escapar de Ravenloft.
 
 > Por primera vez, los pies del príncipe tocan la arena del exterior. No hay trueno. No cae ninguna estrella. Un hombre que jamás pidió permiso contempla una ciudad dormida y decide que le pertenece.
 
-La huida sigue siendo jugable. Un héroe puede salvar una vasija, sacar a un cautivo, proteger a Henut o impedir que todos los testigos mueran. Panehsy esconde hojas entre mercancías, Nefru organiza refugios y Tia enseña a los vecinos a conservar nombres con varias voces. Serekh reúne una respuesta que también amenaza a los inocentes. Si Khety vive, su elección final puede ser huir, colaborar con el nuevo señor o reparar algo sin esperanza de absolución. Cierra con resistencia concreta, no con la declaración de que todas las decisiones fueron inútiles.
+La huida sigue siendo jugable. Un héroe puede salvar una vasija, sacar a un cautivo, proteger a Henut o impedir que todos los testigos mueran. Panehsy esconde hojas entre mercancías, Nefru organiza refugios y Tia enseña a los vecinos a conservar nombres con varias voces.
+
+Serekh reúne una respuesta que también amenaza a los inocentes. Si Khety vive, su elección final puede ser huir, colaborar con el nuevo señor o reparar algo sin esperanza de absolución. Cierra con resistencia concreta, no con la declaración de que todas las decisiones fueron inútiles.
 
 ## Preguntas de epílogo para los héroes
 Plantea a cada jugador en juego su pregunta y deja que la responda en su turno. Ningún epílogo exige redención completa. Cada jugador nombra además un cambio en su relación con otro héroe y una cosa pequeña que sigue siendo la misma.

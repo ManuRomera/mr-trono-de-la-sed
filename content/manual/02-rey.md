@@ -34,7 +34,9 @@ Neb-Sekhem persigue cinco metas. Trabaja en ellas cuando tiene una ocasión, un 
 Para llegar a ellas necesita testigos: personas que acepten su relato. Por eso el banquete no busca completar un sacrificio. Busca reclutar a los héroes contra sus propios recuerdos.
 
 ### Cómo interpretarlo
-Neb-Sekhem es amable en la forma y monstruoso en la lógica. No grita, no amenaza y casi nunca miente de manera que se pueda demostrar: sus mentiras son *parcialmente ciertas*. Concede favores pequeños y verdaderos —agua limpia, el paradero de un objeto, una habitación segura, la salida de una persona— para que sus peticiones grandes parezcan una continuación natural. **Su mejor promesa es la que puede cumplir**, y por eso una mesa que desconfía de él todavía puede tener buenas razones para negociar. Evita llamar sirviente a nadie: dice huésped, amigo, custodio, como si el vocabulario pudiera absolver el dominio.
+Neb-Sekhem es amable en la forma y monstruoso en la lógica. No grita, no amenaza y casi nunca miente de manera que se pueda demostrar: sus mentiras son *parcialmente ciertas*. Concede favores pequeños y verdaderos —agua limpia, el paradero de un objeto, una habitación segura, la salida de una persona— para que sus peticiones grandes parezcan una continuación natural.
+
+**Su mejor promesa es la que puede cumplir**, y por eso una mesa que desconfía de él todavía puede tener buenas razones para negociar. Evita llamar sirviente a nadie: dice huésped, amigo, custodio, como si el vocabulario pudiera absolver el dominio.
 
 Si lo halagan, se vuelve preciso y concede más. Si lo insultan, pregunta qué ganan con ello. Si le muestran una contradicción, cambia de interlocutor. Si alguien ayuda a otro sin cobrar un precio, se queda callado un instante: esa conducta amenaza su idea del mundo. Cuando descubren una mentira, no la borra con una habilidad nueva; cambia de argumento: «Una voz que os consuela vale más que un silencio verdadero». Esa frase revela su moral.
 
@@ -76,11 +78,11 @@ Usa al menos tres a lo largo de la aventura. Ninguna es un ataque: son **leccion
 
 | Cuándo | Qué ocurre |
 |---|---|
-| **M7 · La invitación** | Cada sobre contiene el nombre del héroe escrito con una letra que no es de ningún escriba. Debajo hay **una segunda línea en blanco**. Pregunta en privado al jugador qué teme ver escrito ahí; si le gusta la idea, puede verlo él solo. El anfitrión sigue sin saberlo. |
-| **C2 · La cena** | Neb recita lo último que cada héroe dijo desde que pisó la escalera del pozo, palabra por palabra. «No os asustéis. Hace mucho que aprendí a escuchar.» Lo anterior lo pregunta como si lo supiera. |
-| **C2/P4 · El Primer Gesto** | Si alguien lo ataca, lo insulta o le da la espalda, **la corte se inclina**: los servidores, los Borrados, las lámparas. La sombra del héroe se arrodilla. Neb ni se mueve. |
-| **C2 · La sed** | Cuando un héroe empieza a pronunciar un nombre que él no quiere oír, Neb bebe y la superficie de su copa baja al mismo ritmo que se seca aquella garganta. |
-| **P4 · La salida** | Si el grupo se ha ganado la salida y el príncipe sigue presente, levanta una mano: «Dejadlos pasar». El corredor ya está vacío. |
+| **La invitación** | Cada sobre contiene el nombre del héroe escrito con una letra que no es de ningún escriba. Debajo hay **una segunda línea en blanco**. Pregunta en privado al jugador qué teme ver escrito ahí; si le gusta la idea, puede verlo él solo. El anfitrión sigue sin saberlo. |
+| **En la cena** | Neb recita lo último que cada héroe dijo desde que pisó la escalera del pozo, palabra por palabra. «No os asustéis. Hace mucho que aprendí a escuchar.» Lo anterior lo pregunta como si lo supiera. |
+| **El Primer Gesto** | Si alguien lo ataca, lo insulta o le da la espalda, **la corte se inclina**: los servidores, los Borrados, las lámparas. La sombra del héroe se arrodilla. Neb ni se mueve. |
+| **La sed** | Cuando un héroe empieza a pronunciar un nombre que él no quiere oír, Neb bebe y la superficie de su copa baja al mismo ritmo que se seca aquella garganta. |
+| **La salida** | Si el grupo se ha ganado la salida y el príncipe sigue presente, levanta una mano: «Dejadlos pasar». El corredor ya está vacío. |
 
 Esa última orden puede sonar generosa o desesperada según quién abrió primero la puerta. Si de verdad les ha perdonado la vida por algo que quiere conservar, deja que exista también esa deuda.
 
@@ -108,7 +110,7 @@ Al empezar, las seis lámparas de los cautivos están apagadas y la séptima esp
 ### Cómo decidir el resultado del rito sin consultar un reloj
 | Pregunta | Resolución |
 |---|---|
-| ¿Hay alguien a quien extraerle el nombre, un oficiante consagrado y una vasija marcada disponible? | Si falta algo, muestra lo que falta. Si se reúnen los requisitos y el oficiante intenta el rito, juega **P5**: nombrar, atraer y sellar. Cada paso admite intervención. |
+| ¿Hay alguien a quien extraerle el nombre, un oficiante consagrado y una vasija marcada disponible? | Si falta algo, muestra lo que falta. Si se reúnen los requisitos y el oficiante intenta el rito, juega la coronación[[P5]]: nombrar, atraer y sellar. Cada paso admite intervención. |
 | ¿El nombre ya estaba extraído? | Empieza por el primer acto pendiente. Si el recipiente ya está encajado, queda por completar la presentación ritual. No lo muevas sin causa. |
 | ¿Se completó la entrega? | Solo entonces cae el sello sacerdotal. Retirar la vasija vacía, proteger a Henut o conseguir que Khety desista cambia el desarrollo. |
 | ¿Queda inscripción, marca en la pluma, eco consciente, copia auténtica o testigo que conserve la identidad y la negativa de Merit? | Si queda alguno, el sello de Merit permanece. Romper la placa después de que la hayan comprendido no borra lo aprendido. |
@@ -120,7 +122,9 @@ Al empezar, las seis lámparas de los cautivos están apagadas y la séptima esp
 ## La sed de la corte
 En la primera página del cuaderno, ofrecer agua es cuidar de los vivos. En la corte también: **el agua es una decisión de cuidado, no un contador**. La sed no se acumula por estar abajo ni por entretenerse, y nunca deja a un héroe fuera del desenlace.
 
-**La sed como amenaza.** Cuando Neb intente quitarle la voz a alguien que está pronunciando un nombre, muestra la superficie de su copa bajando al mismo ritmo que la otra garganta se seca. Deja que puedan intervenir. Si procede, usa una consecuencia de la acción: *sed-2*, *voz-seca-2*. Si la siguiente marca alcanzaría el nivel 5, no la apliques: ofrece otro peligro que puedan abordar, como que un servidor se lleve el recipiente que estaban abriendo. Esta salvaguarda es una decisión del módulo para conservar el tono: aquí la sed amenaza la voz, no la vida.
+**La sed como amenaza.** Cuando Neb intente quitarle la voz a alguien que está pronunciando un nombre, muestra la superficie de su copa bajando al mismo ritmo que la otra garganta se seca. Deja que puedan intervenir. Si procede, usa una consecuencia de la acción: *sed-2*, *voz-seca-2*.
+
+Si la siguiente marca alcanzaría el nivel 5, no la apliques: ofrece otro peligro que puedan abordar, como que un servidor se lleve el recipiente que estaban abriendo. Esta salvaguarda es una decisión del módulo para conservar el tono: aquí la sed amenaza la voz, no la vida.
 
 - **Agua de Muhar.** Beberla o compartirla puede devolver la voz cuando la causa es la sed de la corte. Si la acción está en disputa, resuélvela con el sistema. Tras una visita a la superficie, respeta las provisiones que hayan decidido traer.
 - **Agua del anfitrión.** Es real, segura y no sacia. Ofrece un alivio concreto: mientras un invitado bebe de ella, Neb se compromete en público a escuchar a quien aquel señale hasta que haya terminado de hablar. Beber no entrega el nombre ni genera un pacto secreto.
@@ -146,12 +150,16 @@ La aventura se apoya en dos sellos independientes. No los confundas: el misterio
 ### El primer sello: una voluntad recordada
 El sello de Merit protege el corazón y retiene al vampiro mientras exista un testimonio auténtico de quién fue ella y de su negativa. No basta una sílaba casual ni un nombre elegido al azar. Tres soportes lo sostienen: la inscripción de la galería, la marca escondida en la pluma de Tia y la voz del eco. Cualquiera que comprenda y conserve uno de ellos se convierte en testigo; no necesita pertenecer a una orden ni repetir un rito diario.
 
-Aprender la verdad *refuerza* la prisión, porque multiplica los custodios. No lo reviertas para forzar un final: el vampiro tendrá que localizar y destruir los soportes o quebrar a los testigos mediante amenazas, engaños y decisiones jugadas. Puede tentar al grupo para que acepte que la voz de Merit sea borrada, pero no borra automáticamente lo aprendido. Conservar una copia comprendida mantiene el sello; guardarla sin leerla protege un soporte, aunque todavía no convierte al portador en testigo consciente. Las copias cuya existencia ignora están a salvo.
+Aprender la verdad *refuerza* la prisión, porque multiplica los custodios. No lo reviertas para forzar un final: el vampiro tendrá que localizar y destruir los soportes o quebrar a los testigos mediante amenazas, engaños y decisiones jugadas.
+
+Puede tentar al grupo para que acepte que la voz de Merit sea borrada, pero no borra automáticamente lo aprendido. Conservar una copia comprendida mantiene el sello; guardarla sin leerla protege un soporte, aunque todavía no convierte al portador en testigo consciente. Las copias cuya existencia ignora están a salvo.
 
 ### El segundo sello: siete nombres robados
 Los sacerdotes de Ankhtepot encerraron al príncipe mediante siete cavidades rituales situadas en el acceso de la corte. Seis nombres extraídos abrieron ya sus fisuras. Un séptimo nombre robado, depositado en la vasija vacía y presentado en el altar, rompe este sello. No basta matar a una séptima persona, derramar sangre cualquiera ni contar siete asistentes a la cena: hace falta el rito específico de extracción y el recipiente marcado.
 
-**Las seis cicatrices quedan.** Las fisuras se abrieron cuando se robaron los seis nombres, y siguen abiertas aunque sus dueños los recuperen: lo que el rito necesita es el séptimo. Por eso liberar un nombre no impide por sí solo la coronación, pero cada persona liberada puede intervenir en ella (P5): reconocer una orden, impugnar un falso consentimiento o guiar a otra hacia la salida. Si prefieres que devolver un nombre repare su fisura e imposibilite la coronación, decláralo al empezar y aplícalo en todos los textos; no mezcles ambas lecturas.
+**Las seis cicatrices quedan.** Las fisuras se abrieron cuando se robaron los seis nombres, y siguen abiertas aunque sus dueños los recuperen: lo que el rito necesita es el séptimo.
+
+Por eso liberar un nombre no impide por sí solo la coronación, pero cada persona liberada puede intervenir en ella[[P5]]: reconocer una orden, impugnar un falso consentimiento o guiar a otra hacia la salida. Si prefieres que devolver un nombre repare su fisura e imposibilite la coronación, decláralo al empezar y aplícalo en todos los textos; no mezcles ambas lecturas.
 
 Henut, una lavandera adulta que identificó a Khety durante una desaparición, es la candidata inicial. Nefru conoce el peligro y puede advertir al grupo. Si Henut queda protegida, no aparece otro secuestro consumado fuera de escena: Khety debe elegir una nueva tentativa visible, negociar o desistir. Un héroe puede ofrecerse; explica antes el riesgo y mantén siempre la posibilidad de interrumpir el rito.
 
@@ -176,7 +184,9 @@ Si lo presionan. Una amenaza contra la sandalia lo vuelve imprudente; una promes
 
 Su hijo murió de una enfermedad que no pudo aliviar. Khety encontró el pozo intentando sepultar una ofrenda en privado; una voz con el timbre del niño le pidió ayuda. Se dijo que la primera víctima estaría cuidada, que la segunda permitiría reparar la primera entrega, que la sexta ya hacía imposible volver atrás. Quiere recuperar a Nebu y, por debajo de ese deseo, quiere que alguien le permita dejar de intentarlo sin decir que lo ha abandonado.
 
-Sospecha que la voz no es auténtica, pero no lo ha admitido ni ante sí mismo. Sabe que el funeral de Hori es falso. Compró resina a Tia y utilizó la compasión de Nefru para acercarse a Beset. Conoce a Zahra del templo y teme su mirada más que cualquier amenaza física. En Muhar sigue atendiendo a vecinos de verdad (ver **V1**): el cuidado y el crimen conviven en él. Puede traicionar de nuevo si cree que el eco de su hijo está en peligro, pero debe decidirlo en escena. **No uses su dolor para borrar su responsabilidad por seis secuestros.**
+Sospecha que la voz no es auténtica, pero no lo ha admitido ni ante sí mismo. Sabe que el funeral de Hori es falso. Compró resina a Tia y utilizó la compasión de Nefru para acercarse a Beset. Conoce a Zahra del templo y teme su mirada más que cualquier amenaza física.
+
+En Muhar sigue atendiendo a vecinos de verdad[[V1]]: el cuidado y el crimen conviven en él. Puede traicionar de nuevo si cree que el eco de su hijo está en peligro, pero debe decidirlo en escena. **No uses su dolor para borrar su responsabilidad por seis secuestros.**
 
 Si la mesa prefiere dejar fuera el duelo infantil, cambia a Nebu por un mentor adulto fallecido y la sandalia por un sello heredado (apéndice C).
 
@@ -186,7 +196,9 @@ Hori, Paser, Tamerit, Kasa, Beset y Dedi **siguen vivas**. Están debilitadas, e
 **La corte necesita vivos a sus cautivos** y los alimenta: de ahí las entregas de pan y agua que aparecen en los registros. Nadie muere porque la mesa se entretenga con otra relación; los riesgos ya establecidos siguen teniendo efecto y los cuidados mejoran al salir. Si el grupo quiere cortar los envíos para presionar al rey, deja clara antes esa dependencia y permite organizar un suministro alternativo. Cada víctima tiene su ficha en el apéndice B, con la tabla que distingue **cuerpo, nombre y compañía**.
 
 ### Cómo se abre una vasija
-Una vasija se abre sin peligro si alguien pronuncia el nombre inscrito y ofrece un recuerdo verdadero o un objeto reconocido por su dueño. Es un procedimiento original de la aventura; se resuelve con las acciones del sistema cuando exista oposición. Una apertura en calma puede repetirse con cada persona sin una tirada por cabeza. Romperla sin preparación libera una identidad desorientada que todavía puede reunirse con su persona mediante una escena de búsqueda y reconocimiento. Una vasija puede viajar cerrada hasta su dueño y abrirse en casa. Destruir al vampiro no abre automáticamente las vasijas.
+Una vasija se abre sin peligro si alguien pronuncia el nombre inscrito y ofrece un recuerdo verdadero o un objeto reconocido por su dueño. Es un procedimiento original de la aventura; se resuelve con las acciones del sistema cuando exista oposición. Una apertura en calma puede repetirse con cada persona sin una tirada por cabeza.
+
+Romperla sin preparación libera una identidad desorientada que todavía puede reunirse con su persona mediante una escena de búsqueda y reconocimiento. Una vasija puede viajar cerrada hasta su dueño y abrirse en casa. Destruir al vampiro no abre automáticamente las vasijas.
 
 ### Cronología de seis ausencias
 Hace veinticuatro días, Khety encontró el pozo siguiendo una voz que imitaba a Nebu. Hace veinte, entregó a Paser, alfarero que había reparado una vasija del santuario. Dieciséis días atrás desapareció Kasa, porteador del almacén de lino. Hace doce, Tamerit aceptó asistir a una supuesta enferma. Hace ocho, Beset siguió a Khety para comprobar esas visitas. Hace cinco, Dedi vio entrar dos cargamentos en la misma tumba. Hace dos, Hori salió de noche para seguir el rastro que había dejado su hermano en unos registros.
@@ -197,7 +209,7 @@ El ataúd del funeral contiene el lino que Hori dejó preparado para un familiar
 Toda la aventura se sostiene sobre tres verdades. Entrega al menos una pista de cada una sin exigir una tirada; las demás permiten comprobarla o utilizarla contra una mentira.
 
 1. **Los desaparecidos siguen vivos.** En Har’Akir el Ka de los muertos también recibe pan y agua, así que una mesa atenta puede dudar de las entregas. Por eso hay pruebas domésticas: el dorso del resguardo de Panehsy lleva una corrección que nadie haría para un muerto —«El de las manos de barro devuelve el pan duro. Mojadlo antes»—; la resina de Tia sirve para cuerpos que respiran; Nefru oyó respiraciones en un traslado anterior.
-2. **El príncipe ofrece ecos, no resurrecciones.** Cada escena revela un límite distinto: en el Laberinto una voz repite una frase de un héroe, **error incluido**; en la cena, la voz de Seneb no sabe cambiar de pregunta; en P1, Khety elige su propia prueba y el eco de Nebu no puede contestarla; Merit, en cambio, niega, pregunta y cambia de opinión.
+2. **El príncipe ofrece ecos, no resurrecciones.** Cada escena revela un límite distinto: en el Laberinto una voz repite una frase de un héroe, **error incluido**; en la cena, la voz de Seneb no sabe cambiar de pregunta; ante la puerta[[P1]], Khety elige su propia prueba y el eco de Nebu no puede contestarla; Merit, en cambio, niega, pregunta y cambia de opinión.
 3. **Hay dos prisiones distintas.** Las muestran las siete ranuras del pozo y su relieve de dos puertas, las inscripciones de Merit y los protocolos incautados a Khety.
 
 Si el grupo interpreta mal algo, representa una contradicción concreta en lugar de corregirlo con la voz del Narrador. No repitas la conclusión salvo que la mesa esté atascada y pida ayuda.
@@ -210,12 +222,12 @@ Es su lugar **al empezar**. Después manda lo que se juegue.
 
 | d6 | La vasija vacía está… | Cómo la encuentran y qué cambia |
 |---|---|---|
-| 1 | En el cortejo, bajo un palanquín cubierto | Es el caso normal: se descubre en el cortejo (**M5b**). Si la destruyen, Khety necesita materiales y un trabajo visible para preparar un sustituto. |
-| 2 | Con Khety, atada al cinto bajo la capa | El cortejo no la lleva. Se descubre al enfrentarse a Khety (**V1**, **P1**); quien lo desarme puede quedársela. |
-| 3 | Ya encajada y oculta bajo arena en la séptima ranura | En el pozo (**M6**) alguien puede notar el brillo. Quitarla sin romperla da una ventaja real; dejarla ahorra a Khety el último acto del rito. |
-| 4 | En la sala de las vasijas, en el séptimo nicho | Solo se encuentra en **C5**, con las otras seis. |
-| 5 | En manos de Serekh, que la ha incautado a un servidor | Serekh la muestra en **M6** o la reclama como reliquia. Un acuerdo de prioridad de las víctimas se vuelve más valioso. |
-| 6 | En el taller de Tia, disfrazada de tarro de resina | Tia la guarda sin saberlo; la descubren en **M3**. Su vergüenza es real y su ayuda posterior, firme. |
+| 1 | En el cortejo, bajo un palanquín cubierto | Es el caso normal: se descubre en el cortejo[[M5b]]. Si la destruyen, Khety necesita materiales y un trabajo visible para preparar un sustituto. |
+| 2 | Con Khety, atada al cinto bajo la capa | El cortejo no la lleva. Se descubre al enfrentarse a Khety[[V1,P1]]; quien lo desarme puede quedársela. |
+| 3 | Ya encajada y oculta bajo arena en la séptima ranura | En el pozo[[M6]] alguien puede notar el brillo. Quitarla sin romperla da una ventaja real; dejarla ahorra a Khety el último acto del rito. |
+| 4 | En la sala de las vasijas, en el séptimo nicho | Solo se encuentra allí[[C5]], con las otras seis. |
+| 5 | En manos de Serekh, que la ha incautado a un servidor | Serekh la muestra en el pozo[[M6]] o la reclama como reliquia. Un acuerdo de prioridad de las víctimas se vuelve más valioso. |
+| 6 | En el taller de Tia, disfrazada de tarro de resina | Tia la guarda sin saberlo; la descubren allí[[M3]]. Su vergüenza es real y su ayuda posterior, firme. |
 
 ### Lectura B · Cómo abre la mesa el rey
 | d6 | El banquete empieza con… | Qué tentación va primero |
@@ -232,7 +244,7 @@ Si la tentación que sale corresponde a un héroe que no juega, conserva la imag
 ### Lectura C · El último argumento de Khety
 | d6 | Cuando lo acorralan, Khety dice… | Cómo se responde |
 |---|---|---|
-| 1 | «Los niños enfermos tampoco hablan siempre.» | La prueba de Nebu (**P1**) lo desarma sin humillarlo. |
+| 1 | «Los niños enfermos tampoco hablan siempre.» | La prueba de Nebu[[P1]] lo desarma sin humillarlo. |
 | 2 | «Si me detengo ahora, las seis habrán sufrido para nada.» | Una reparación concreta le ofrece una salida más honesta que la absolución. |
 | 3 | «Dejadme preguntarle una vez más. Si no responde, me detengo.» | Dale su oportunidad: el eco repetirá una frase que él ya ha dicho. |
 | 4 | «Serekh me quemará. Dejadme al menos terminar.» | Un acuerdo escrito con el inspector lo hace creíble. |
@@ -242,8 +254,8 @@ Si la tentación que sale corresponde a un héroe que no juega, conserva la imag
 ## Ganchos de aventura
 La aventura empieza con los protagonistas en el funeral de Hori. Si quieres jugarla con otros personajes o integrarla en una campaña, estos cinco ganchos pueden sustituir a la primera escena:
 
-- **Un funeral al que llaman.** Panehsy, el escriba, ha organizado una ceremonia y no consigue decir el nombre del difunto. Pide ayuda a quien conozca los registros del templo o sepa guardar silencio. *Hace entrar a los héroes en M1.*
-- **Una deuda con Tia.** La embalsamadora debe un favor a los héroes: quiere que comprueben una resina que vendió y que no debía usarse en un entierro. *Los lleva al taller (M3).*
-- **Una taza de más.** Nefru lleva ocho días poniendo dos platos en la mesa. Pide a alguien de confianza que le diga si está perdiendo la razón. *Los lleva a M4.*
-- **Una carta sin respuesta.** Un familiar de un héroe escribió desde Muhar hace semanas y nadie ha vuelto a nombrarlo. Cuando el héroe llega, nadie lo recuerda. *Los lleva a M2, con Panehsy.*
-- **Un encargo del templo.** Serekh necesita a alguien ajeno al templo que investigue el uso fraudulento de un sello funerario. Paga por adelantado. *Los lleva a M5.*
+- **Un funeral al que llaman.** Panehsy, el escriba, ha organizado una ceremonia y no consigue decir el nombre del difunto. Pide ayuda a quien conozca los registros del templo o sepa guardar silencio. *Lleva a los héroes al funeral[[M1]].*
+- **Una deuda con Tia.** La embalsamadora debe un favor a los héroes: quiere que comprueben una resina que vendió y que no debía usarse en un entierro. *Los lleva al taller[[M3]].*
+- **Una taza de más.** Nefru lleva ocho días poniendo dos platos en la mesa. Pide a alguien de confianza que le diga si está perdiendo la razón. *Los lleva a casa de Nefru[[M4]].*
+- **Una carta sin respuesta.** Un familiar de un héroe escribió desde Muhar hace semanas y nadie ha vuelto a nombrarlo. Cuando el héroe llega, nadie lo recuerda. *Los lleva al archivo de Panehsy[[M2]].*
+- **Un encargo del templo.** Serekh necesita a alguien ajeno al templo que investigue el uso fraudulento de un sello funerario. Paga por adelantado. *Los lleva al camino de los chacales[[M5]].*

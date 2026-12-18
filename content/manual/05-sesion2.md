@@ -10,7 +10,7 @@ La corte es un solo edificio y aprovecha su arquitectura: un vestíbulo que ofre
 
 Se puede bajar varias veces. La primera suele ser la cena; las siguientes, visitas con una intención: sacar a alguien, copiar la inscripción, abrir una vasija ante su dueño, hablar con un servidor. Cada vez, pregunta por dónde entran, con quién y qué quieren conseguir. La corte recuerda lo que pasó en la visita anterior.
 
-@@fig mapa-corte-piedra full cap="La Corte de las Siete Lenguas, grabado de orientación sobre piedra. 1 Vestíbulo (C1) · 2 Banquete (C2) · 3 Galería (C3) · 4 Dormitorio (C4) · 5 Vasijas (C5) · 6 Inscripción (C6) · 7 Cámara del Pesaje (P2). Los huecos en los muros son accesos; el plano no tiene escala métrica y no revela ninguna puerta secreta."
+@@fig mapa-corte-piedra full cap="La Corte de las Siete Lenguas, grabado de orientación sobre piedra. 1 Vestíbulo · 2 Banquete · 3 Galería · 4 Dormitorio · 5 Vasijas · 6 Inscripción · 7 Cámara del Pesaje. Los huecos en los muros son accesos; el plano no tiene escala métrica y no revela ninguna puerta secreta."
 
 ## L. Los corredores del Laberinto · descenso {slug=laberinto}
 > La arena deja de crujir. El cambio resulta pequeño y absoluto: donde antes cada paso tenía un sonido, ahora las suelas encuentran piedra húmeda y un eco corto, pegado a los tobillos. Los muros estrechan la luz de las lámparas. En sus relieves quedan manos cargadas de ofrendas, pájaros de alas abiertas, cuerpos vueltos hacia una figura principal. Los rostros han sido retirados a golpes de cincel; en algunos aún se distingue el borde de una mejilla bajo las marcas.
@@ -19,11 +19,11 @@ Se puede bajar varias veces. La primera suele ser la cena; las siguientes, visit
 >
 > Un roce atraviesa la piedra, leve como una manga que pasara por el otro lado del muro. Cuando termina, uno de los corredores devuelve el eco de vuestro último paso con un retraso distinto. Las ofrendas talladas continúan avanzando hacia su destino sin cara. La luz alcanza apenas el punto donde tendréis que escoger por dónde seguir.
 
-**Qué hay.** El Laberinto no es un acertijo: es una sensación. Dos corredores llevan al pórtico (**C1**) y no hay un camino equivocado. Sirve para dejar que el grupo se escuche, se separe un instante y vuelva a unirse. Una **tirada en la tabla de detalles del Laberinto** (apéndice C) añade un presagio por tramo recorrido. Una vez recorrida y señalizada una ruta, resume el tránsito mientras siga libre.
+**Qué hay.** El Laberinto no es un acertijo: es una sensación. Dos corredores llevan al pórtico[[C1]] y no hay un camino equivocado. Sirve para dejar que el grupo se escuche, se separe un instante y vuelva a unirse. Una **tirada en la tabla de detalles del Laberinto** (apéndice C) añade un presagio por tramo recorrido. Una vez recorrida y señalizada una ruta, resume el tránsito mientras siga libre.
 
 **El eco que se equivoca.** En algún recodo, una voz repite una frase que un héroe dijo poco antes, **con el mismo error** si lo hubo: un nombre mal dicho, una palabra que se le trabó. Es la primera prueba de que la corte imita sin entender.
 
-**Qué quieren.** Las sombras de chacal que acechan aquí no buscan matar: buscan que alguien responda a una voz conocida. Si el grupo se mantiene unido, atraviesa sin enfrentamiento; si alguien se aparta, aplica los *desorientado-2* o *separado-1* de M5.
+**Qué quieren.** Las sombras de chacal que acechan aquí no buscan matar: buscan que alguien responda a una voz conocida. Si el grupo se mantiene unido, atraviesa sin enfrentamiento; si alguien se aparta, aplica los *desorientado-2* o *separado-1* del camino de los chacales[[M5]].
 
 **Etiquetas.** [piedra húmeda] [eco que llega tarde] [rostros cincelados].
 
@@ -35,9 +35,11 @@ Se puede bajar varias veces. La primera suele ser la cena; las siguientes, visit
 >
 > El servidor espera. A un lado hay espacio para pasar y, al otro, una jarra junto a un pedestal. No pronuncia una orden ni corrige vuestra demora. El cuenco sigue extendido a la altura de las manos. Desde el salón llega el arrastre de una silla, como si alguien acabara de levantarse al oíros llegar.
 
-**Qué hay.** El cuenco es una petición ceremonial de agua, no una trampa. Verter unas gotas demuestra que los héroes aceptan ser huéspedes; negarse los convierte en visitantes sin protección de etiqueta, pero no justifica un ataque inmediato. El servidor muestra tres rutas: el **arco central** al banquete (**C2**), el **corredor izquierdo** a la galería (**C3**) y la **escalera derecha** al servicio. La cámara del corazón está más allá de un patio inferior. Dibuja estas conexiones o muéstralas en el mapa: no ocultes la orientación para fabricar tensión.
+**Qué hay.** El cuenco es una petición ceremonial de agua, no una trampa. Verter unas gotas demuestra que los héroes aceptan ser huéspedes; negarse los convierte en visitantes sin protección de etiqueta, pero no justifica un ataque inmediato.
 
-**El servidor de la manga remendada.** Quien lo examine encuentra una costura reciente en su manga y una antigua marca de alfarero: fue un artesano de otra época, no una de las seis víctimas. Puede responder con gestos. Si le conceden un nombre provisional elegido por él, vuelve a expresar una preferencia: quiere que se abra una salida al desierto. Eso no elimina su condición, pero le permite actuar como persona durante la aventura. Si vuelven a buscarlo, juega **V4**.
+El servidor muestra tres rutas: el **arco central** al banquete[[C2]], el **corredor izquierdo** a la galería[[C3]] y la **escalera derecha** al servicio. La cámara del corazón está más allá de un patio inferior. Dibuja estas conexiones o muéstralas en el mapa: no ocultes la orientación para fabricar tensión.
+
+**El servidor de la manga remendada.** Quien lo examine encuentra una costura reciente en su manga y una antigua marca de alfarero: fue un artesano de otra época, no una de las seis víctimas. Puede responder con gestos. Si le conceden un nombre provisional elegido por él, vuelve a expresar una preferencia: quiere que se abra una salida al desierto. Eso no elimina su condición, pero le permite actuar como persona durante la aventura. Si vuelven a buscarlo, juega [[=V4]].
 
 **Símbolos.** Un cartucho de oro vacío sobre el arco central; un disco solar alado cubierto de hollín; estrellas desprendidas como lágrimas de lapislázuli.
 
@@ -50,7 +52,9 @@ Se puede bajar varias veces. La primera suele ser la cena; las siguientes, visit
 >
 > «Habéis llegado lejos.» La voz tiene el volumen de una conversación junto a una cama. Señala un lugar a su lado sin ocupar el vuestro. «Sentaos. Antes de hablar de lo que buscáis, decidme qué habéis perdido.» La mano continúa abierta cuando termina de hablar. Entre vosotros y el príncipe queda todavía un tramo de escalera que nadie ha recorrido.
 
-**Cuándo usarla.** Si los héroes llegan a la corte sin haber aceptado la invitación, rechazan la cena o intentan esquivar el vestíbulo, y Neb sabe que han llegado (una Plañidera, un servidor, el ruido del descenso), los recibe aquí. **No cruza el umbral** mientras cualquiera de los dos sellos permanezca: es una lección visible sobre sus límites. Habla con ellos desde allí; ofrece lo mismo que ofrecería en el banquete, pero sin el control ceremonial. Si siguen adelante, pregúntales qué han perdido y deja que lo respondan o no. Si entraron sin ser vistos, no aparece: siguen siendo invisibles hasta que hagan algo que la corte pueda notar.
+**Cuándo usarla.** Si los héroes llegan a la corte sin haber aceptado la invitación, rechazan la cena o intentan esquivar el vestíbulo, y Neb sabe que han llegado (una Plañidera, un servidor, el ruido del descenso), los recibe aquí. **No cruza el umbral** mientras cualquiera de los dos sellos permanezca: es una lección visible sobre sus límites.
+
+Habla con ellos desde allí; ofrece lo mismo que ofrecería en el banquete, pero sin el control ceremonial. Si siguen adelante, pregúntales qué han perdido y deja que lo respondan o no. Si entraron sin ser vistos, no aparece: siguen siendo invisibles hasta que hagan algo que la corte pueda notar.
 
 ## C2. La mesa de los lugares vacíos {slug=banquete}
 @@fig neb-sekhem right w=30mm
@@ -62,14 +66,16 @@ Se puede bajar varias veces. La primera suele ser la cena; las siguientes, visit
 
 **La mesa.** Neb-Sekhem espera a que decidan dónde sentarse; no ordenes una distribución. Quien ocupe la silla vacía percibe tristeza en él antes que cólera: «Ese lugar no está prohibido. Solo lo está la descortesía de suponer que uno puede llenarlo». Si nadie se sienta, coloca ante ella un plato sin servir. No utiliza el gesto para convertir a Merit en una esposa que deba volver.
 
-La comida es real y segura: beber no entrega el nombre ni impone un pacto. El horror está en la conversación y en la presencia de seis copas de alabastro que el anfitrión no permite tocar. Son copas ceremoniales, no las vasijas verdaderas: un examen atento muestra que no tienen tapas. Los servidores no impiden que los héroes se levanten, pero Neb pregunta por qué desean abandonar una conversación antes de haberla empezado. Establece una norma de cortesía para ambas partes: **nadie toca la sangre ajena durante la cena.** Mientras le permita ganar información, la cumple.
+La comida es real y segura: beber no entrega el nombre ni impone un pacto. El horror está en la conversación y en la presencia de seis copas de alabastro que el anfitrión no permite tocar. Son copas ceremoniales, no las vasijas verdaderas: un examen atento muestra que no tienen tapas.
+
+Los servidores no impiden que los héroes se levanten, pero Neb pregunta por qué desean abandonar una conversación antes de haberla empezado. Establece una norma de cortesía para ambas partes: **nadie toca la sangre ajena durante la cena.** Mientras le permita ganar información, la cumple.
 
 **El agua.** El agua del anfitrión es segura y no sacia. Ofrece algo a cambio de beberla: mientras un invitado bebe, Neb se compromete en público a escuchar a quien aquel señale hasta que haya terminado de hablar. Es un uso legítimo para quien quiera que Paser, un servidor o un compañero hable sin ser interrumpido. Si un héroe empieza a pronunciar un nombre que el rey no quiere oír, la copa de Neb baja y esa garganta se seca: deja intervenir y consulta «La sed de la corte» (capítulo 1).
 
 **Lectura B.** Si has hecho la lectura, usa el resultado para abrir la cena. Con el 1, una jarra con el agua de la calle donde creció cada invitado; con el 2, una pieza de música que alguien reconoce a medias; con el 3, un pagaré cancelado ante testigos; con el 4, un protocolo de huéspedes escrito en una tablilla; con el 5, un pergamino que nadie ha enseñado en siglos; con el 6, una copa sin dueño que el servidor deja delante del primer invitado, esperando una palabra o un gesto. El resultado indica qué tentación va primero.
 
 ### Tres movimientos para dirigir la cena
-1. **Hospitalidad.** Pregunta a cada héroe qué echa de menos de Muhar. Escucha la respuesta y deja que el anfitrión ofrezca algo pequeño que sí puede conceder: agua limpia, el paradero de un objeto, una habitación para descansar, una ruta segura. Así demuestra que no todo lo que dice es falso. Si preguntan por las víctimas, admite que están vivas y bajo su techo: «He impedido que el desierto se las llevara». Omite quién las secuestró. Si le exigen una prueba de buena fe, juega **V2**.
+1. **Hospitalidad.** Pregunta a cada héroe qué echa de menos de Muhar. Escucha la respuesta y deja que el anfitrión ofrezca algo pequeño que sí puede conceder: agua limpia, el paradero de un objeto, una habitación para descansar, una ruta segura. Así demuestra que no todo lo que dice es falso. Si preguntan por las víctimas, admite que están vivas y bajo su techo: «He impedido que el desierto se las llevara». Omite quién las secuestró. Si le exigen una prueba de buena fe, juega [[=V2]].
 2. **Intimidad.** Dirige una tentación a un héroe y deja intervenir a otro. **No hace falta presentar las cinco en esta cena:** reserva alguna para otro encuentro (en el umbral, en la galería, por escrito en Muhar). Neb pregunta al compañero si está dispuesto a negar el alivio ofrecido. El objetivo es que los héroes se hablen entre ellos, no que respondan solo al villano.
 3. **Precio.** Pide el escarabajo, la pluma o la séptima vasija; si no los tienen, solicita que no lean la inscripción de la galería. Expresa la condición con la claridad suficiente para poder rechazarla.
 
@@ -84,7 +90,7 @@ Si Zahra o un testigo han revelado la falsificación durante el juego y la infor
 
 Si todavía ignora el secreto, presenta una tablilla con un renglón vacío y pregunta: «¿Hay alguna línea que desearías no haber escrito?». Zahra decide si responde, miente o calla. Si Neb intenta una lectura sobrenatural, anuncia primero la amenaza —la tinta avanza hacia su mano y una frase incompleta parece buscar sus recuerdos— y aplica la oposición y las posibilidades de reacción del sistema; no reveles el secreto ni impongas una confesión como hecho consumado.
 
-**El precio.** Quemar la pluma si la encuentra, supuestamente para cerrar una investigación sobre falsificaciones antiguas. Si Zahra se interesa, él debe explicar que arderá también el testimonio de una mujer muerta: no la engañes ocultando una consecuencia que el personaje ve. Puede ofrecer liberar primero a una víctima y propone a Paser, cuya familia tiene poca influencia; esa elección es una prueba de cómo mide vidas (ver **V2**).
+**El precio.** Quemar la pluma si la encuentra, supuestamente para cerrar una investigación sobre falsificaciones antiguas. Si Zahra se interesa, él debe explicar que arderá también el testimonio de una mujer muerta: no la engañes ocultando una consecuencia que el personaje ve. Puede ofrecer liberar primero a una víctima y propone a Paser, cuya familia tiene poca influencia; esa elección es una prueba de cómo mide vidas[[V2]].
 
 **La salida.** No consiste en confesar delante de todos. Zahra puede reclamar privacidad, admitir el acto ante un compañero, pedir que el inocente confirme su propia historia o aceptar cargar con la duda. Si rechaza la oferta, Neb no castiga al protegido: intenta sembrar desconfianza con una pregunta que el grupo podrá responder: «¿A quién pertenece una verdad que solo conoce quien la escribió?».
 
@@ -126,7 +132,9 @@ Neb presenta un pergamino anterior al traslado de la corte. Contiene un procedim
 
 **Qué hay.** La galería une el salón, el dormitorio y el patio inferior. **Tres custodios** vigilan para impedir que se toque el retrato velado. Se les puede distraer con una orden del anfitrión, pasar por el corredor de servicio, convencer a un servidor de que traiga luz desde atrás o enfrentarlos. Si el grupo no logra acercarse, ve de todos modos una inscripción visible en la base: «No te di permiso para llamarlo amor». La frase contradice la versión del príncipe.
 
-**La inscripción.** Al levantar la hoja se lee el nombre **Merit** junto a su sello personal, una pluma cruzando una puerta. Debajo, un relieve la representa poniendo una caja fuera del alcance de un hombre coronado. Comprenderlo basta para convertirse en testigo de la primera prisión. Copiarlo lleva pocos minutos de cuidado; hacerlo mientras los custodios se aproximan constituye un desafío con costes claros. Romper la placa para transportarla también funciona, pero alerta al palacio y obliga a cuidar fragmentos frágiles.
+**La inscripción.** Al levantar la hoja se lee el nombre **Merit** junto a su sello personal, una pluma cruzando una puerta. Debajo, un relieve la representa poniendo una caja fuera del alcance de un hombre coronado. Comprenderlo basta para convertirse en testigo de la primera prisión.
+
+Copiarlo lleva pocos minutos de cuidado; hacerlo mientras los custodios se aproximan constituye un desafío con costes claros. Romper la placa para transportarla también funciona, pero alerta al palacio y obliga a cuidar fragmentos frágiles.
 
 **Si ya lo sabían.** Si la pluma de Tia ya les reveló la negativa, no repitas la exposición. Usa la galería para decidir otra cosa: si publican la inscripción, quién se lleva la copia, dónde la esconden y quién sabe dónde está. Después, si llegan a hablar con Merit, pregúntale qué desea hacer público.
 
@@ -144,11 +152,15 @@ Neb presenta un pergamino anterior al traslado de la corte. Contiene un procedim
 >
 > Uno de ellos abre la boca al veros. La primera sílaba tarda en llegar y se pierde antes de convertirse en nombre. Se toca el pecho, desconcertado por un gesto que debería bastar. A su lado, alguien le acerca otra vez el cuenco. En la habitación queda el pequeño sonido del barro contra la madera. Los ojos de quienes pueden miraros siguen puestos en la puerta abierta.
 
-**Qué hay.** Los cautivos tienen hambre, sed y agotamiento, pero se mueven y pueden huir con ayuda. La corte los alimenta: los necesita vivos. **Hori** cuenta dos golpes con los dedos cada vez que alguien menciona a Panehsy y devuelve el pan duro sin mojar. **Paser** reconoce la marca de sus propios recipientes. **Tamerit** organiza a los demás con una autoridad que no depende de recordar su oficio. **Kasa** sabe qué cama chirría y permite usarla para bloquear la puerta. **Beset** reconoce el nudo del brazalete de Nefru. **Dedi** examina cualquier sandalia rota y busca herramientas.
+**Qué hay.** Los cautivos tienen hambre, sed y agotamiento, pero se mueven y pueden huir con ayuda. La corte los alimenta: los necesita vivos. **Hori** cuenta dos golpes con los dedos cada vez que alguien menciona a Panehsy y devuelve el pan duro sin mojar. **Paser** reconoce la marca de sus propios recipientes.
 
-Hay **dos salidas**: la galería y un pasillo de lavandería hacia el pozo. Una tercera puerta cerrada lleva a la sala de las vasijas (**C5**); Khety tiene su llave, pero el pasador es accesible desde una trampilla y puede cortarse. Rescatar los cuerpos es posible antes de recuperar las identidades. Quienes salgan necesitan compañía y anclas concretas para no separarse ni quedar inadvertidos: no desaparecen automáticamente si dejan de verlos durante un segundo; basta un riesgo claro de desorientación que el grupo pueda prevenir.
+**Tamerit** organiza a los demás con una autoridad que no depende de recordar su oficio. **Kasa** sabe qué cama chirría y permite usarla para bloquear la puerta. **Beset** reconoce el nudo del brazalete de Nefru. **Dedi** examina cualquier sandalia rota y busca herramientas.
 
-**No hace falta sacarlos a todos a la vez.** Pregunta a cada cautivo, con los gestos que pueda usar, si quiere irse ya, quedarse con alguien que no puede andar o esperar a que vuelvan con su nombre. Anota en la tabla de los cautivos (apéndice B) **dónde está cada cuerpo, dónde su vasija, qué ha pasado con su nombre y quién lo acompaña**. Si quieren sacarlos, juega **C4b**.
+Hay **dos salidas**: la galería y un pasillo de lavandería hacia el pozo. Una tercera puerta cerrada lleva a la sala de las vasijas[[C5]]; Khety tiene su llave, pero el pasador es accesible desde una trampilla y puede cortarse. Rescatar los cuerpos es posible antes de recuperar las identidades.
+
+Quienes salgan necesitan compañía y anclas concretas para no separarse ni quedar inadvertidos: no desaparecen automáticamente si dejan de verlos durante un segundo; basta un riesgo claro de desorientación que el grupo pueda prevenir.
+
+**No hace falta sacarlos a todos a la vez.** Pregunta a cada cautivo, con los gestos que pueda usar, si quiere irse ya, quedarse con alguien que no puede andar o esperar a que vuelvan con su nombre. Anota en la tabla de los cautivos (apéndice B) **dónde está cada cuerpo, dónde su vasija, qué ha pasado con su nombre y quién lo acompaña**. Si quieren sacarlos, juega la huida[[C4b]].
 
 **Etiquetas.** [seis lechos] [agua tibia] [pasador accesible desde la trampilla]. **Riesgos.** *desorientación-2* (si dejan a alguien solo), *hambre-1*.
 
@@ -178,11 +190,15 @@ Cuando los héroes saquen a cautivos del dormitorio y alguien de la corte lo not
 >
 > Hay un séptimo lugar reservado. Su contorno limpio rompe la suciedad de la repisa; la piedra no ha sido tocada por años de polvo. Los soportes forman una disposición deliberada: seis presencias alrededor de una ausencia preparada. Desde fuera llega un paso amortiguado. En la sala, el leve raspado continúa con la paciencia de alguien que todavía intenta terminar una palabra.
 
-**Qué hay.** En seis nichos se conservan los nombres. El séptimo está vacío salvo que la séptima vasija haya llegado aquí por hechos jugados o por la Lectura A (resultado **4**). Las marcas: **Paser**, una espiral de torno alfarero; **Kasa**, una cuerda trenzada y tapa de chacal; **Tamerit**, hojas medicinales y tapa de ibis; **Beset**, dos anillos enlazados y tapa de gata; **Dedi**, un candil y tapa de halcón; **Hori**, dos cálamos cruzados. Sus nombres pueden leerse al iluminar las bases con luz lateral. No exijas acertar un acertijo para saber qué vasija corresponde a quién. Para llegar aquí desde la galería hay que cruzar **C5b**.
+**Qué hay.** En seis nichos se conservan los nombres. El séptimo está vacío salvo que la séptima vasija haya llegado aquí por hechos jugados o por la Lectura A (resultado **4**). Las marcas: **Paser**, una espiral de torno alfarero; **Kasa**, una cuerda trenzada y tapa de chacal; **Tamerit**, hojas medicinales y tapa de ibis; **Beset**, dos anillos enlazados y tapa de gata; **Dedi**, un candil y tapa de halcón; **Hori**, dos cálamos cruzados.
 
-**Abrir una vasija.** Una apertura en calma, con su dueño, su nombre y un recuerdo verdadero, devuelve una identidad, y su lámpara del altar se enciende. Puede repetirse con cada persona sin una tirada por cabeza. Bajo oposición, resuelve la acción necesaria para hacerlo a tiempo. Quien pronuncia el nombre oye un fragmento y puede elegir conservarlo: no pierde un recuerdo propio a cambio. Si Neb interviene, ofrece una consecuencia como *voz-confundida* o la sed de su copa, con la reacción prevista por el sistema; aplicar consecuencias no significa que el nombre liberado vuelva a quedar atrapado por defecto.
+Sus nombres pueden leerse al iluminar las bases con luz lateral. No exijas acertar un acertijo para saber qué vasija corresponde a quién. Para llegar aquí desde la galería hay que cruzar la cámara que pesa[[C5b]].
 
-**Llevarse una vasija cerrada.** Se puede transportar cerrada hasta su dueño y abrirla en casa. Advierte que llevar un nombre ajeno hace sonar la balanza de **C5b** si se cruza por allí: pueden pasarla otra persona, elegir la lavandería o asumir el riesgo. Explícalo también a la persona rescatada, que puede preferir bajar ella misma a buscarla. Si la vasija se rompe, la búsqueda del nombre sigue siendo jugable.
+**Abrir una vasija.** Una apertura en calma, con su dueño, su nombre y un recuerdo verdadero, devuelve una identidad, y su lámpara del altar se enciende. Puede repetirse con cada persona sin una tirada por cabeza. Bajo oposición, resuelve la acción necesaria para hacerlo a tiempo.
+
+Quien pronuncia el nombre oye un fragmento y puede elegir conservarlo: no pierde un recuerdo propio a cambio. Si Neb interviene, ofrece una consecuencia como *voz-confundida* o la sed de su copa, con la reacción prevista por el sistema; aplicar consecuencias no significa que el nombre liberado vuelva a quedar atrapado por defecto.
+
+**Llevarse una vasija cerrada.** Se puede transportar cerrada hasta su dueño y abrirla en casa. Advierte que llevar un nombre ajeno hace sonar la balanza de la cámara que pesa[[C5b]] si se cruza por allí: pueden pasarla otra persona, elegir la lavandería o asumir el riesgo. Explícalo también a la persona rescatada, que puede preferir bajar ella misma a buscarla. Si la vasija se rompe, la búsqueda del nombre sigue siendo jugable.
 
 Tras liberar la primera, un corredor antes oculto se ilumina hacia la Cámara del Pesaje. La piedra responde a un acto que restaura voluntad, no a una contraseña. Si rompen todas las vasijas de golpe, las identidades se dispersan en voces alrededor del patio. Organiza una escena de reconocimiento con los objetos y gestos ya presentados: las víctimas siguen siendo recuperables.
 
@@ -220,11 +236,13 @@ La pluma permite hacer una copia duradera con pigmento corriente y trazar la mar
 **Etiquetas.** [oro agrietado] [mano que se retira] [pluma inmóvil]. **Riesgos.** *palacio-alertado-1* (al raspar el mortero).
 
 ### El cincel
-Cuando Neb **sepa dónde está** un soporte del testimonio de Merit —porque lo vio, se lo contaron o lo dedujo de lo que dijeron ante él— y tenga a alguien capaz de alcanzarlo, envía a los **Borrados** con cinceles a rasparlo. Las copias cuya existencia ignora están a salvo. Es un acontecimiento de **acción y defensa**: los héroes pueden proteger la inscripción, copiarla, esconder la pluma, mentir sobre su paradero o enfrentarse a los Borrados con un nombre. El desafío es **El cincel** (**raspado 4**, **repelidos 3**). Si se completa *raspado*, ese soporte se pierde *en la ficción*, y los héroes lo saben. Lo comprendido por un testigo no se raspa.
+Cuando Neb **sepa dónde está** un soporte del testimonio de Merit —porque lo vio, se lo contaron o lo dedujo de lo que dijeron ante él— y tenga a alguien capaz de alcanzarlo, envía a los **Borrados** con cinceles a rasparlo. Las copias cuya existencia ignora están a salvo.
+
+Es un acontecimiento de **acción y defensa**: los héroes pueden proteger la inscripción, copiarla, esconder la pluma, mentir sobre su paradero o enfrentarse a los Borrados con un nombre. El desafío es **El cincel** (**raspado 4**, **repelidos 3**). Si se completa *raspado*, ese soporte se pierde *en la ficción*, y los héroes lo saben. Lo comprendido por un testigo no se raspa.
 
 ## Acontecimientos especiales
 **La cena se enfría.** Si los héroes abandonan el banquete, los platos quedan enfriándose y un servidor tapa cada uno con un paño. Cuando vuelvan, siguen allí. No es una amenaza: es una forma de recordarles que alguien los esperaba.
 
 **Las tapas.** De vez en cuando, una de las vasijas golpea tres veces desde dentro. Si nadie reacciona, la de al lado responde. Es una señal de que los nombres saben que alguien está cerca.
 
-**Un servidor recuerda.** Si los héroes tratan a un servidor como persona (le dan un nombre, le preguntan qué quiere), la siguiente vez lo encuentran en el mismo punto, con la misma jarra, pero con una pequeña diferencia: ha cambiado de mano. Es la prueba de que Neb-Sekhem no controla del todo a quienes reclama. Si vuelven a buscarlo, juega **V4**.
+**Un servidor recuerda.** Si los héroes tratan a un servidor como persona (le dan un nombre, le preguntan qué quiere), la siguiente vez lo encuentran en el mismo punto, con la misma jarra, pero con una pequeña diferencia: ha cambiado de mano. Es la prueba de que Neb-Sekhem no controla del todo a quienes reclama. Si vuelven a buscarlo, juega [[=V4]].

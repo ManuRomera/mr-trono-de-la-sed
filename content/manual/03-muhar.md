@@ -16,7 +16,7 @@ Antes de que los héroes entren en un funeral, conviene que tu mesa sepa dónde 
 
 Usa esta lectura al empezar la primera sesión o cuando los héroes vuelvan a la calle después de un lugar cerrado. Con el plano de la página siguiente delante, la mesa puede situar el funeral, el archivo, el taller de Tia y la casa de Nefru sin que tengas que dibujar nada.
 
-@@fig mapa-muhar-piedra full cap="Muhar, grabado de orientación sobre piedra. M1 funeral · M2 archivo de Panehsy · M3 taller de Tia · M4 casa de Nefru · M5 camino de los chacales. El pozo (M6) tiene su propio plano en la página del lugar. Los planos orientan; no fijan distancias."
+@@fig mapa-muhar-piedra full cap="Muhar, grabado de orientación sobre piedra. 1 Funeral · 2 Archivo de Panehsy · 3 Taller de Tia · 4 Casa de Nefru · 5 Camino de los chacales. El pozo tiene su propio plano en la página del lugar. Los planos orientan; no fijan distancias."
 
 ## Cómo es Muhar
 La ciudad tiene tres capas que se reconocen por el olor y por la luz.
@@ -48,7 +48,9 @@ Muhar mide el día por lo que se hace con el agua. **Hora del cántaro**: al ama
 :::
 
 ### Lo que se sabe y lo que se calla
-Todos saben que el sacerdote Khety cuida enfermos con una resina especial. Todos saben que hay un pozo al oeste donde no conviene detenerse. Casi nadie sabe cuántas personas han desaparecido. Las lagunas se ven en costumbres y objetos: una taza o una cama de más, un taller que «siempre estuvo cerrado», una raya de carbón que nadie sabe explicar. Una verdad que los héroes hayan comprendido y conservado sigue siendo suya: el olvido de la ciudad no se la quita. Quien conserva el recuerdo, como Nefru, lo conserva por un objeto concreto: un brazalete, una sandalia, un nudo.
+Todos saben que el sacerdote Khety cuida enfermos con una resina especial. Todos saben que hay un pozo al oeste donde no conviene detenerse. Casi nadie sabe cuántas personas han desaparecido. Las lagunas se ven en costumbres y objetos: una taza o una cama de más, un taller que «siempre estuvo cerrado», una raya de carbón que nadie sabe explicar.
+
+Una verdad que los héroes hayan comprendido y conservado sigue siendo suya: el olvido de la ciudad no se la quita. Quien conserva el recuerdo, como Nefru, lo conserva por un objeto concreto: un brazalete, una sandalia, un nudo.
 
 ## Rumores de Muhar
 Tira un dado de ocho caras cada vez que los héroes escuchen conversaciones en una plaza, un mercado o un patio. *V* = verdadero, *M* = medio cierto, *F* = falso.
@@ -80,10 +82,10 @@ Tira un dado de seis caras cuando los héroes recorran Muhar y quieras añadir a
 Los tres lugares de la aventura, de menor a mayor poder del rey, son estos. Se pueden visitar en cualquier orden y tantas veces como se quiera.
 
 :::caja Mapa de la aventura
-| Parte | Lugar | Clave | Qué encontrarán |
-|---|---|---|---|
-| I | Funeral, archivo, taller, casa, camino y pozo | M1–M7, A1 | Las pistas esenciales, los aliados y la invitación |
-| II | Laberinto, vestíbulo, banquete, galería, dormitorio, vasijas y la inscripción | L, C1–C6 (C1b, C4b, C5b) | La corte, sus ocupantes y sus tentaciones |
-| III | Khety, la Cámara del Pesaje, el príncipe, la coronación y la caída | P1–P6 | El corazón y lo que se decida con él |
-| IV | Donde la mesa quiera quedarse | V1–V6 | Las personas a las que han ayudado |
+| Parte | Lugar | Qué encontrarán |
+|---|---|---|
+| I | Funeral, archivo, taller, casa, camino y pozo | Las pistas esenciales, los aliados y la invitación |
+| II | Laberinto, vestíbulo, banquete, galería, dormitorio, vasijas y la inscripción | La corte, sus ocupantes y sus tentaciones |
+| III | Khety, la Cámara del Pesaje, el príncipe, la coronación y la caída | El corazón y lo que se decida con él |
+| IV | Donde la mesa quiera quedarse | Las personas a las que han ayudado |
 :::

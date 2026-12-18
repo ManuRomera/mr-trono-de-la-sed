@@ -16,7 +16,7 @@ def norm(t):return re.sub(r'[^\w]','',unicodedata.normalize('NFKC',html.unescape
 def body(page):
  r=page.rect
  return page.get_text(clip=fitz.Rect(0,60,r.width,r.height-56))
-manual=fitz.open(root/'output/pdf/El-Trono-de-la-Sed-Manual.pdf');players=fitz.open(root/'output/pdf/El-Trono-de-la-Sed-Material-de-Juego.pdf');text=norm(''.join(body(p) for p in manual));playertext=norm(''.join(body(p) for p in players));story=json.loads((root/'content/narrative.json').read_text());actors=json.loads((root/'content/actors.json').read_text());secrets=json.loads((root/'content/personal-secrets.json').read_text());missing=[];paragraphs=0
+manual=fitz.open(root/'output/pdf/El-Trono-de-la-Sed-Manual.pdf');players=fitz.open(root/'output/pdf/El-Trono-de-la-Sed-Material-de-Juego.pdf');text=norm(re.sub(r'\s?\(págs?\.\s[\d\sy]+\)','',re.sub(r'[\u00ad‐]\s*','',''.join(body(p) for p in manual))));playertext=norm(''.join(body(p) for p in players));story=json.loads((root/'content/narrative.json').read_text());actors=json.loads((root/'content/actors.json').read_text());secrets=json.loads((root/'content/personal-secrets.json').read_text());missing=[];paragraphs=0
 for ch in story['chapters']:
  if ch['audience']=='players':continue
  for sec in ch['sections']:
@@ -51,8 +51,10 @@ for name,doc in [('Manual',manual),('Protagonistas',players)]:
   if nchars<20 and not big:empty.append(name+' '+str(i+1))
   # Última página de un capítulo, parte o del índice: puede quedar corta porque lo siguiente abre página. Una página corta en
   # mitad de un capítulo sí es un desborde.
-  sig=doc[i+1].get_text().replace(' ','') if i+1<len(doc) else ''
-  fin=any(k in sig for k in ('CAPÍTULO','PARTE','INTRODUCCIÓN','APÉNDICE','EPÍLOGO'))
+  # (o la que precede a una lámina a toda página: la lámina abre parte o cierra el libro)
+  sig=doc[i+1].get_text().replace(' ','').upper() if i+1<len(doc) else ''
+  lamina=i+1<len(doc) and any(fitz.Rect(im['bbox']).width>=r.width*.98 and fitz.Rect(im['bbox']).height>=r.height*.98 for im in doc[i+1].get_image_info())
+  fin=lamina or any(k in sig for k in ('CAPÍTULO','PARTE','INTRODUCCIÓN','APÉNDICE','EPÍLOGO'))
   if nchars<500 and not big and not fin:sparse.append(name+' '+str(i+1))
   pages.append({'book':name,'page':i+1,'content_characters':nchars,'full_page_art':big})
 report={'narrative_paragraphs_checked':paragraphs,'missing_content':missing,'empty_content_pages':empty,'sparse_content_pages':sparse,'manual_pages':len(manual),'player_pages':len(players),'full_page_art_manual':[p['page'] for p in pages if p['book']=='Manual' and p['full_page_art']],'new_artworks':len({d['source'] for d in json.loads((root/'docs/art-v3-assets.json').read_text())}),'pages':pages}

@@ -21,17 +21,55 @@ FONTS = root / 'editorial/fonts'
 hy_es = pyphen.Pyphen(lang='es', left=3, right=3)
 
 # ───────────────────────── Markdown propio ─────────────────────────
+# Referencias a escenas en el texto: [[C2]] → «(pág. 46)» y [[=C2]] → «La mesa de los lugares vacíos» (pág. 46). En Foundry
+# (pdf=False) no hay páginas: la primera desaparece y la segunda queda en el título. La página se rellena al montar el libro.
+SCENES = {}   # clave → (título, clave de sección para locate)
+REF_PDF = [True]
+def scan_scenes():
+    for p in sorted(SRC.glob('*.md')):
+        txt = p.read_text(encoding='utf-8'); cid = re.search(r'^id:\s*(\S+)', txt, re.M).group(1)
+        for i, h in enumerate(re.findall(r'^## (.*)$', txt, re.M)):
+            m = re.match(r'([A-Z]\d*[a-z]?)\.\s+(.*?)(?:\s+·\s+.*)?(?:\s*\{.*\})?$', h)
+            if m: SCENES[m.group(1)] = (m.group(2).strip(), f'{cid}-{i}')
+
+def refs(t):
+    if '[[' not in t: return t
+    if not SCENES: scan_scenes()
+    def pg(c): return f'@@PG:{c}@@'
+    def one(m):
+        title, cs = m.group(2) == '=', m.group(3).split(',')
+        for c in cs:
+            if c not in SCENES: raise KeyError(f'Escena desconocida en el manual: {c}')
+        if title:
+            return m.group(1) + f'«{SCENES[cs[0]][0]}»' + (f' (pág. {pg(cs[0])})' if REF_PDF[0] else '')
+        if not REF_PDF[0]: return ''
+        return ' (' + ('págs. ' + ' y '.join(pg(c) for c in cs) if len(cs) > 1 else 'pág. ' + pg(cs[0])) + ')'
+    return re.sub(r'(\s?)\[\[(=?)([^\]]+)\]\]', one, t)
+
+def fill_pages(doc, pages):
+    def one(m):
+        v = (pages or {}).get(SCENES[m.group(1)][1])
+        return str(v) if v else '00'
+    return re.sub(r'@@PG:([^@]+)@@', one, doc)
+
 def inline(t):
+    t = refs(t)
     t = html.escape(t, quote=False)
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', t)
     return t
 
 def para_html(lines):
-    return '<p>' + inline(' '.join(l.strip() for l in lines)) + '</p>'
+    t = ' '.join(l.strip() for l in lines)
+    # «**Qué hay.** …», «**Desarrollo.** …»: el rótulo pasa a su propia línea para que cada escena se lea por apartados.
+    m = re.match(r'\*\*([^*]{2,42}?)\.\*\*\s+(.*)', t)
+    if m and not re.search(r'[«»]', m.group(1)):
+        return '<p class="lab"><b class="k">' + inline(m.group(1)) + '</b>' + inline(m.group(2)) + '</p>'
+    return '<p>' + inline(t) + '</p>'
 
 def parse_blocks(lines, pdf):
     """Devuelve HTML para una lista de líneas (sin encabezados de sección)."""
+    REF_PDF[0] = pdf
     out = []; i = 0; n = len(lines)
     while i < n:
         l = lines[i]
@@ -91,7 +129,8 @@ def parse_blocks(lines, pdf):
 
 def table_html(rows):
     head, *body = rows
-    return ('<table><thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>' +
+    # Una tabla larga puede partirse entre páginas (fila a fila); si no, arrastra a la página siguiente el texto que la precede.
+    return (('<table class="larga">' if len(body) > 8 else '<table>') + '<thead><tr>' + ''.join(f'<th>{inline(c)}</th>' for c in head) + '</tr></thead><tbody>' +
             ''.join('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>' for r in body) + '</tbody></table>')
 
 def box_html(kind, title, body, pdf):
@@ -212,7 +251,8 @@ def sync():
             if not l.startswith('|'):
                 if rows: break
                 continue
-            rows.append([re.sub(r'[*_`]', '', c).strip() for c in l.strip().strip('|').split('|')])
+            REF_PDF[0] = False   # en Foundry no hay páginas: las referencias [[C2]] se quitan
+            rows.append([re.sub(r'[*_`]', '', refs(c)).strip() for c in l.strip().strip('|').split('|')])
         return rows[0], [r for r in rows[2:]]
     for fig in story.get('figures', []):
         fname, marker = {'cronologia': ('10-herramientas.md', '## Cronología de los hechos'),
@@ -274,9 +314,12 @@ CSS = '''
 @page front{@top-center{content:none}@top-left{content:none}@top-right{content:none}@bottom-center{content:none}@bottom-left{content:none}@bottom-right{content:none}}
 *{box-sizing:border-box}
 html{background:var(--paper);-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;font:10.6pt/1.4 "EBG","Garamond",Georgia,serif;color:var(--ink);text-align:justify;hyphens:manual;
+body{margin:0;font:10.9pt/1.5 "EBG","Garamond",Georgia,serif;color:var(--ink);text-align:justify;hyphens:manual;
  font-variant-numeric:lining-nums;orphans:3;widows:3;text-rendering:geometricPrecision}
-p{margin:0 0 2.3mm}
+p{margin:0 0 3mm}
+.lab .k{display:block;hyphens:none;font:700 9.6pt/1.2 "EBG";font-variant:small-caps;letter-spacing:.07em;color:var(--ruby);margin:3.6mm 0 .9mm;padding-top:1.4mm;border-top:.25mm solid rgba(169,132,72,.55);break-after:avoid}
+.lab{margin-bottom:3mm}
+h2+.lab .k,h3+.lab .k,blockquote+.lab .k{border-top:0;padding-top:0;margin-top:1.6mm}
 h1,h2,h3,h4{break-after:avoid;text-align:left;margin:0}
 .cover{page:cover;width:210mm;height:297mm;position:relative;overflow:hidden;background:#0c0e14;color:#f5ecd7;break-after:page}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -320,7 +363,7 @@ h1,h2,h3,h4{break-after:avoid;text-align:left;margin:0}
 .chapter .head .num{font:700 9pt "EBG";letter-spacing:.22em;color:var(--gold);text-align:left}
 .chapter .head h1{font:700 23pt/1.08 Cin;color:var(--ruby);letter-spacing:.01em;margin-top:1.5mm}
 .chapter .head .sub{font-style:italic;font-size:12pt;margin-top:2mm;text-align:left;color:#4d4136}
-.cols{column-count:2;column-gap:8mm;column-fill:balance}
+.cols{column-count:2;column-gap:9mm;column-fill:balance}
 .cols>p:first-of-type::first-letter{font:900 41pt/.82 Cin;color:var(--ruby);float:left;margin:1.4mm 1.6mm -1mm 0}
 h2{font-variant:small-caps;font-weight:700;font-size:14.5pt;letter-spacing:.045em;line-height:1.12;color:var(--ruby);
  margin:5mm 0 2.4mm;padding-bottom:1.2mm;border-bottom:.3mm solid var(--gold);position:relative}
@@ -346,6 +389,7 @@ blockquote p{margin:0 0 2.1mm}
 .mr-wide h4.wt{font-size:11pt;margin:0 0 1mm}
 ul,ol{margin:0 0 2.3mm 4.2mm;padding:0}ol{margin-left:5mm}li{margin:0 0 1mm}
 table{width:100%;border-collapse:collapse;font-size:9.4pt;line-height:1.28;margin:2.4mm 0 4mm;break-inside:avoid;text-align:left}
+table.larga{break-inside:auto}table.larga tr{break-inside:avoid}.mr-wide:has(table.larga){break-inside:auto}
 th{background:#d8c7a5;font-variant:small-caps;letter-spacing:.05em;padding:1.4mm 2mm;border:.25mm solid var(--gold);text-align:left}
 td{padding:1.3mm 2mm;border:.25mm solid #cbb88f;vertical-align:top;hyphens:manual}
 tr:nth-child(even) td{background:rgba(236,226,208,.55)}
@@ -430,10 +474,14 @@ def chapter_html(c):
     out.append(f'<div class="chapter">')
     out.append(f'<div class="head" data-run="{html.escape(run)}"><div class="num">{inline(c.get("num", "").upper())}</div>'
                f'<h1 id="{c["id"]}">{inline(c["title"])}</h1>' + (f'<div class="sub">{inline(c["sub"])}</div>' if c.get('sub') else '') + '</div>')
-    out.append('<div class="cols">')
+    # El encabezado va dentro de las columnas (ocupa todo el ancho): fuera de ellas, Chrome podía dejarlo solo en su página.
+    out[-1] = '<div class="cols">' + out[-1]
     out.append(c.get('intro', ''))
     for i, s in enumerate(c['sections']):
-        out.append(f'<h2 id="{c["id"]}-{i}" class="{"first" if (i == 0 and not c.get("intro")) else ""}">{zone_title(s["title"])}</h2>' + s['pdf'])
+        h2 = f'<h2 id="{c["id"]}-{i}" class="{"first" if (i == 0 and not c.get("intro")) else ""}">{zone_title(s["title"])}</h2>'
+        # Un título seguido de una tabla a todo el ancho va dentro de ella: si no, Chrome puede dejarlo solo al pie de la página.
+        if s['pdf'].startswith('<div class="mr-wide"><table>'): out.append('<div class="mr-wide keep">' + h2 + s['pdf'][len('<div class="mr-wide">'):])
+        else: out.append(h2 + s['pdf'])
     out.append('</div></div>')
     return ''.join(out)
 
@@ -582,7 +630,7 @@ def build_manual(name='El-Trono-de-la-Sed-Manual'):
     story = load('content/narrative.json'); actors = load('content/actors.json'); secrets = load('content/personal-secrets.json')
     heroes = [a for a in actors if a['type'] == 'litm-character']
     front = ('<div class="front"><h1>Índice</h1><div class="lead">Un funeral sin nombre, una corte bajo la arena y la decisión de quién merece ser recordado.</div>@@TOC@@'
-             '<p style="margin-top:8mm;font-size:9.4pt;text-align:left">MANUEL ROMERA · PROYECTO MR · Edición 2.0.0 · Para Legend in the Mist en Foundry VTT.</p></div>')
+             '<p style="margin-top:8mm;font-size:9.4pt;text-align:left">MANUEL ROMERA · PROYECTO MR · Para Legend in the Mist en Foundry VTT.</p></div>')
     body = [chapter_html(c) for c in chapters]
     body.append(plate_html('lamina-corazon', 'Lo que aún puede salvarse', 'Los protagonistas', 'La piedra recuerda el peso de cada nombre. Vosotros decidís quién vuelve a pronunciarlo.'))
     body.append('<div class="chapter"><div class="head" data-run="LOS CINCO PROTAGONISTAS"><div class="num">APÉNDICE D</div><h1 id="heroes">Los cinco protagonistas</h1></div>' + hero_sheet(heroes[0], secrets, True) + '</div>')
@@ -604,7 +652,7 @@ def build_manual(name='El-Trono-de-la-Sed-Manual'):
         {'id': 'faces', 'title': 'Rostros ante la lámpara', 'num': 'Apéndice G', 'sections': []},
         {'id': 'docs', 'title': 'Documentos para descubrir', 'num': 'Apéndice H', 'sections': []}]
     def doc(pages):
-        return cover_html('Manual del Narrador') + front.replace('@@TOC@@', toc_html(book_chapters, pages)) + ''.join(body)
+        return fill_pages(cover_html('Manual del Narrador') + front.replace('@@TOC@@', toc_html(book_chapters, pages)) + ''.join(body), pages)
     pdf = render(doc(None), name)
     pdf = render(doc(locate(pdf, book_chapters)), name)
     return pdf

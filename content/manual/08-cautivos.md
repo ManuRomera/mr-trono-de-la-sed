@@ -13,14 +13,14 @@ Sacar a una persona y restituir su identidad son cosas distintas, y quien ya ha 
 
 | Persona | Dónde está el cuerpo | Dónde está la vasija | Estado del nombre | Qué puede reconocer | Quién acompaña / qué ha pedido |
 |---|---|---|---|---|---|
-| Hori | Dormitorio | C5 | Cautivo | Punzón de Panehsy, dos cálamos | Por averiguar |
-| Paser | Dormitorio | C5 | Cautivo | Su huella en el barro, la jarra torcida | Por averiguar |
-| Tamerit | Dormitorio | C5 | Cautivo | Lino con tres nudos | Por averiguar |
-| Kasa | Dormitorio | C5 | Cautivo | Cuerda reparada con hilo azul | Por averiguar |
-| Beset | Dormitorio | C5 | Cautivo | Nudo del brazalete, discusión de la jarra | Por averiguar |
-| Dedi | Dormitorio | C5 | Cautivo | Sandalia de Henut | Por averiguar |
+| Hori | Dormitorio | Sala de las vasijas | Cautivo | Punzón de Panehsy, dos cálamos | Por averiguar |
+| Paser | Dormitorio | Sala de las vasijas | Cautivo | Su huella en el barro, la jarra torcida | Por averiguar |
+| Tamerit | Dormitorio | Sala de las vasijas | Cautivo | Lino con tres nudos | Por averiguar |
+| Kasa | Dormitorio | Sala de las vasijas | Cautivo | Cuerda reparada con hilo azul | Por averiguar |
+| Beset | Dormitorio | Sala de las vasijas | Cautivo | Nudo del brazalete, discusión de la jarra | Por averiguar |
+| Dedi | Dormitorio | Sala de las vasijas | Cautivo | Sandalia de Henut | Por averiguar |
 
-**Ejemplo.** Beset está en casa de Nefru, sin nombre, con el brazalete. La vasija sigue en C5. La fila dice «Casa de Nefru · C5 · cautivo · brazalete · Nefru; pidió no volver a bajar sola». Cuando el grupo baje, ya sabe qué buscar y para quién.
+**Ejemplo.** Beset está en casa de Nefru, sin nombre, con el brazalete. La vasija sigue en la sala de las vasijas. La fila dice «Casa de Nefru · sala de las vasijas · cautivo · brazalete · Nefru; pidió no volver a bajar sola». Cuando el grupo baje, ya sabe qué buscar y para quién.
 
 :::caja Las seis vasijas de un vistazo
 | Persona | Marca de la vasija | Ancla | Frase |
@@ -39,7 +39,7 @@ Hori ayudaba a su hermano Panehsy a ordenar el archivo, aunque prefería la call
 
 **Ancla.** El punzón de Panehsy o el recuerdo de haber roto dos cálamos discutiendo por una misma palabra. En la vasija suena el raspar de una pluma.
 
-**Recuperado.** No deja solo a su hermano por miedo a que vuelvan a separarlos, pero pide que no convierta ese miedo en vigilancia. **Sin nombre.** Reconoce la costumbre de compartir pan y puede seguir al grupo a partir de ella. **En Muhar.** Corta el pan en siete (**V6**).
+**Recuperado.** No deja solo a su hermano por miedo a que vuelvan a separarlos, pero pide que no convierta ese miedo en vigilancia. **Sin nombre.** Reconoce la costumbre de compartir pan y puede seguir al grupo a partir de ella. **En Muhar.** Corta el pan en siete[[V6]].
 
 ## Paser · el barro que no se desperdicia
 @@fig paser left w=25mm
@@ -47,7 +47,7 @@ Paser, alfarero adulto, fabricaba recipientes de uso común y reparaba piezas qu
 
 **Ancla.** La marca de sus manos en una jarra o la historia de una vasija torcida que se negó a romper. Reconoce la arcilla aunque no recuerde su oficio. Puede enseñar a abrir el sello sin golpear el recipiente si le permiten tocarlo y observar.
 
-**Recuperado.** En el epílogo pide volver al taller antes de recibir homenajes. **Sin nombre.** Conserva destreza manual y derecho a decidir qué quiere hacer con ella. **En Muhar.** Identifica de un vistazo una falsificación de barro o de sello, y quiere su taller antes que un homenaje (**V2**).
+**Recuperado.** En el epílogo pide volver al taller antes de recibir homenajes. **Sin nombre.** Conserva destreza manual y derecho a decidir qué quiere hacer con ella. **En Muhar.** Identifica de un vistazo una falsificación de barro o de sello, y quiere su taller antes que un homenaje[[V2]].
 
 ## Tamerit · la puerta abierta
 @@fig tamerit right w=25mm
@@ -71,7 +71,7 @@ Beset repartía remedios con Nefru y llevaba la contabilidad mal a propósito cu
 
 **Ancla.** El nudo del brazalete que las hermanas arreglaron una tarde de cansancio, o la frase «tiraste tan fuerte que rompiste la jarra». Antes de recuperar el nombre distingue una infusión por el olor y empuja el cuenco hacia quien tiene más sed.
 
-**Recuperada.** Desea saber qué recuerda Nefru de sus peleas; se alivia si la respuesta incluye enfado, porque significa que no se ha convertido en una santa inventada. Si una hermana vive sin la otra, conserva su historia con detalles ordinarios, sin reducirla a la muerte o al rescate. **En Muhar.** Reclama su libro de cuentas y discute con Nefru qué se hace con él (**V3**).
+**Recuperada.** Desea saber qué recuerda Nefru de sus peleas; se alivia si la respuesta incluye enfado, porque significa que no se ha convertido en una santa inventada. Si una hermana vive sin la otra, conserva su historia con detalles ordinarios, sin reducirla a la muerte o al rescate. **En Muhar.** Reclama su libro de cuentas y discute con Nefru qué se hace con él[[V3]].
 
 ## Dedi · el oficio de volver a andar
 @@fig dedi left w=25mm
@@ -79,4 +79,4 @@ Dedi reparaba sandalias, correas y cierres de bolsas. Escuchó más secretos de 
 
 **Ancla.** La sandalia o su frase favorita: «Si vuelve a romperse, trae también el camino». En el dormitorio busca un punzón para arreglar una correa aunque no pueda explicar por qué sabe hacerlo.
 
-**Liberado.** Pide que se nombre también a los servidores antiguos que ayuden a escapar. En el epílogo abre el taller una mañana sin cartel nuevo; el primer par que repara pertenece a alguien que no puede pagar, y exige a cambio que le cuente algo cierto. **En Muhar.** Repara la correa de la jarra de un servidor para dejarle las dos manos libres (**V4**).
+**Liberado.** Pide que se nombre también a los servidores antiguos que ayuden a escapar. En el epílogo abre el taller una mañana sin cartel nuevo; el primer par que repara pertenece a alguien que no puede pagar, y exige a cambio que le cuente algo cierto. **En Muhar.** Repara la correa de la jarra de un servidor para dejarle las dos manos libres[[V4]].

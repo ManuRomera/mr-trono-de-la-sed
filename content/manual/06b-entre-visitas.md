@@ -7,7 +7,7 @@ run: Parte IV · Entre una visita y otra
 ---
 El cambio que más enriquece esta aventura es que los héroes puedan **volver a Muhar con alguien a quien han salvado** mucho antes de enfrentarse al rey. Imagina que sacan a Beset sin su nombre. Su hermana Nefru ha pasado la aventura temiendo olvidarla. Cuando por fin la tiene delante, la abraza, la sienta a cenar y, al levantarse a por los platos, pone uno solo. Los jugadores pueden quedarse con ellas. Quizá decidan bajar de nuevo. Esta vez saben por qué se jugarían la vida para traer a casa una vasija.
 
-Este capítulo explica cómo salir y volver, qué hacen los demás mientras tanto y seis escenas (**V1–V6**) para quedarse. Son situaciones independientes: ninguna desbloquea por obligación la siguiente. Elige la que dé continuidad a una relación que haya interesado a los jugadores. Una conversación puede terminar con un silencio, una cena compartida o un favor aceptado.
+Este capítulo explica cómo salir y volver, qué hacen los demás mientras tanto y seis escenas para quedarse. Son situaciones independientes: ninguna desbloquea por obligación la siguiente. Elige la que dé continuidad a una relación que haya interesado a los jugadores. Una conversación puede terminar con un silencio, una cena compartida o un favor aceptado.
 
 **La medida de éxito.** Que en algún momento, con la misión inmediata ya resuelta, un jugador diga «antes de bajar otra vez quiero pasar por casa de alguien». Si sabe a qué casa va y por qué, Muhar ya forma parte de su historia.
 
@@ -46,7 +46,7 @@ No hay un turno de villano al final de cada visita. Cada uno actúa cuando tiene
 
 **Qué pueden hacer.** Pedirle que explique la compra de resina, avisar a Henut, seguirlo o presentarle un recibo. Si le preguntan a quién atiende, habla de seis enfermos. Si le piden un nombre, ordena las tiras de lino por tamaño. La anciana puede describir el camino de sus visitas. Los otros accesos al pozo siguen disponibles.
 
-**Qué conservar.** Si consiguen detenerlo aquí, pierden la posibilidad de seguirlo y ganan algo mayor: el rey se queda sin oficiante disponible. La prueba de Nebu puede hacerse después, de común acuerdo, o quedar pendiente (P1). Nadie lo libera fuera de escena para devolverlo al altar. En un careo posterior la anciana puede atestiguar que la ayudó. Las seis víctimas pueden responder.
+**Qué conservar.** Si consiguen detenerlo aquí, pierden la posibilidad de seguirlo y ganan algo mayor: el rey se queda sin oficiante disponible. La prueba de Nebu puede hacerse después, de común acuerdo, o quedar pendiente[[P1]]. Nadie lo libera fuera de escena para devolverlo al altar. En un careo posterior la anciana puede atestiguar que la ayudó. Las seis víctimas pueden responder.
 
 ## V2. La primera persona que se marcha de la cena
 **Entra en juego** si exigen al rey una prueba de buena fe. Paser es la persona que el texto ya le permite ofrecer a Zahra. Si ha sido liberado, juega la negociación por alguien que siga bajo su control. Si nadie lo está, el rey necesita otra moneda de cambio.
@@ -90,10 +90,10 @@ Nefru cae en la cuenta de que acaba de discutir con alguien a quien quería reco
 
 **Lo que vuelve.** Si Beset acepta declarar, su palabra puede cambiar una audiencia. Si protege el registro, uno de los hogares a los que ayudó puede ofrecer alojamiento. Deja una huella de la decisión tomada incluso si no vuelven a la corte.
 
-**Si la vasija sigue abajo.** Beset está en casa sin nombre, con el brazalete. Pueden bajar a por la vasija, transportarla cerrada, asumir que un nombre ajeno hace sonar la balanza de C5b o elegir otra ruta, y abrirla aquí, delante de Nefru. Explica esa posibilidad para que Beset pueda elegir si quiere volver a bajar ella misma.
+**Si la vasija sigue abajo.** Beset está en casa sin nombre, con el brazalete. Pueden bajar a por la vasija, transportarla cerrada, asumir que un nombre ajeno hace sonar la balanza de la cámara que pesa[[C5b]] o elegir otra ruta, y abrirla aquí, delante de Nefru. Explica esa posibilidad para que Beset pueda elegir si quiere volver a bajar ella misma.
 
 ## V4. La puerta que el servidor quería abrir
-**Entra en juego** al volver a saludar al servidor de la manga remendada (**C1**). El texto le concede un oficio, una preferencia y la posibilidad de cambiar la jarra de mano. Dedi quiere que se reconozca a los antiguos servidores. Aquí se encuentran las dos historias.
+**Entra en juego** al volver a saludar al servidor de la manga remendada[[C1]]. El texto le concede un oficio, una preferencia y la posibilidad de cambiar la jarra de mano. Dedi quiere que se reconozca a los antiguos servidores. Aquí se encuentran las dos historias.
 
 > La segunda vez os espera con la jarra en la mano izquierda. Ha pasado la derecha por el hueco de la puerta. En la arena del otro lado, con la punta de un dedo, está aprendiendo a escribir.
 

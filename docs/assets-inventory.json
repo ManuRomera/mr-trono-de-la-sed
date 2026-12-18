@@ -3485,104 +3485,104 @@
   {
     "distributed": "assets/primer-plano/banquete-1.webp",
     "format": "webp",
-    "bytes": 85640,
-    "sha256": "b5d17ab0a93897d8b3d739b44ee348a11189d30c3befdb5ba099b3d70d8b6fce",
+    "bytes": 76858,
+    "sha256": "20bf234743a597d573d8bfccae7ca2e617b30a228ae8b09e3510e0791e3b316a",
     "documents": [
       "scenes:El banquete"
     ],
-    "width": 1431,
-    "height": 351,
+    "width": 1283,
+    "height": 245,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/banquete-2.webp",
     "format": "webp",
-    "bytes": 16436,
-    "sha256": "bc3b83aad1156c80792b535bc00cf675e634212dad78f742d612bd6b6226f0c5",
+    "bytes": 21808,
+    "sha256": "7ffcc23a6f15997016c73f7ee029fe38ca894f20ef12a928c537022c1e19b24d",
     "documents": [
       "scenes:El banquete"
     ],
-    "width": 175,
+    "width": 271,
     "height": 350,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/banquete-3.webp",
     "format": "webp",
-    "bytes": 15802,
-    "sha256": "f69a4689d0a6e291485541138f5787c789f454433a8ec7a042b246375df32c12",
+    "bytes": 15482,
+    "sha256": "c3102e93f1fe2a02287d5636c2c30d28e74fcbc204006df390b8176ac924920d",
     "documents": [
       "scenes:El banquete"
     ],
-    "width": 175,
-    "height": 369,
+    "width": 172,
+    "height": 356,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-nefru-1.webp",
     "format": "webp",
-    "bytes": 81836,
-    "sha256": "d0e0b087cdb1042ed65603ad6f19de8952a3c053f645ea57d08ac5f32ffe28de",
+    "bytes": 80946,
+    "sha256": "8b0bac7060d8c6672fc15a0153652e83f5f34daaef8ad3e724a291ac0fb84ac5",
     "documents": [
       "scenes:Casa de Nefru"
     ],
-    "width": 887,
-    "height": 483,
+    "width": 889,
+    "height": 482,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-nefru-2.webp",
     "format": "webp",
-    "bytes": 24886,
-    "sha256": "32a7d8cb4f4de96fc026833ea3657864a3c136414e690021e338b7a07961f8f6",
+    "bytes": 20896,
+    "sha256": "d802cf7b9557dde40feb54d0d62b1e41aba076f45f7b32932c857f2a8db5bb7f",
     "documents": [
       "scenes:Casa de Nefru"
     ],
-    "width": 356,
-    "height": 238,
+    "width": 301,
+    "height": 237,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-nefru-3.webp",
     "format": "webp",
-    "bytes": 25858,
-    "sha256": "20d71fcf9b9d3da39cb96bd988d0ae88b1efe87ef3b9693d82161d5981f60972",
+    "bytes": 25330,
+    "sha256": "bf3675aa1db54a04be50813ba6d7b595672f43fbae5073928591a755dc0986af",
     "documents": [
       "scenes:Casa de Nefru"
     ],
     "width": 348,
-    "height": 208,
+    "height": 207,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-nefru-4.webp",
     "format": "webp",
-    "bytes": 14250,
-    "sha256": "7aeb62887e345fb497d3b2afbc21ec8f8a309d3b35c840f770cf329ff25f5a42",
+    "bytes": 16226,
+    "sha256": "f60710da211cc0dab4d2f20a86d1e2d30ea435184d87aa826b61c0611862a403",
     "documents": [
       "scenes:Casa de Nefru"
     ],
-    "width": 287,
-    "height": 191,
+    "width": 318,
+    "height": 211,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-panehsy-1.webp",
     "format": "webp",
-    "bytes": 109340,
-    "sha256": "f867680380c7c9a687604571ec41cc14cb8719b05fed8e2fbb28002883c8f233",
+    "bytes": 111248,
+    "sha256": "1278127cedcebfb642eae4208d74e239f01b651f38566644f8f44f89e53450eb",
     "documents": [
       "scenes:Casa de Panehsy"
     ],
-    "width": 1082,
-    "height": 687,
+    "width": 1083,
+    "height": 680,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-panehsy-2.webp",
     "format": "webp",
-    "bytes": 31490,
-    "sha256": "60e696d49d893d46b1d7d23fb72e54dea6d35f8b22c94efe535210aac74bd235",
+    "bytes": 31036,
+    "sha256": "834bd1a9f07f80722e2a4f86794adb827686c5cd489b0efdc9099298287bdcd3",
     "documents": [
       "scenes:Casa de Panehsy"
     ],
@@ -3593,8 +3593,8 @@
   {
     "distributed": "assets/primer-plano/casa-panehsy-3.webp",
     "format": "webp",
-    "bytes": 27610,
-    "sha256": "7050378956e26a134b1e6b272c95b2b0d01d8b0ea7f8aac76651258aaeddae43",
+    "bytes": 27634,
+    "sha256": "33e5d005dc3832c3dd3f179dc9884352da948795f9a8687867dafcfd9981caa7",
     "documents": [
       "scenes:Casa de Panehsy"
     ],
@@ -3605,97 +3605,85 @@
   {
     "distributed": "assets/primer-plano/casa-panehsy-4.webp",
     "format": "webp",
-    "bytes": 9842,
-    "sha256": "3b258f7d01fe2c17651ce00806b76bd5a5c58c3e88be1837a0912725b6e31a15",
+    "bytes": 17168,
+    "sha256": "d8d80d1f475e1474a3d2b4787c8699b0d55f4e3196095301f27be8ce0fe60fa4",
     "documents": [
       "scenes:Casa de Panehsy"
     ],
-    "width": 139,
-    "height": 271,
-    "source": null
-  },
-  {
-    "distributed": "assets/primer-plano/casa-panehsy-5.webp",
-    "format": "webp",
-    "bytes": 11934,
-    "sha256": "dfd084f1d05ea8196cff7942473d4573abc953f295674ac42bfa9e3d90b3a1ee",
-    "documents": [
-      "scenes:Casa de Panehsy"
-    ],
-    "width": 130,
-    "height": 298,
+    "width": 203,
+    "height": 349,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-1.webp",
     "format": "webp",
-    "bytes": 39606,
-    "sha256": "78ddddd6ba4083c8cefc1402303c1695bd4818b327bbbf55c358940482e7ed01",
+    "bytes": 44744,
+    "sha256": "9a7bf21e9d4c9688779581337eb1868dfe2ea53b73827072d4d3b2ee13f2d782",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 563,
-    "height": 304,
+    "width": 569,
+    "height": 348,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-2.webp",
     "format": "webp",
-    "bytes": 18030,
-    "sha256": "2cfbe1cb71a954c2d775fbd22eeb7d2195762ddc81ee3530d46d23cdf0ace421",
+    "bytes": 18084,
+    "sha256": "f4e2cf1280c85d51a89b837b11f768289c48dceec41f28c0c41ab506d5cedccc",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 429,
-    "height": 143,
+    "width": 421,
+    "height": 177,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-3.webp",
     "format": "webp",
-    "bytes": 8828,
-    "sha256": "68b3508ce66790e1fb4132a8529516cf29541cf10ebec9a0fd366d6c6ca52b71",
+    "bytes": 10768,
+    "sha256": "3c2e9af581d40c64269da4a90a8f60a190c5931d13fac62e48491838efdf9165",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 308,
-    "height": 118,
+    "width": 314,
+    "height": 135,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-4.webp",
     "format": "webp",
-    "bytes": 31154,
-    "sha256": "e48ec55f597a2ef6be9352bf06e32584f5c91416fd3d6da5cfb6e2b98cec01c2",
+    "bytes": 38396,
+    "sha256": "8a0c6995d78dd0609f6114e06ce526b358081bdfceee09213bdeb4b3c80c5fbd",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
     "width": 516,
-    "height": 237,
+    "height": 354,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-5.webp",
     "format": "webp",
-    "bytes": 15500,
-    "sha256": "ec9d3597f8af33a09da91a15c2bd6f59fccfbb451d33d6c1d819b2771f9cc1b7",
+    "bytes": 15052,
+    "sha256": "e32cd899f33cc58ecb230fd5b6a243e776e311a646b1c2537c9ef7471d495546",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 406,
-    "height": 177,
+    "width": 402,
+    "height": 194,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-6.webp",
     "format": "webp",
-    "bytes": 7280,
-    "sha256": "f655ba9b19eebf8086cea56e064aca2386744a56d6d9454bf01c69a1db654416",
+    "bytes": 9288,
+    "sha256": "b279d45db5fa332533f9a129e39916ab8cf33bc6c80caaec7938638abdde3cb2",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 293,
-    "height": 82,
+    "width": 289,
+    "height": 102,
     "source": null
   },
   {
@@ -3737,61 +3725,61 @@
   {
     "distributed": "assets/primer-plano/inscripcion-merit-1.webp",
     "format": "webp",
-    "bytes": 214016,
-    "sha256": "ee1a5e0e72bfd96cfba9998a9902d9c04bd77aecb72189a2b84c02327858fad4",
+    "bytes": 257660,
+    "sha256": "4f6450c2bc849c225843932db459f9770661b8487cc29ef0390e62c4d3e45e78",
     "documents": [
       "scenes:El testimonio de Merit"
     ],
-    "width": 1322,
-    "height": 712,
+    "width": 1642,
+    "height": 716,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/inscripcion-merit-2.webp",
     "format": "webp",
-    "bytes": 18260,
-    "sha256": "937c9dc683b8f0fe6f132610a58b5481aac82a76d8cd93aa7dba68d3d0aa59aa",
+    "bytes": 18252,
+    "sha256": "4cb683cc4251343f46fde424c48798bde8aa7e4d8a94b74166095efe62c64bea",
     "documents": [
       "scenes:El testimonio de Merit"
     ],
-    "width": 263,
-    "height": 265,
+    "width": 262,
+    "height": 259,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/merit-eco-1.webp",
     "format": "webp",
-    "bytes": 57182,
-    "sha256": "4fce47f9c39933117c3cfef011a66c149626e65322f25d216d77975980206609",
+    "bytes": 57798,
+    "sha256": "9c819d776d4e7c4d0aff4a345797e81923be2e202d3e410a4f95d5b6d465ebd6",
     "documents": [
       "scenes:Merit · El eco que elige"
     ],
-    "width": 525,
+    "width": 526,
     "height": 303,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/merit-eco-2.webp",
     "format": "webp",
-    "bytes": 22184,
-    "sha256": "af1b1f91b085442c07afdf3e7436e839f86f79f64a64354ad8b413286537a9e0",
+    "bytes": 67686,
+    "sha256": "a1a99bfdf0741931b40b669b3bd52b9997ef1a30b45480e0a912ee77864de873",
     "documents": [
       "scenes:Merit · El eco que elige"
     ],
-    "width": 429,
-    "height": 187,
+    "width": 1119,
+    "height": 186,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/merit-eco-3.webp",
     "format": "webp",
-    "bytes": 90028,
-    "sha256": "15a31b7caa9cc46ad7f017cf9e09e0a0b30a3f2887df035ec0ba5fe4827a1427",
+    "bytes": 89454,
+    "sha256": "4bd6312a4a5e4af9f4df5717dc0d0abdf041d16fbef4c40f786bccb945313dc9",
     "documents": [
       "scenes:Merit · El eco que elige"
     ],
     "width": 774,
-    "height": 726,
+    "height": 721,
     "source": null
   },
   {
@@ -3881,56 +3869,56 @@
   {
     "distributed": "assets/primer-plano/taller-tia-1.webp",
     "format": "webp",
-    "bytes": 33640,
-    "sha256": "5a58a01e6b3c5398be6a636892c107f78920863fc9c5a20072d645687b8474bf",
+    "bytes": 42158,
+    "sha256": "2ccdbf5bf10500ca02ef575b0009d8de2b56d10772b7b94d6fcbb93774a07c1e",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 862,
+    "width": 865,
     "height": 308,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/taller-tia-2.webp",
     "format": "webp",
-    "bytes": 43760,
-    "sha256": "4b486bc610ab8a6d029d1aad0e6fc56a6361c288e7540f6bd946327166963bc2",
+    "bytes": 42962,
+    "sha256": "339de6f654486283a020746d2771780f15c253b5220c3b92e98d353e0f830701",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 590,
-    "height": 313,
+    "width": 587,
+    "height": 294,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/taller-tia-3.webp",
     "format": "webp",
-    "bytes": 28402,
-    "sha256": "6aa56d9582e09503bfe7ddee139441f9a387e54fe79242bd4e7e427d25bd158b",
+    "bytes": 27158,
+    "sha256": "151167b0e17b73f54a0e9486fa058fdcb3c5c68288a4a26fb6ac8ea0b7fdeec1",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 432,
-    "height": 393,
+    "width": 422,
+    "height": 390,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/taller-tia-4.webp",
     "format": "webp",
-    "bytes": 15372,
-    "sha256": "2d410c4f3e7b296bc6fd7602f4617625d40dca47379388592e68baf9b423e097",
+    "bytes": 15166,
+    "sha256": "6a4c5727312b18219a04b2a2fcb58ca70fbaf2fd5daa6c2abbaf00f6e3b89d5a",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 238,
-    "height": 213,
+    "width": 237,
+    "height": 212,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/taller-tia-5.webp",
     "format": "webp",
-    "bytes": 11136,
-    "sha256": "0a5b046bf25b224b770bc4e601512954645bdc29c55a426b6033a9bb16086710",
+    "bytes": 11186,
+    "sha256": "0ed81ae7192042c18cf671e7e683ba80993febff9f09e8e77aef0754b3c830c5",
     "documents": [
       "scenes:Taller de Tia"
     ],
@@ -3941,25 +3929,25 @@
   {
     "distributed": "assets/primer-plano/taller-tia-6.webp",
     "format": "webp",
-    "bytes": 27068,
-    "sha256": "59714604607c96551c54874dd5b3d2f2359fafbb0c0711860fd0b06059a5a62e",
+    "bytes": 29558,
+    "sha256": "a023daefb5429790cd155636527f403716c41e572a61f9519497ea0458b84e82",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 343,
-    "height": 324,
+    "width": 344,
+    "height": 328,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/taller-tia-7.webp",
     "format": "webp",
-    "bytes": 10864,
-    "sha256": "a43b8bd234f58924e95c26b64ab67e63680dd6ca1d06c007421c5e5e5ddf173d",
+    "bytes": 4630,
+    "sha256": "4b2294545067acd446c139b0594a6f9b7f04eec0be5420760c33a1a87ab3d67b",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 186,
-    "height": 173,
+    "width": 159,
+    "height": 70,
     "source": null
   },
   {

@@ -39,7 +39,8 @@ for i, d in enumerate(direction):
                 'cues': [{'label': sounds[e], 'icon': ICON.get(e, 'wave-square'), 'sound': flag('slug', e)} for e in d.get('effects', []) if e not in GLOBAL],
                 'ambient': None, 'figures': [{'ref': flag('slug', actor_slug[a]), 'label': a} for a in d.get('actors', [])],
                 'handouts': [{'ref': flag('slug', h), 'label': titles[h]} for h in HANDOUTS.get(slug, [])], 'notes': '',
-                'mood': MOOD.get(slug), 'thumb': sc.get('thumb') or '', 'stage': {'method': 'manual', 'mode': 'horizon', 'eye': st.get('eye', .5), 'anchors': st.get('anchors', [])}})
+                'mood': MOOD.get(slug), 'thumb': sc.get('thumb') or '', 'stage': {'method': 'manual', 'mode': 'horizon', 'eye': st.get('eye', .5), 'anchors': st.get('anchors', []),
+                          **{k: st[k] for k in ('k', 'walk', 'planes') if k in st}}})
 # Los planos (corte, mapas) no están en direction.json: entran sin música ni reparto.
 for slug, sc in scenes.items():
     if not any(o['ref']['flag'][2] == slug for o in out):

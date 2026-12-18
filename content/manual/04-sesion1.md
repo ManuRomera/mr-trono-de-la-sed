@@ -20,7 +20,9 @@ El cortejo sale esta noche hacia el pozo. Seguirlo ofrece un guía y la posibili
 
 **Qué hay.** Oficia **Menna**, un ayudante agotado, no Khety: ha leído el nombre tres veces esta mañana y ya no lo encuentra en la tablilla. **Panehsy**, el escriba, está junto a él con las manos manchadas de tinta. **Henut**, una lavandera de unos cuarenta años, ayuda a recoger el lino. **Tia** mira desde el fondo, con las manos envueltas en trapos. Dos custodios de Serekh vigilan el borde de la plaza. Reserva la presentación de Hori para cuando lo encuentren de verdad.
 
-**El funeral es mejor cuando alguien sabe la respuesta.** El cuaderno dice a los jugadores que van al funeral de Hori. Cuando un jugador diga «Hori», pide a Menna que intente repetirlo. El escriba conserva el movimiento de la mano aunque la tinta vuelva a faltar: la boca de Menna dibuja la primera sílaba y se queda vacía. Pregunta quién quiere intentarlo de otra manera —escribirlo, cantarlo, ponérselo en la mano a Panehsy—. Con esa primera intervención ya han empezado a investigar cómo funciona el olvido: el nombre se sostiene un instante mientras alguien lo pronuncia, y Panehsy recuerda durante ese instante a su hermano.
+**El funeral es mejor cuando alguien sabe la respuesta.** El cuaderno dice a los jugadores que van al funeral de Hori. Cuando un jugador diga «Hori», pide a Menna que intente repetirlo. El escriba conserva el movimiento de la mano aunque la tinta vuelva a faltar: la boca de Menna dibuja la primera sílaba y se queda vacía.
+
+Pregunta quién quiere intentarlo de otra manera —escribirlo, cantarlo, ponérselo en la mano a Panehsy—. Con esa primera intervención ya han empezado a investigar cómo funciona el olvido: el nombre se sostiene un instante mientras alguien lo pronuncia, y Panehsy recuerda durante ese instante a su hermano.
 
 **Qué notan los héroes.** Entrega una señal a quien tome la iniciativa y deja que la compartan: Panehsy pide a **Zahra** que confirme el registro; **Khaem** reconoce que los porteadores han cargado el ataúd con demasiada facilidad; **Neset** distingue un sello rehecho en la cera; **Seneb** ha ensayado un canto que parece escrito para otra persona; **Iru** ve raspaduras recientes junto al símbolo funerario.
 
@@ -49,7 +51,9 @@ Henut recoge el lino por reflejo profesional y encuentra una mancha azul en la c
 >
 > Coloca la lámpara detrás del papiro. La luz atraviesa las fibras y descubre hendiduras diminutas, el surco de una mano que escribió apretando demasiado. Donde falta la tinta, el soporte todavía conserva el esfuerzo. Panehsy acerca el rostro al vuestro. «Lo escribí», dice, y se queda escuchando el leve crujido de la hoja. «Mi mano lo escribió.»
 
-**Qué hay.** Los registros están en una habitación junto al patio del escriba. No hay cerradura extraordinaria ni trampa que justifique detener la investigación. Al superponer las hojas de pagos se distinguen seis cantidades iguales, autorizadas por Khety, y un séptimo espacio sin nombre. El destino se conserva —pozo occidental, puerta de los dos chacales— y la próxima entrega sale con el cortejo de esta noche. Una acción cuidadosa permite recuperar además los nombres de Paser y Kasa por las presiones de la escritura.
+**Qué hay.** Los registros están en una habitación junto al patio del escriba. No hay cerradura extraordinaria ni trampa que justifique detener la investigación. Al superponer las hojas de pagos se distinguen seis cantidades iguales, autorizadas por Khety, y un séptimo espacio sin nombre.
+
+El destino se conserva —pozo occidental, puerta de los dos chacales— y la próxima entrega sale con el cortejo de esta noche. Una acción cuidadosa permite recuperar además los nombres de Paser y Kasa por las presiones de la escritura.
 
 **Qué quiere Panehsy.** Recuperar a Hori vivo, aunque nadie pueda prometérselo. Entrega su punzón de hueso como garantía. Un héroe que le diga honestamente «no lo sabemos» gana más confianza que quien invente certezas; si le mienten, querrá acompañarlos al pozo para comprobarlo.
 
@@ -73,7 +77,9 @@ Henut recoge el lino por reflejo profesional y encuentra una mancha azul en la c
 
 **Qué hay.** **Tia** reconoce la resina del ataúd: sirve para conservar a alguien que todavía respira sin que el cuerpo se enfríe. Se la vendió a Khety, que alegó una enfermedad contagiosa. No sabía para qué la empleaba y ahora teme haber ayudado a hacer daño; no resuelve esa culpa con un discurso: saca la caja de cuentas y deja que los héroes la comprueben.
 
-**La pluma.** En un cajón guarda una pluma de tallo negro, recibida de su abuela con la instrucción de no venderla jamás. En el extremo hay una marca cubierta por cera antigua. Tia conoce una canción sobre una mujer que «cerró su puerta desde dentro», pero no sabe su nombre. Si Seneb canta el fragmento soñado o Iru muestra el símbolo del escarabajo, el tallo se calienta y la cera comienza a agrietarse. Si la retiran con cuidado, la firma **Merit** y una frase de negativa pueden leerse ya aquí. La pluma es una fuente independiente: no hace falta visitar antes la galería para descubrirla.
+**La pluma.** En un cajón guarda una pluma de tallo negro, recibida de su abuela con la instrucción de no venderla jamás. En el extremo hay una marca cubierta por cera antigua. Tia conoce una canción sobre una mujer que «cerró su puerta desde dentro», pero no sabe su nombre.
+
+Si Seneb canta el fragmento soñado o Iru muestra el símbolo del escarabajo, el tallo se calienta y la cera comienza a agrietarse. Si la retiran con cuidado, la firma **Merit** y una frase de negativa pueden leerse ya aquí. La pluma es una fuente independiente: no hace falta visitar antes la galería para descubrirla.
 
 **Desarrollo.** La pluma se obtiene convenciendo a Tia de que no abandonarán a las víctimas, ofreciéndole un testigo o contando un fracaso propio. Si la roban, sigue funcionando, pero Tia se refugia con Nefru y no presta ayuda posterior hasta que alguien reconozca el robo. Si la dejan, ella la envuelve y puede enviarla con un mensajero cuando se la pidan. **No cierres una ruta esencial por una conversación fallida.** Tia puede ofrecer su taller como refugio para los rescatados: busca cajas, mantas y agua.
 
@@ -111,7 +117,9 @@ Henut recoge el lino por reflejo profesional y encuentra una mancha azul en la c
 
 ## Serekh llama a la puerta
 @@fig serekh right w=28mm
-Serekh llega con dos custodios, vestidos para ser vistos, cuando sabe que se ha alterado un funeral: por el escándalo de M1, por los dos funcionarios que han pedido copia del registro o porque alguien se lo cuenta. No inicia la escena arrestando al grupo: pide el escarabajo y pregunta por qué se ha alterado un funeral. Su temor real es que exista un culto rival dentro de la autoridad que debe proteger. Un informe claro, el sello de Khety y las entregas a la tumba le permiten justificar una investigación. Si los héroes lo humillan delante de sus hombres, insiste en confiscar pruebas; si lo tratan con respeto sin obedecer ciegamente, ofrece una escolta para Henut.
+Serekh llega con dos custodios, vestidos para ser vistos, cuando sabe que se ha alterado un funeral: por el escándalo del funeral[[M1]], por los dos funcionarios que han pedido copia del registro o porque alguien se lo cuenta. No inicia la escena arrestando al grupo: pide el escarabajo y pregunta por qué se ha alterado un funeral.
+
+Su temor real es que exista un culto rival dentro de la autoridad que debe proteger. Un informe claro, el sello de Khety y las entregas a la tumba le permiten justificar una investigación. Si los héroes lo humillan delante de sus hombres, insiste en confiscar pruebas; si lo tratan con respeto sin obedecer ciegamente, ofrece una escolta para Henut.
 
 La oferta tiene un coste conocido: Serekh reclamará cualquier reliquia capaz de alterar las prisiones de un muerto poderoso. Lo dice antes de aceptar. «Lo que encontréis allí abajo no será una propiedad de mercado.» Los héroes pueden negociar que las víctimas y sus nombres tengan prioridad; el inspector lo acepta por escrito si Panehsy redacta el acuerdo, y ese acuerdo será útil en el final, cuando sus servidores pretendan llevarse el corazón. Solo conoce el pozo y sus rutas si alguien se las da.
 
@@ -133,7 +141,9 @@ Si hay confrontación, los custodios intentan cerrar accesos y separar a los pre
 ## A1. Los Borrados en el camino · acción
 Esta escena es la primera ocasión de **acción** de la aventura. Úsala cuando los Borrados **tengan una orden, una ruta y algo que alcanzar**: los héroes siguen el cortejo con la séptima vasija a la vista, intentan llevársela, escoltan a Henut por el camino occidental o bajan con algo que la corte quiere. No la uses para castigar una demora.
 
-> Detrás de vosotros la calle de tumbas está vacía; delante también. Entonces os dais cuenta de que las piedras del camino tienen ahora más sombras que estatuas. Una fila de figuras grises sale de entre dos pedestales, sin prisa, con jarras vacías colgadas del cinto y rostros lisos como cera pulida. No hay sonido de pasos. Cuando una de ellas se detiene, todas se detienen. Cuando la primera mueve la cabeza hacia vosotros, el resto la imita con un retraso de un latido. Algo que no habéis oído nunca, un lamento que no viene de ninguna boca, sube desde el pozo.
+> Detrás de vosotros la calle de tumbas está vacía; delante también. Entonces os dais cuenta de que las piedras del camino tienen ahora más sombras que estatuas. Una fila de figuras grises sale de entre dos pedestales, sin prisa, con jarras vacías colgadas del cinto y rostros lisos como cera pulida.
+
+No hay sonido de pasos. Cuando una de ellas se detiene, todas se detienen. Cuando la primera mueve la cabeza hacia vosotros, el resto la imita con un retraso de un latido. Algo que no habéis oído nunca, un lamento que no viene de ninguna boca, sube desde el pozo.
 
 **Qué hay.** Ocho **Borrados** y, si quieres dar una vuelta de tuerca, una **Plañidera** al fondo, cuyo lamento orienta a los demás. No atacan para matar: **rodean y arrebatan** lo que vinieron a buscar. Su objetivo es concreto —la séptima vasija, Henut, el escarabajo— y lo dices en voz alta cuando aparecen: «Las manos grises se tienden hacia el palanquín».
 
@@ -148,7 +158,9 @@ Esta escena es la primera ocasión de **acción** de la aventura. Úsala cuando 
 >
 > La procesión retoma el paso hacia el pozo. La luz desciende por una escalinata que desde el camino parecía terminar contra un muro. Primero desaparecen las sandalias; luego las cargas, luego los rostros cubiertos. La última lámpara deja un reflejo de cobre sobre el brocal. Aún se oye el crujido de las varas cuando la oscuridad ya se ha cerrado sobre ellas.
 
-**Qué hay.** La procesión reúne **cuatro servidores sin nombre** y dos palanquines cubiertos. Transportan agua, pan para los cautivos, lienzos y, según la Lectura A, la séptima vasija todavía vacía (solo con el resultado 1; con cualquier otro, el palanquín lleva lino y agua). No llevan automáticamente a Henut: si ha quedado protegida, ella sigue a salvo. Si los héroes ignoraron la advertencia y Khety sabe dónde está y puede alcanzarla, oyen una discusión junto a su casa antes de abandonar Muhar: el intento de llevársela se juega allí, y solo un abandono consciente de esa situación permite que la capturen.
+**Qué hay.** La procesión reúne **cuatro servidores sin nombre** y dos palanquines cubiertos. Transportan agua, pan para los cautivos, lienzos y, según la Lectura A, la séptima vasija todavía vacía (solo con el resultado 1; con cualquier otro, el palanquín lleva lino y agua).
+
+No llevan automáticamente a Henut: si ha quedado protegida, ella sigue a salvo. Si los héroes ignoraron la advertencia y Khety sabe dónde está y puede alcanzarla, oyen una discusión junto a su casa antes de abandonar Muhar: el intento de llevársela se juega allí, y solo un abandono consciente de esa situación permite que la capturen.
 
 Uno de los servidores dibuja siete círculos con un dedo y señala su garganta: conoce el peligro aunque ya no recuerde su propia vida. Un trato compasivo puede convertirlo en guía. La violencia indiscriminada destruye una ayuda, pero las huellas siguen llevando al pozo.
 
@@ -190,7 +202,7 @@ Venid con vuestros nombres. Dejad fuera las respuestas que os hayan dado otros.
 
 **La línea en blanco.** Pregunta en privado a cada jugador qué teme ver escrito ahí. Si le gusta la idea, puede verlo él solo; si no, la línea sigue en blanco. El anfitrión no conoce esa respuesta: es un miedo del jugador, no un secreto que el rey haya robado.
 
-El servidor no exige acudir desarmados ni aceptar comida, ni fija una hora. Si rechazan la cena, pueden entrar por el corredor de servicio y explorar la corte: el príncipe los recibirá en el umbral (**C1b**) o en la galería, sin todo el control ceremonial del banquete. Termina pidiendo a cada jugador que diga qué frase de la invitación le inquieta. Anota sus palabras: serán más valiosas que una tentación genérica.
+El servidor no exige acudir desarmados ni aceptar comida, ni fija una hora. Si rechazan la cena, pueden entrar por el corredor de servicio y explorar la corte: el príncipe los recibirá en el umbral[[C1b]] o en la galería, sin todo el control ceremonial del banquete. Termina pidiendo a cada jugador que diga qué frase de la invitación le inquieta. Anota sus palabras: serán más valiosas que una tentación genérica.
 
 **Símbolos.** Un cartucho de oro sin nombre en el sobre; el lacre es un escarabajo.
 

@@ -5,10 +5,14 @@ num: Capítulo 2
 sub: Símbolos, almas y fórmulas para que la aventura huela a natrón, a loto y a piedra fría
 run: Capítulo 2 · Har’Akir
 ---
-Har’Akir es la tierra de Ravenloft que se parece a Egipto, y esta aventura se apoya en ello hasta el hueso. Aquí no se teme a la muerte: se teme **al olvido**. Un muerto cuyo nombre se pronuncia sigue vivo en la otra orilla; un muerto cuyo nombre se raspa de la piedra muere por segunda vez, y esa segunda muerte no tiene resurrección. Todo lo que ocurre en Muhar y en la corte es una variación sobre esa idea. Este capítulo te da el vocabulario para decirlo con imágenes, símbolos y gestos que suenen a Egipto sin convertirse en una lección de historia.
+Har’Akir es la tierra de Ravenloft que se parece a Egipto, y esta aventura se apoya en ello hasta el hueso. Aquí no se teme a la muerte: se teme **al olvido**. Un muerto cuyo nombre se pronuncia sigue vivo en la otra orilla; un muerto cuyo nombre se raspa de la piedra muere por segunda vez, y esa segunda muerte no tiene resurrección.
+
+Todo lo que ocurre en Muhar y en la corte es una variación sobre esa idea. Este capítulo te da el vocabulario para decirlo con imágenes, símbolos y gestos que suenen a Egipto sin convertirse en una lección de historia.
 
 ## El rey que se cree dios
-Los faraones de Har’Akir no gobernaban en nombre de los dioses: *eran* el dios que caminaba entre los vivos. Su palabra creaba ley, su sombra daba frescor y su nombre, escrito en un óvalo de piedra llamado **cartucho**, era una puerta por la que el mundo seguía existiendo. Neb-Sekhem nació mortal en otra tierra, pero la corte que construyó imita ese modelo con una vanidad terrible: se hace llamar **«Señor del Poder»** (eso significa *Neb-Sekhem*), **«Dueño de las Siete Lenguas»** y **«El que bebe lo que otros olvidan»**. Quiere que lo adoren porque ya no recuerda su nombre.
+Los faraones de Har’Akir no gobernaban en nombre de los dioses: *eran* el dios que caminaba entre los vivos. Su palabra creaba ley, su sombra daba frescor y su nombre, escrito en un óvalo de piedra llamado **cartucho**, era una puerta por la que el mundo seguía existiendo.
+
+Neb-Sekhem nació mortal en otra tierra, pero la corte que construyó imita ese modelo con una vanidad terrible: se hace llamar **«Señor del Poder»** (eso significa *Neb-Sekhem*), **«Dueño de las Siete Lenguas»** y **«El que bebe lo que otros olvidan»**. Quiere que lo adoren porque ya no recuerda su nombre.
 
 Ese es el primer símbolo que debes usar: **un cartucho vacío**. En la corte hay óvalos de oro sobre las puertas, los tronos y los sarcófagos; todos están pulidos y en blanco. Los sacerdotes de Ankhtepot raspan su nombre cuando lo encerraron. Nadie, salvo Merit, lo recuerda, y Merit no lo dirá: «Un nombre no es un arma. Ni siquiera contra él».
 
@@ -48,7 +52,7 @@ Los antiguos guardaban los órganos de un muerto en cuatro vasijas con tapa de a
 ## La confesión negativa
 En el juicio de los muertos, quien se presentaba ante la balanza declaraba cuarenta y dos veces: **«No he robado. No he hecho llorar. No he mentido en el nombre de otro»**. Cada negación se pesaba contra la pluma de Ma’at.
 
-Úsalo en la Cámara del Pesaje (**P2/P3**): antes de que el cofre se abra, pide a cada héroe una frase breve en dos partes: *una cosa que nunca hizo* y *una cosa que sí hizo*. No es un castigo ni una prueba de verdad: es una forma de que cada jugador **ponga su alma en la balanza**. Si la frase se apoya en un vínculo ya establecido, la balanza se inclina a su favor y cuenta como ventaja en la acción que abre el cofre.
+Úsalo en la Cámara del Pesaje[[P2,P3]]: antes de que el cofre se abra, pide a cada héroe una frase breve en dos partes: *una cosa que nunca hizo* y *una cosa que sí hizo*. No es un castigo ni una prueba de verdad: es una forma de que cada jugador **ponga su alma en la balanza**. Si la frase se apoya en un vínculo ya establecido, la balanza se inclina a su favor y cuenta como ventaja en la acción que abre el cofre.
 
 ## Fórmulas y gestos para el Narrador
 - **La mano sobre el corazón** es respeto. **Volver la espalda al rey** es ofensa mortal, y los muertos lo notan antes que los vivos.

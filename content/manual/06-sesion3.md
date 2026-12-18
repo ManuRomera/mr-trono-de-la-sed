@@ -6,7 +6,9 @@ sub: Un sacerdote de rodillas, una balanza que pesa un juramento y un corazón q
 plate: lamina-khety | El peso de un nombre | PARTE III · LA CÁMARA DEL PESAJE | Hay promesas que aprietan más que una cadena.
 run: Parte III · La Cámara del Pesaje
 ---
-La Cámara del Pesaje es el lugar más hondo y el de más poder del rey. Se llega a ella cuando la mesa lo decide, y es posible no llegar nunca: si el grupo saca a las personas, impide la coronación y vuelve a casa, también ha ganado (F0). Aquí hay una sucesión de conversaciones con consecuencias: Khety se arrodilla ante una puerta; la balanza presenta un problema que no se resuelve a golpes; Merit habla; el príncipe pierde la cortesía; y, si se reúnen los requisitos, alguien intenta la coronación. Aquí se resuelve, si la mesa quiere, el conflicto central: **qué hacer con un corazón, con los nombres que sigan cautivos y con una mujer que no quiere ser la llave de nadie.**
+La Cámara del Pesaje es el lugar más hondo y el de más poder del rey. Se llega a ella cuando la mesa lo decide, y es posible no llegar nunca: si el grupo saca a las personas, impide la coronación y vuelve a casa, también ha ganado[[F0]].
+
+Aquí hay una sucesión de conversaciones con consecuencias: Khety se arrodilla ante una puerta; la balanza presenta un problema que no se resuelve a golpes; Merit habla; el príncipe pierde la cortesía; y, si se reúnen los requisitos, alguien intenta la coronación. Aquí se resuelve, si la mesa quiere, el conflicto central: **qué hacer con un corazón, con los nombres que sigan cautivos y con una mujer que no quiere ser la llave de nadie.**
 
 ## P1. Khety ante la puerta {slug=lamina-khety}
 @@fig khety right w=28mm
@@ -25,7 +27,9 @@ La Cámara del Pesaje es el lugar más hondo y el de más poder del rey. Se lleg
 **Lectura A.** Con el resultado **2**, la séptima vasija está atada a su cinto, salvo que ya se la hayan quitado: quien lo desarme puede quedársela. **Lectura C.** Si la has hecho, usa el último argumento que Khety deje caer cuando lo acorralen; cada resultado indica cómo responderle.
 
 ### La prueba de Nebu
-El eco de Nebu responde con frases que Khety ya ha pronunciado en presencia del vampiro. No camina fuera del marco de la puerta y repite «padre» cuando le preguntan por su madre. Los héroes pueden pedir a Khety una pregunta cuyo resultado desee pero no conozca, apagar la lámpara que dibuja el falso reflejo o invitarle a escuchar el silencio entre palabras. **No es una prueba sobre un detalle de una biografía que el Narrador escondió:** cualquier pregunta que requiera voluntad independiente sirve. Si Khety elige su propia pregunta, mejor: es suya.
+El eco de Nebu responde con frases que Khety ya ha pronunciado en presencia del vampiro. No camina fuera del marco de la puerta y repite «padre» cuando le preguntan por su madre. Los héroes pueden pedir a Khety una pregunta cuyo resultado desee pero no conozca, apagar la lámpara que dibuja el falso reflejo o invitarle a escuchar el silencio entre palabras.
+
+**No es una prueba sobre un detalle de una biografía que el Narrador escondió:** cualquier pregunta que requiera voluntad independiente sirve. Si Khety elige su propia pregunta, mejor: es suya.
 
 Khety se defiende: «Los niños enfermos tampoco hablan siempre». Da espacio al duelo sin conceder verdad a la estafa. Si alguien reconoce que la respuesta no será agradable, escucha. Si le llaman monstruo antes de presentar la prueba, intenta completar el rito para demostrar que tenían razón sus esperanzas. Incluso entonces anuncia lo que hace —toma la vasija, pronuncia el comienzo de una invocación y busca a la víctima—: hay tiempo para intervenir.
 
@@ -38,7 +42,9 @@ Cuando acepta la falsedad, no queda absuelto. Puede entregar las llaves, liberar
 ## Preparar la entrada
 El acceso a la Cámara del Pesaje admite tres rutas: el **corredor que responde a un nombre liberado**, la **puerta marcada con la pluma** y la **escalera de servicio** que Khety utiliza para revisar los sellos. No exijas las tres. El corredor es seguro para las víctimas, la puerta de la pluma permite entrar discretamente y la escalera tiene dos custodios que pueden distraerse o persuadirse.
 
-Antes de bajar, pregunta quién acompaña a los cautivos, quién conserva los testimonios y dónde queda la séptima vasija. Consulta la tabla de los cautivos: quien ya está en casa de Nefru no está aquí. Estas respuestas fijan posiciones para el clímax. Si todos bajan con todo, la cámara estará concurrida pero será jugable: no uses cargas abstractas como sanción. Si reparten tareas, alterna escenas breves y permite que sus decisiones se comuniquen con señales acordadas. El héroe que se queda protegiendo una salida debe tener una decisión relevante, no desaparecer de la partida.
+Antes de bajar, pregunta quién acompaña a los cautivos, quién conserva los testimonios y dónde queda la séptima vasija. Consulta la tabla de los cautivos: quien ya está en casa de Nefru no está aquí. Estas respuestas fijan posiciones para el clímax.
+
+Si todos bajan con todo, la cámara estará concurrida pero será jugable: no uses cargas abstractas como sanción. Si reparten tareas, alterna escenas breves y permite que sus decisiones se comuniquen con señales acordadas. El héroe que se queda protegiendo una salida debe tener una decisión relevante, no desaparecer de la partida.
 
 **Un presagio que ya pudieron ver.** En la lavandería que comunica el dormitorio con el pozo hay un arco de piedra que se ensancha y se contrae al ritmo de un latido. Kasa lo nota con la palma; cualquier héroe que observe el paso puede advertirlo. Si nadie estuvo allí, muestra el fenómeno en la propia cámara: una grieta del techo que respira.
 
@@ -56,7 +62,9 @@ Antes de bajar, pregunta quién acompaña a los cautivos, quién conserva los te
 
 **La confesión negativa.** Antes de que se abra el cofre, **la balanza pide** una frase a cada héroe: *una cosa que nunca hizo y una cosa que sí hizo* (ver capítulo 2). Si se apoya en un vínculo ya establecido, el platillo se inclina a su favor y cuenta como ventaja en la acción de abrir.
 
-**Cómo se abre.** Abrir correctamente requiere un acto reconocible que restituya agencia: liberar un nombre ante su dueño (si ya lo hicieron antes, cuenta), devolver la pluma reconociendo la negativa de Merit o pedir que decida ella. Si el grupo no ha estado en C6, esto último no tiene por qué ser una petición circular: la mano del relieve puede responder antes de abrir —se gira, se cierra, señala—, o una voz incompleta pregunta desde dentro: «¿Y si os digo que lo dejéis cerrado?». Aceptar de verdad la respuesta debe poder cambiar el plan. Si intentan forzar el cofre, es una vía posible con oposición sobrenatural, estados pertinentes y riesgo anunciado de dañar el soporte. **No conviertas una única frase moral en contraseña obligatoria.**
+**Cómo se abre.** Abrir correctamente requiere un acto reconocible que restituya agencia: liberar un nombre ante su dueño (si ya lo hicieron antes, cuenta), devolver la pluma reconociendo la negativa de Merit o pedir que decida ella. Si el grupo no ha estado ante la inscripción[[C6]], esto último no tiene por qué ser una petición circular: la mano del relieve puede responder antes de abrir —se gira, se cierra, señala—, o una voz incompleta pregunta desde dentro: «¿Y si os digo que lo dejéis cerrado?».
+
+Aceptar de verdad la respuesta debe poder cambiar el plan. Si intentan forzar el cofre, es una vía posible con oposición sobrenatural, estados pertinentes y riesgo anunciado de dañar el soporte. **No conviertas una única frase moral en contraseña obligatoria.**
 
 **Símbolos.** La balanza, la pluma de Ma’at y el corazón son el juicio de los muertos egipcio; la mano que se aparta es la negativa de Merit; el agua inmóvil es un lago sin llama.
 
@@ -70,7 +78,9 @@ Antes de bajar, pregunta quién acompaña a los cautivos, quién conserva los te
 >
 > «Mi nombre es Merit.» Su voz no llena la cámara: hay que escucharla. La última sílaba permanece un momento en el silencio. «Y mi negativa también merece ser recordada.» No añade una súplica ni extiende la mano para tomar nada. Espera vuestra respuesta con la palma abierta sobre la piedra.
 
-**Qué hace.** Pregunta si los seis han podido beber, y espera una respuesta real: si falta alguien, pregunta quién, dónde y qué necesita. Esa prioridad revela su carácter mejor que una explicación del Narrador. Solo después habla de su esposo: «No me devolvió la vida. Me impidió terminar de morir». Quiere que las víctimas recuperen sus nombres, que su testimonio sobreviva y que nadie asuma por obligación su antigua condena. Está dispuesta a dejar desaparecer su propio eco cuando la prisión ya no lo necesite. No desea regresar a Neb-Sekhem y no acepta que otros negocien su compañía. Puede contestar preguntas sobre el rito, su decisión y el corazón; no conoce cada calle de Muhar ni las intenciones privadas de Serekh. Si la mesa quiere quedarse con ella, juega **V5**. **Documento:** «Una carta que no pide regreso» (apéndice H).
+**Qué hace.** Pregunta si los seis han podido beber, y espera una respuesta real: si falta alguien, pregunta quién, dónde y qué necesita. Esa prioridad revela su carácter mejor que una explicación del Narrador. Solo después habla de su esposo: «No me devolvió la vida. Me impidió terminar de morir». Quiere que las víctimas recuperen sus nombres, que su testimonio sobreviva y que nadie asuma por obligación su antigua condena.
+
+Está dispuesta a dejar desaparecer su propio eco cuando la prisión ya no lo necesite. No desea regresar a Neb-Sekhem y no acepta que otros negocien su compañía. Puede contestar preguntas sobre el rito, su decisión y el corazón; no conoce cada calle de Muhar ni las intenciones privadas de Serekh. Si la mesa quiere quedarse con ella, juega [[=V5]]. **Documento:** «Una carta que no pide regreso» (apéndice H).
 
 **La custodia.** Si alguien propone renovar el juramento, explica que quedaría vinculado a la corte mientras el corazón subsista. Conservaría voz y voluntad, podría recibir visitas y comunicarse mediante la pluma, pero no abandonaría libremente el recinto. El jugador puede rechazarlo después de oírlo. Merit ofrece buscar otra solución antes de aceptar un custodio. No pide un sacrificio para demostrar amor.
 
@@ -117,7 +127,9 @@ La coronación es una **secuencia de acción en tres actos**; cada acto se puede
 **Neb-Sekhem no combate: atiende.** No ataca al grupo; **ordena**. Por cada acto interrumpido, el príncipe da una orden a un tipo de muerto. Si el nombre ya estaba extraído o el recipiente ya encajado, empieza por el primer acto pendiente.
 
 ### Si se llena el séptimo hueco
-Se rompe el sello sacerdotal. Se oye un golpe que asciende por la piedra y las estatuas del pozo giran hacia Muhar. Eso **no destruye el sello de Merit**: si queda inscripción, marca en la pluma, eco consciente, copia auténtica o testigo, Neb continúa encerrado y debe atacarlo, negociar o retirarse. Si ambos sellos han caído por hechos establecidos, puede cruzar el umbral; antes de hacerlo, da efecto a los recursos que aún estén en posición de impedirlo, no una tirada gratuita que invalide las decisiones previas. La corte no se derrumba por ello.
+Se rompe el sello sacerdotal. Se oye un golpe que asciende por la piedra y las estatuas del pozo giran hacia Muhar. Eso **no destruye el sello de Merit**: si queda inscripción, marca en la pluma, eco consciente, copia auténtica o testigo, Neb continúa encerrado y debe atacarlo, negociar o retirarse.
+
+Si ambos sellos han caído por hechos establecidos, puede cruzar el umbral; antes de hacerlo, da efecto a los recursos que aún estén en posición de impedirlo, no una tirada gratuita que invalide las decisiones previas. La corte no se derrumba por ello.
 
 ## P6. La caída de la corte · persecución
 La corte se sostiene sobre el latido del corazón. **Solo cuando el latido cesa** —porque el corazón se destruye— cede la galería que sostenía. Una retirada del rey deja la corte en pie. Romper un sello cambia a quién puede retener la prisión, no derriba el edificio.
@@ -145,7 +157,7 @@ Un acuerdo escrito de prioridad de las víctimas permite exigir ayuda antes de d
 Si se llevan el corazón intacto, el vampiro pierde control directo sobre él pero la amenaza no termina, y el paso que sostenía el latido cede o no según dónde lo lleven: díselo antes. La nueva custodia será el centro de un epílogo inquietante. Si intentan arrebatárselo, presenta el conflicto como negociación, persecución o desafío físico según las acciones del grupo, no como combate inevitable contra todos los sacerdotes del dominio.
 
 ## Qué hacer con el corazón
-Si los cautivos están fuera, las identidades restituidas y el cofre abierto, destruir el corazón acaba con Neb y permite F1. Es una recompensa legítima para quien ha preparado bien el rescate. **La elección interesante se produce antes**: si todavía queda gente abajo, ¿cuándo os atrevéis a destruirlo? Si el príncipe os ofrece una salida segura, ¿quién podrá exigir que cumpla su palabra? Anuncia las consecuencias mientras todavía pueden cambiar la situación.
+Si los cautivos están fuera, las identidades restituidas y el cofre abierto, destruir el corazón acaba con Neb y abre el desenlace «El amanecer de los muertos»[[F1]]. Es una recompensa legítima para quien ha preparado bien el rescate. **La elección interesante se produce antes**: si todavía queda gente abajo, ¿cuándo os atrevéis a destruirlo? Si el príncipe os ofrece una salida segura, ¿quién podrá exigir que cumpla su palabra? Anuncia las consecuencias mientras todavía pueden cambiar la situación.
 
 | Elección | Qué se gana | Qué sigue en juego |
 |---|---|---|
@@ -153,9 +165,11 @@ Si los cautivos están fuera, las identidades restituidas y el cofre abierto, de
 | Evacuar y destruirlo después | Se puede sacar a todos por el paso más sencillo | Neb puede hacer una oferta o disputar el cofre si conserva medios. Una inmovilización lograda sigue contando |
 | Mantenerlo bajo custodia | El paso se sostiene y se puede negociar el regreso de los demás | Una custodia personal exige explicación y aceptación libre. Nadie hereda una condena por fallar |
 | Entregarlo a Serekh o pactar | Se gana una escolta, una liberación o una garantía que se pueda verificar | Quedan términos concretos, testigos y una autoridad capaz de exigir algo después |
-| Dejarlo en su sitio y salir | Los rescatados vuelven a casa sin ceder la voluntad de nadie | Si sobrevive algún sello, el príncipe sigue preso. La mesa puede cerrar aquí o volver por decisión propia (F0) |
+| Dejarlo en su sitio y salir | Los rescatados vuelven a casa sin ceder la voluntad de nadie | Si sobrevive algún sello, el príncipe sigue preso. La mesa puede cerrar aquí o volver por decisión propia[[F0]] |
 
 ## Cerrar la historia
 Antes de escoger un texto de desenlace, comprueba cuatro hechos: **¿el corazón está intacto o destruido?**; **¿cada persona está a salvo, con su nombre, sin él o todavía dentro?**; **¿queda testimonio de Merit o ha sido borrado?**; **¿alguien ha aceptado libremente la custodia?** Combina los resultados cuando haga falta. Un corazón destruido y tres nombres liberados produce una victoria incompleta con tareas concretas; no obliga a encajar en un final puro.
 
-Da una escena a las víctimas, otra a los aliados y una pregunta a cada héroe. No resumas todas las reparaciones como si Muhar olvidase de inmediato lo ocurrido: los registros deben rehacerse, las personas necesitan recuperar rutinas y Khety debe afrontar su responsabilidad si vive. Aun en la derrota, ofrece un acto propio: esconder una copia, acompañar a alguien, negarse a brindar por el nuevo rey. Pregunta a la mesa si hay algo que todavía desee jugar; una decisión compartida de dejar al rey encerrado puede ser un final completo.
+Da una escena a las víctimas, otra a los aliados y una pregunta a cada héroe. No resumas todas las reparaciones como si Muhar olvidase de inmediato lo ocurrido: los registros deben rehacerse, las personas necesitan recuperar rutinas y Khety debe afrontar su responsabilidad si vive.
+
+Aun en la derrota, ofrece un acto propio: esconder una copia, acompañar a alguien, negarse a brindar por el nuevo rey. Pregunta a la mesa si hay algo que todavía desee jugar; una decisión compartida de dejar al rey encerrado puede ser un final completo.

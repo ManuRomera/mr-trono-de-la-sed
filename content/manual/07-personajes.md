@@ -18,7 +18,9 @@ Defecto. La resina que vendió a Khety pudo facilitar los secuestros; todavía n
 Voz. «Un cuerpo no miente. La gente que cobra por hablar de él, a veces.»
 Si la presionan. Abre sus cuentas. Si roban, exige devolución o una explicación honesta.
 :::
-Respeta la atención de Zahra, discute con Seneb sobre las palabras exactas de canciones antiguas y ofrece agua a Neset aunque desapruebe sus negocios. Nefru la visita cuando necesita silencio. Serekh le debe una preparación funeraria discreta para un familiar: no es un chantaje automático, sino un motivo para escucharla. Identifica resinas, sabe qué entregó Khety y conserva el fragmento de canción que se vincula con la pluma. No conoce de antemano el nombre de Merit. Si sobrevive, ayudará a que las víctimas vuelvan a ser tratadas como vecinos.
+Respeta la atención de Zahra, discute con Seneb sobre las palabras exactas de canciones antiguas y ofrece agua a Neset aunque desapruebe sus negocios. Nefru la visita cuando necesita silencio. Serekh le debe una preparación funeraria discreta para un familiar: no es un chantaje automático, sino un motivo para escucharla.
+
+Identifica resinas, sabe qué entregó Khety y conserva el fragmento de canción que se vincula con la pluma. No conoce de antemano el nombre de Merit. Si sobrevive, ayudará a que las víctimas vuelvan a ser tratadas como vecinos.
 
 ## Panehsy · la tinta que aprieta
 @@fig panehsy left w=30mm
@@ -30,7 +32,9 @@ Defecto. Ocultó la primera línea vacía por miedo a perder su empleo. Su silen
 Voz. «No estaba equivocado. Lo recuerdo. Quiero decir… recuerdo haberlo recordado.»
 Si lo presionan. Se aferra a un dato exacto; si le piden una tarea concreta, la cumple con cuidado.
 :::
-Organizó el funeral siguiendo una orden sellada de Khety y ahora descubre que participó en una mentira. Quiere recuperar a su hermano y reconstruir un registro que no dependa de una sola mano. Sabe reconocer el sello de Khety y puede copiar textos bajo dictado, obtener papel o redactar un pacto con Serekh. Tras recuperar a Hori, ambos discuten sobre quién protegía a quién: no hay una reunión perfecta que cure todas las heridas. Si Hori no vuelve, Panehsy escribe su historia en varias copias y pide a otra persona que las lea con él. Puede ser un aliado persistente sin convertirse en un héroe que soluciona los desafíos del grupo.
+Organizó el funeral siguiendo una orden sellada de Khety y ahora descubre que participó en una mentira. Quiere recuperar a su hermano y reconstruir un registro que no dependa de una sola mano. Sabe reconocer el sello de Khety y puede copiar textos bajo dictado, obtener papel o redactar un pacto con Serekh.
+
+Tras recuperar a Hori, ambos discuten sobre quién protegía a quién: no hay una reunión perfecta que cure todas las heridas. Si Hori no vuelve, Panehsy escribe su historia en varias copias y pide a otra persona que las lea con él. Puede ser un aliado persistente sin convertirse en un héroe que soluciona los desafíos del grupo.
 
 ## Nefru · el nudo que todavía duele
 @@fig nefru right w=30mm
@@ -42,7 +46,9 @@ Defecto. Teme idealizarla: quiere a su hermana con sus contradicciones, no como 
 Voz. «No quiero recordar una santa. Quiero recordar a mi hermana, que era insoportable cuando tenía razón.»
 Si la presionan. Si prometen rescatar a Beset sin escucharla, pregunta por las otras cinco personas.
 :::
-Beset ayudaba a repartir remedios y discutía con ella por entregar más de lo que podían reponer. Al desaparecer, quedó una segunda cama que Nefru no supo explicar. Ha visto respirar a alguien dentro de un palanquín, conoce el pozo y sabe que Henut reconoció a Khety. Puede preparar agua, atender agotamiento y esconder a una persona; no dispone de un remedio universal contra el olvido. Si el grupo elige salvar primero a un desconocido, acepta la razón aunque le duela. Si se llevan el brazalete y no lo necesitan, pedirá que lo devuelvan. En los epílogos puede reconstruir la vida comunitaria o denunciar la colaboración de Khety.
+Beset ayudaba a repartir remedios y discutía con ella por entregar más de lo que podían reponer. Al desaparecer, quedó una segunda cama que Nefru no supo explicar. Ha visto respirar a alguien dentro de un palanquín, conoce el pozo y sabe que Henut reconoció a Khety.
+
+Puede preparar agua, atender agotamiento y esconder a una persona; no dispone de un remedio universal contra el olvido. Si el grupo elige salvar primero a un desconocido, acepta la razón aunque le duela. Si se llevan el brazalete y no lo necesitan, pedirá que lo devuelvan. En los epílogos puede reconstruir la vida comunitaria o denunciar la colaboración de Khety.
 
 ## Serekh · el orden y su precio
 @@fig serekh left w=30mm
@@ -54,7 +60,9 @@ Defecto. Teme admitir que un sacerdote de su casa secuestraba vecinos; al princi
 Voz. «La autoridad también necesita pruebas. Que nadie confunda eso con permiso para esconderlas.»
 Si lo presionan. Si lo humillan, busca control; si lo responsabilizan ante testigos, mide sus respuestas.
 :::
-Ha investigado fraudes funerarios y cree que el desorden permite que la gente poderosa compre impunidad. Protege la autoridad de Ankhtepot y, con ella, su propia posición. Puede preocuparse por víctimas concretas sin renunciar a un sistema de obediencia temible. Quiere cerrar el culto rival y custodiar cualquier reliquia capaz de desafiar al faraón. Cumple un acuerdo preciso si no lo han declarado imposible; puede salvar a una víctima durante una disputa y aun así reclamar el cofre después. Sus superiores no le han enviado una solución ni conoce todos los poderes del corazón. Una prueba pública puede obligarle a actuar con más cuidado; no lo vuelve automáticamente aliado ni enemigo. Su complejidad debe generar negociación, no justificar que se quede con todo sin oposición.
+Ha investigado fraudes funerarios y cree que el desorden permite que la gente poderosa compre impunidad. Protege la autoridad de Ankhtepot y, con ella, su propia posición. Puede preocuparse por víctimas concretas sin renunciar a un sistema de obediencia temible. Quiere cerrar el culto rival y custodiar cualquier reliquia capaz de desafiar al faraón.
+
+Cumple un acuerdo preciso si no lo han declarado imposible; puede salvar a una víctima durante una disputa y aun así reclamar el cofre después. Sus superiores no le han enviado una solución ni conoce todos los poderes del corazón. Una prueba pública puede obligarle a actuar con más cuidado; no lo vuelve automáticamente aliado ni enemigo. Su complejidad debe generar negociación, no justificar que se quede con todo sin oposición.
 
 ## Henut y Menna · dos testigos
 @@fig henut right w=28mm
