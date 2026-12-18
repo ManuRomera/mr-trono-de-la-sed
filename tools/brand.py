@@ -64,7 +64,7 @@ def targets():
     t += [(p, lambda im: corner(im, .11, .55, .03)) for p in sorted(list((root / 'assets/npc').glob('*-portrait.webp')) + list((root / 'assets/characters').glob('*-portrait.webp')))]
     t += [(p, lambda im: corner(im, .05, .5)) for p in sorted((root / 'assets/characters').glob('*-sheet.webp'))]
     toks = list((root / 'assets/npc').glob('*-token.webp')) + list((root / 'assets/characters').glob('*-token.webp')) + [root / f'assets/objects/{n}.webp' for n in ('custodio', 'servidor', 'sombra-chacal')]
-    t += [(p, on_clothing) for p in sorted(toks)]
+    t += [(p, marca.pie) for p in sorted(toks)]   # 17-12: en tokens la marca va floja en el pie (regla de Manu)
     return t
 
 def save(img, path):

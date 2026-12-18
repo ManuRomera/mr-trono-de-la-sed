@@ -2,11 +2,38 @@
  "schema": 1,
  "id": "mr-trono-de-la-sed",
  "title": "MR · El Trono de la Sed",
- "version": "2.0.0",
+ "version": "2.1.0",
  "author": "Manu Romera",
  "license": "CC BY-NC-SA 4.0",
  "settings": {
   "fade": 3.5,
+  "moods": [
+   {
+    "id": "combate",
+    "label": "Combate",
+    "icon": "hand-fist"
+   },
+   {
+    "id": "investigacion",
+    "label": "Investigar",
+    "icon": "scroll"
+   },
+   {
+    "id": "herido",
+    "label": "Herido",
+    "icon": "droplet"
+   },
+   {
+    "id": "alegre",
+    "label": "Alegre",
+    "icon": "face-smile"
+   },
+   {
+    "id": "poder",
+    "label": "Poder",
+    "icon": "hand-sparkles"
+   }
+  ],
   "motifs": [
    {
     "id": "batalla",
@@ -289,6 +316,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/funeral.webp",
    "stage": {
     "method": "manual",
@@ -423,6 +451,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/muhar.webp",
    "stage": {
     "method": "manual",
@@ -537,6 +566,7 @@
     }
    ],
    "notes": "",
+   "mood": "investigacion",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/casa-panehsy.webp",
    "stage": {
     "method": "manual",
@@ -654,6 +684,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/taller-tia.webp",
    "stage": {
     "method": "manual",
@@ -778,6 +809,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/casa-nefru.webp",
    "stage": {
     "method": "manual",
@@ -892,6 +924,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": "combate",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/camino-chacales.webp",
    "stage": {
     "method": "manual",
@@ -1000,6 +1033,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/procesion.webp",
    "stage": {
     "method": "manual",
@@ -1114,6 +1148,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/pozo.webp",
    "stage": {
     "method": "manual",
@@ -1270,6 +1305,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/laberinto.webp",
    "stage": {
     "method": "manual",
@@ -1395,6 +1431,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/entrada-palacio.webp",
    "stage": {
     "method": "manual",
@@ -1548,6 +1585,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/banquete.webp",
    "stage": {
     "method": "manual",
@@ -1674,6 +1712,7 @@
     }
    ],
    "notes": "",
+   "mood": "investigacion",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/galeria-rostros.webp",
    "stage": {
     "method": "manual",
@@ -1859,6 +1898,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/dormitorio-victimas.webp",
    "stage": {
     "method": "manual",
@@ -2048,6 +2088,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": "investigacion",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/sala-vasijas.webp",
    "stage": {
     "method": "manual",
@@ -2184,6 +2225,7 @@
     }
    ],
    "notes": "",
+   "mood": "investigacion",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/inscripcion-merit.webp",
    "stage": {
     "method": "manual",
@@ -2283,6 +2325,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/merit-eco.webp",
    "stage": {
     "method": "manual",
@@ -2431,6 +2474,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/pesaje.webp",
    "stage": {
     "method": "manual",
@@ -2556,6 +2600,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/neb-sekhem.webp",
    "stage": {
     "method": "manual",
@@ -2743,6 +2788,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": "poder",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/coronacion.webp",
    "stage": {
     "method": "manual",
@@ -2866,6 +2912,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": "alegre",
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/amanecer.webp",
    "stage": {
     "method": "manual",
@@ -2980,6 +3027,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/corte.webp",
    "stage": {
     "method": "manual",
@@ -3099,6 +3147,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/map-muhar.webp",
    "stage": {
     "method": "manual",
@@ -3203,6 +3252,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/map-pozo.webp",
    "stage": {
     "method": "manual",
@@ -3326,6 +3376,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-funeral.webp",
    "stage": {
     "method": "manual",
@@ -3430,6 +3481,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-procesion.webp",
    "stage": {
     "method": "manual",
@@ -3594,6 +3646,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-nombres.webp",
    "stage": {
     "method": "manual",
@@ -3718,6 +3771,7 @@
    ],
    "handouts": [],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-corazon.webp",
    "stage": {
     "method": "manual",
@@ -3833,6 +3887,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-merit.webp",
    "stage": {
     "method": "manual",
@@ -3940,6 +3995,7 @@
     }
    ],
    "notes": "",
+   "mood": null,
    "thumb": "modules/mr-trono-de-la-sed/assets/thumbs/lamina-khety.webp",
    "stage": {
     "method": "manual",

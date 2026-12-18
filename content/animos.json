@@ -1,0 +1,117 @@
+{
+ "zahra": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/zahra-combate.webp",
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/zahra-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/zahra-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/zahra-alegre.webp"
+ },
+ "khaem": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/khaem-combate.webp",
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/khaem-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/khaem-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/khaem-alegre.webp"
+ },
+ "neset": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/neset-combate.webp",
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/neset-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/neset-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/neset-alegre.webp"
+ },
+ "seneb": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/seneb-combate.webp",
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/seneb-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/seneb-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/seneb-alegre.webp"
+ },
+ "iru": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/iru-combate.webp",
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/iru-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/iru-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/iru-alegre.webp"
+ },
+ "neb-sekhem": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/neb-sekhem-combate.webp",
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/neb-sekhem-poder.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/neb-sekhem-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/neb-sekhem-alegre.webp"
+ },
+ "merit": {
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/merit-poder.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/merit-alegre.webp"
+ },
+ "khety": {
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/khety-poder.webp",
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/khety-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/khety-herido.webp"
+ },
+ "tia": {
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/tia-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/tia-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/tia-alegre.webp"
+ },
+ "panehsy": {
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/panehsy-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/panehsy-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/panehsy-alegre.webp"
+ },
+ "nefru": {
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/nefru-investigacion.webp",
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/nefru-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/nefru-alegre.webp"
+ },
+ "serekh": {
+  "investigacion": "modules/mr-trono-de-la-sed/assets/animos/serekh-investigacion.webp",
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/serekh-combate.webp"
+ },
+ "hori": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/hori-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/hori-alegre.webp"
+ },
+ "paser": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/paser-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/paser-alegre.webp"
+ },
+ "tamerit": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/tamerit-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/tamerit-alegre.webp"
+ },
+ "kasa": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/kasa-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/kasa-alegre.webp"
+ },
+ "beset": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/beset-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/beset-alegre.webp"
+ },
+ "dedi": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/dedi-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/dedi-alegre.webp"
+ },
+ "custodios de la corte": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/custodio-combate.webp",
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/custodio-poder.webp"
+ },
+ "sombras de chacal": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/sombra-chacal-combate.webp",
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/sombra-chacal-poder.webp"
+ },
+ "servidores sin nombre": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/servidor-combate.webp"
+ },
+ "henut": {
+  "herido": "modules/mr-trono-de-la-sed/assets/animos/henut-herido.webp",
+  "alegre": "modules/mr-trono-de-la-sed/assets/animos/henut-alegre.webp"
+ },
+ "borrados": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/borrado-combate.webp",
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/borrado-poder.webp"
+ },
+ "plañideras": {
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/planidera-poder.webp",
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/planidera-combate.webp"
+ },
+ "pesadores": {
+  "combate": "modules/mr-trono-de-la-sed/assets/animos/pesador-combate.webp",
+  "poder": "modules/mr-trono-de-la-sed/assets/animos/pesador-poder.webp"
+ }
+}

@@ -54,16 +54,37 @@ Cada fondo declara su **línea de horizonte** y los puntos donde realmente cabe 
 
 | | |
 |---|---|
-| <img src="docs/img/foundry-camino.webp" alt="Camino de los chacales con figuras de distinto tamaño según la distancia"> | <img src="docs/img/foundry-dormitorio.webp" alt="Dormitorio de los seis con los cautivos y dos protagonistas en profundidad"> |
-| <img src="docs/img/foundry-pesaje.webp" alt="Cámara del Pesaje con los protagonistas, Merit, Neb-Sekhem y Khety"> | <img src="docs/img/foundry-galeria.webp" alt="Galería de los rostros borrados con Merit y los protagonistas"> |
+| <img src="docs/img/foundry-camino.webp" alt="Camino de los chacales: los protagonistas en Combate, Seneb Herido y una sombra de chacal usando su Poder"> | <img src="docs/img/foundry-dormitorio.webp" alt="Dormitorio de los seis: los cautivos Heridos tras las camas, Beset Alegre y Neset y Nefru investigando con papiros"> |
+| <img src="docs/img/foundry-pesaje.webp" alt="Cámara del Pesaje: Neb-Sekhem, Khety y Merit usando sus poderes frente a los protagonistas en Combate"> | <img src="docs/img/foundry-galeria.webp" alt="Galería de los rostros borrados con Merit y los protagonistas"> |
 
-Los 26 fondos son de 1920 × 1080 y no llevan personajes integrados; las 22 siluetas completas, transparentes, llevan la marca **MR** diminuta cosida en la ropa.
+Los 26 fondos son de 1920 × 1080 y no llevan personajes integrados; las 25 siluetas completas, transparentes, llevan la marca **MR** diminuta en el pie.
 
 ## 👑 Un dios y su corte
 
 Neb-Sekhem no es un villano al que se derrota: es un **rey que se cree dios**, y la aventura está escrita para que la mesa se sienta pequeña ante él (demostraciones de poder, la corte que se inclina, la sed). Pero **puede equivocarse**: sabe lo que ha visto, deduce lo demás y se le puede engañar. Sus muertos —**Borrados**, **Plañideras** y **Pesadores**, de horror gótico y sin una sola momia— traen acción, persecuciones e infiltración. El capítulo de **Har’Akir** reúne los símbolos egipcios (el nombre, el corazón, la pluma, la balanza) para que todo suene a Egipto.
 
 <p align="center"><img src="docs/img/foundry-borrados.webp" alt="Borrados y un Pesador en el Laberinto junto a los cinco protagonistas" width="100%"></p>
+
+## 🎭 Ánimos: cada figura cambia con la escena
+
+Con **MR- Dirección 0.17.1** o posterior, cada figura tiene **variantes de ánimo**: el mismo personaje, con su ropa y su equipo, en otra actitud. Son **64 imágenes** para 25 figuras, todas encuadradas como la original (cuerpo entero, pies a la misma altura), así que cambiar de ánimo no mueve ni encoge la ficha.
+
+- **Combate**, **Investigar** (siempre con papiros), **Herido** y **Alegre** para los cinco protagonistas; Tia, Panehsy y Nefru investigan, se hieren y se alegran; los cautivos aparecen **agotados** o **liberados**.
+- **Poder** para los malos: Neb-Sekhem bebe un nombre, Khety alza el ojo de Horus, Merit brilla como espíritu y los Custodios, Pesadores, Plañideras, Borrados y sombras de chacal desatan lo suyo.
+- Cada escena trae su ánimo: el camino de los chacales, **Combate**; la casa de Panehsy, la galería y la sala de las vasijas, **Investigar**; la coronación, **Poder**; el último amanecer, **Alegre**. Al traer el reparto con **Figuras**, cada uno toma el suyo si lo tiene.
+- Durante la partida, el botón de **máscaras** del HUD de la ficha cambia el ánimo de una figura. La ventana **Variantes de ánimo** las muestra todas en una tabla.
+
+| | |
+|---|---|
+| <img src="docs/img/foundry-animos.webp" alt="Ventana Variantes de ánimo con los cinco protagonistas y sus cuatro variantes"> | <img src="docs/img/foundry-hud-animo.webp" alt="Menú de ánimos del HUD sobre Khaem en el banquete"> |
+
+<p align="center"><img src="docs/img/foundry-coronacion.webp" alt="La coronación: Neb-Sekhem, Merit y los Custodios usando sus poderes en la escalinata" width="100%"></p>
+
+## 🪑 Primeros planos que dejan ver los pies
+
+En 9 escenas de interior, **40 objetos de primer plano** (mesas, camas, taburetes, sarcófagos, vasijas) están recortados con su forma exacta, con lo que tienen encima y con huecos transparentes entre las patas. Quien queda detrás de una mesa se ve tapado solo donde la mesa lo tapa: los pies asoman entre las patas y el cuerpo por encima del tablero.
+
+<p align="center"><img src="docs/img/foundry-primer-plano.webp" alt="Casa de Panehsy: Iru detrás de la mesa de trabajo y Zahra detrás del taburete, con las piernas visibles entre las patas" width="100%"></p>
 
 El panel de hitos incluye, solo para el Narrador, **las siete luces del altar**: seis con la marca de un cautivo, que se encienden cuando recupera su nombre, y una sin marca. Cuentan lo que ha ocurrido, no el tiempo:
 
@@ -133,7 +154,7 @@ Necesitas **Foundry VTT v13 o v14** y el sistema oficial gratuito **mist-engine-
 https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/module.json
 ```
 
-**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.15 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada y la perspectiva de las figuras. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
+**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.17.1 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada, la perspectiva de las figuras y sus 64 variantes de ánimo. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
 
 Activa **MR · El Trono de la Sed** en un mundo del sistema. En un mundo vacío, acepta la importación que ofrece el Narrador; en un mundo existente, entra en **Configuración → MR · El Trono de la Sed → Libro de los Muertos → Importar la aventura**. Asigna cada protagonista a su jugador; la compañía ya está vinculada. Si instalas a mano, reemplaza la carpeta completa del módulo en lugar de mezclar archivos de dos versiones.
 
@@ -170,4 +191,6 @@ Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**.
 
 It includes a 102-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, 21 licensed instrumental tracks (Kevin MacLeod, CC BY), 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
 
-Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.15+ recommended, which takes over scenes, music, per-scene effects, cast and handouts in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.
+**Moods.** With MR- Dirección 0.17.1+, 25 figures get **64 mood variants** (Combat, Investigate with papyri, Wounded, Joyful, and **Power** for the villains), framed exactly like the original token so feet and size never move. Each scene sets its mood (Combat on the jackal road, Investigate in Panehsy's house, Power at the coronation, Joyful at dawn) and the token HUD's mask button switches a figure's mood during play. **Foregrounds:** 40 objects in 9 interior scenes are cut out along their exact shape, with transparent gaps between table legs, so a figure behind a table shows its feet and everything the surface does not cover.
+
+Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.17.1+ recommended, which takes over scenes, music, per-scene effects, cast, handouts and mood variants in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.

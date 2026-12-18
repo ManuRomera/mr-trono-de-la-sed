@@ -1,5 +1,785 @@
 [
   {
+    "distributed": "assets/animos/beset-alegre.webp",
+    "format": "webp",
+    "bytes": 123988,
+    "sha256": "86f563086154fe0b8f13eae51404f9a9b50a4dc5862be5b85774b3ad642e67ae",
+    "documents": [
+      "actors:Beset"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/beset-herido.webp",
+    "format": "webp",
+    "bytes": 118754,
+    "sha256": "458f0c8707e96fd191977f45b655e595410f822f02d6112aadc7be68ae4fada9",
+    "documents": [
+      "actors:Beset"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/borrado-combate.webp",
+    "format": "webp",
+    "bytes": 191904,
+    "sha256": "660f3a9bbd785098b34faae0ec3ccef5c6409c7a218c1314c420dd0234a1e899",
+    "documents": [
+      "actors:Borrados"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/borrado-poder.webp",
+    "format": "webp",
+    "bytes": 238248,
+    "sha256": "490c891075dc6325889d3e30d64627863888a0cbfb52873ac1db017efcd3e4b1",
+    "documents": [
+      "actors:Borrados"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/custodio-combate.webp",
+    "format": "webp",
+    "bytes": 254506,
+    "sha256": "3beb1343602c3fd53db41fb67d55dd426a6ceedda4338331ebf1d3d14fac5440",
+    "documents": [
+      "actors:Custodios de la corte"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/custodio-poder.webp",
+    "format": "webp",
+    "bytes": 281440,
+    "sha256": "252ac44373f06860753cace9b97c839540c33699f0268d3e5f43c83fe76c467c",
+    "documents": [
+      "actors:Custodios de la corte"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/dedi-alegre.webp",
+    "format": "webp",
+    "bytes": 102700,
+    "sha256": "376474d1d0162cf99bc20edd1a533049f02d3792d585c3c3c462d4aac8e8dcb7",
+    "documents": [
+      "actors:Dedi"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/dedi-herido.webp",
+    "format": "webp",
+    "bytes": 113372,
+    "sha256": "d2469624f49b8bff18d4e2d7ba2816d69c4f6e3e16bcb727c537fe08008fa771",
+    "documents": [
+      "actors:Dedi"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/henut-alegre.webp",
+    "format": "webp",
+    "bytes": 119346,
+    "sha256": "279b1576eaf2d23ee3b75292880e6946b518a46765201ddbc35ae4bfcfec11cc",
+    "documents": [
+      "actors:Henut"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/henut-herido.webp",
+    "format": "webp",
+    "bytes": 130880,
+    "sha256": "e0cb8e3fa31dd62e8b1db5dc0e9f7262987e97964894c24ec57e402d4103f62c",
+    "documents": [
+      "actors:Henut"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/hori-alegre.webp",
+    "format": "webp",
+    "bytes": 104020,
+    "sha256": "26ed105371f1212da088f2f5f8bb2d42fc5ebe8d9adff81a1d75acf0b92080ae",
+    "documents": [
+      "actors:Hori"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/hori-herido.webp",
+    "format": "webp",
+    "bytes": 105434,
+    "sha256": "8a408786a07bcd0769c062a04e85d9d36931e0d3457fcacfb565b4ca2c3ba2f9",
+    "documents": [
+      "actors:Hori"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/iru-alegre.webp",
+    "format": "webp",
+    "bytes": 179006,
+    "sha256": "e35988572d18b10c295f2769b1f67bc64dd3c3c0597cb9faeccaa825402b7d4e",
+    "documents": [
+      "actors:Iru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/iru-combate.webp",
+    "format": "webp",
+    "bytes": 192148,
+    "sha256": "05f09a812cb6e21a0ca2f91ff5b77c341df3315218ca3a6c73ecd10e314b4c20",
+    "documents": [
+      "actors:Iru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/iru-herido.webp",
+    "format": "webp",
+    "bytes": 188188,
+    "sha256": "fd847b9f8d0658445eb050fbf9c60f4365e916420e591ebef009556f966cb116",
+    "documents": [
+      "actors:Iru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/iru-investigacion.webp",
+    "format": "webp",
+    "bytes": 162408,
+    "sha256": "4a2c6c89bd990e16dd03ec9e70fdc743930e1e975336e3c975ff6cba826e9567",
+    "documents": [
+      "actors:Iru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/kasa-alegre.webp",
+    "format": "webp",
+    "bytes": 113804,
+    "sha256": "d20cbceded20af64215197ad87c2977697c49d40416cc4551681ff4669e81bd4",
+    "documents": [
+      "actors:Kasa"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/kasa-herido.webp",
+    "format": "webp",
+    "bytes": 104734,
+    "sha256": "de85c45d076009d6c85a80ca715ae9f942e68ce2c49b43ccda013e9e03874285",
+    "documents": [
+      "actors:Kasa"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khaem-alegre.webp",
+    "format": "webp",
+    "bytes": 184176,
+    "sha256": "14cce766f5d1374b0cfc54fa6a4ed2bc6b11cb0cd17cf95bf638543faa56d831",
+    "documents": [
+      "actors:Khaem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khaem-combate.webp",
+    "format": "webp",
+    "bytes": 188748,
+    "sha256": "061fa12f41a1191de769bd6e1859e1ba5c3c253ce702ca0525e0da8f1f49d565",
+    "documents": [
+      "actors:Khaem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khaem-herido.webp",
+    "format": "webp",
+    "bytes": 188904,
+    "sha256": "3a22a4ac76c6997e3e47b828b822b7b3b8abb6dc0634272663530a05d623354d",
+    "documents": [
+      "actors:Khaem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khaem-investigacion.webp",
+    "format": "webp",
+    "bytes": 189856,
+    "sha256": "2d22c9d8ba7e580bb7f46ea30a8d29ea954e4137c609b5d2f1cffef04eba2477",
+    "documents": [
+      "actors:Khaem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khety-herido.webp",
+    "format": "webp",
+    "bytes": 145900,
+    "sha256": "c1f08401d43399b08b31e1b7173b2f1628a1dc341b42ca2d0fb7088be1a5dbb1",
+    "documents": [
+      "actors:Khety"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khety-investigacion.webp",
+    "format": "webp",
+    "bytes": 121138,
+    "sha256": "ceb03082bb1fa895025d827b1699dca4c30c9c0448ffbb42b014aec1eba559dc",
+    "documents": [
+      "actors:Khety"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/khety-poder.webp",
+    "format": "webp",
+    "bytes": 140262,
+    "sha256": "b7d143b1147d32f8361bc68f436ecc90448409f0f4b8e79a0d1b95d9a221d666",
+    "documents": [
+      "actors:Khety"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/merit-alegre.webp",
+    "format": "webp",
+    "bytes": 195348,
+    "sha256": "1f01ae50bffc208431fc439878980bd87ad374bf18027383e451717fb6a8d643",
+    "documents": [
+      "actors:Merit"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/merit-poder.webp",
+    "format": "webp",
+    "bytes": 231338,
+    "sha256": "8dde145968bfa1279c2acf5e4b74d406119b4d5c0547d4c76a925082eff41db5",
+    "documents": [
+      "actors:Merit"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neb-sekhem-alegre.webp",
+    "format": "webp",
+    "bytes": 154402,
+    "sha256": "76ebc21ba88b74871dd59eab6baae92f473b156c96fd70ef287ac0ebfdc0a10d",
+    "documents": [
+      "actors:Neb-Sekhem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neb-sekhem-combate.webp",
+    "format": "webp",
+    "bytes": 190368,
+    "sha256": "1f4608d6371228a55fcf4fcc1376f8ace7af0d8c13bfc62e092320a400ec835e",
+    "documents": [
+      "actors:Neb-Sekhem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neb-sekhem-herido.webp",
+    "format": "webp",
+    "bytes": 181966,
+    "sha256": "a9fab3e0180adf81701d653e8ac6c1ac51f771bfb40f7185d6a3065c2c555bf9",
+    "documents": [
+      "actors:Neb-Sekhem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neb-sekhem-poder.webp",
+    "format": "webp",
+    "bytes": 197538,
+    "sha256": "af9c12d48afe001518b4cdfcf0255e4511632c777b94800d597b4634320a6fce",
+    "documents": [
+      "actors:Neb-Sekhem"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/nefru-alegre.webp",
+    "format": "webp",
+    "bytes": 144722,
+    "sha256": "1279f14957509e31395995d7e494acffeb6842c682e2ac20289d841acc1cffec",
+    "documents": [
+      "actors:Nefru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/nefru-herido.webp",
+    "format": "webp",
+    "bytes": 155178,
+    "sha256": "e0efcdf30028b7ca08c55b803d26995f2ae653bbab5e4172e9e760f2c3dd2ebf",
+    "documents": [
+      "actors:Nefru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/nefru-investigacion.webp",
+    "format": "webp",
+    "bytes": 145888,
+    "sha256": "be58309a937f7a4699d61dc448c9ef19c5d63c1c710a613b0619805efe651fea",
+    "documents": [
+      "actors:Nefru"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neset-alegre.webp",
+    "format": "webp",
+    "bytes": 158300,
+    "sha256": "68f9fcfc70dd4b61d6d9139d735908e3c50f6dbf0945ff78be17cde1bd4dd1d6",
+    "documents": [
+      "actors:Neset"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neset-combate.webp",
+    "format": "webp",
+    "bytes": 170026,
+    "sha256": "8e544eddaddc6ed8fc2d8b87dc9291ca1147c7243e33702d6c5a7627b84f07e1",
+    "documents": [
+      "actors:Neset"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neset-herido.webp",
+    "format": "webp",
+    "bytes": 182906,
+    "sha256": "dd61f4a13261a66d9f75f34242f7e38884997029d173e0946d32682ae744fbc3",
+    "documents": [
+      "actors:Neset"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/neset-investigacion.webp",
+    "format": "webp",
+    "bytes": 166648,
+    "sha256": "fc579f8eb2c788b1d109b58036072d7c0d2146057ab0ed5fab0f1cbfceb14cd1",
+    "documents": [
+      "actors:Neset"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/panehsy-alegre.webp",
+    "format": "webp",
+    "bytes": 116886,
+    "sha256": "d6c997e7ba2fe81d89bc8dd61d4da7da484b2e2e717605f2dec50cbd6abe320e",
+    "documents": [
+      "actors:Panehsy"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/panehsy-herido.webp",
+    "format": "webp",
+    "bytes": 132494,
+    "sha256": "99d515c6a60ea6bbd1cf4c7edd0b6c54513054fec451aaff85bf5e77e8b1afcb",
+    "documents": [
+      "actors:Panehsy"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/panehsy-investigacion.webp",
+    "format": "webp",
+    "bytes": 112792,
+    "sha256": "b0eef67227447930019c113be2a346842dc0e564702c34560f9a42a5af191608",
+    "documents": [
+      "actors:Panehsy"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/paser-alegre.webp",
+    "format": "webp",
+    "bytes": 112798,
+    "sha256": "5e67f39128f0da2a6d5ceee5584dfce524c3e5bb7233d3b9aab09b91f50dd1a3",
+    "documents": [
+      "actors:Paser"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/paser-herido.webp",
+    "format": "webp",
+    "bytes": 118252,
+    "sha256": "f637afb826ff4a8a977689bf1d78f8ee3234145a82f9ea961d2edea7ca83fbc0",
+    "documents": [
+      "actors:Paser"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/pesador-combate.webp",
+    "format": "webp",
+    "bytes": 214154,
+    "sha256": "5493da0feb0da1a5ee7fd1b224da05e756df7b88df9a9d4d427d473f0e5ca97c",
+    "documents": [
+      "actors:Pesadores"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/pesador-poder.webp",
+    "format": "webp",
+    "bytes": 167658,
+    "sha256": "e512356cdf46d5e14c50e574a5c58f56110f74f2adffdccb02d9a1680698755c",
+    "documents": [
+      "actors:Pesadores"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/planidera-combate.webp",
+    "format": "webp",
+    "bytes": 279306,
+    "sha256": "b9c995e55683991918501bb685218ac4af1136cfb6cbd4498c06dcb7833ca8b5",
+    "documents": [
+      "actors:Plañideras"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/planidera-poder.webp",
+    "format": "webp",
+    "bytes": 204434,
+    "sha256": "d05b0b2c0e600f1d7242274dfa32fc294d759fffb3e5b37d6ebdcd90c7dc1d86",
+    "documents": [
+      "actors:Plañideras"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/seneb-alegre.webp",
+    "format": "webp",
+    "bytes": 167012,
+    "sha256": "e99a88c7f601ec4eb063d87987907f8f64622d35d258f27f5114db933c56725d",
+    "documents": [
+      "actors:Seneb"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/seneb-combate.webp",
+    "format": "webp",
+    "bytes": 175366,
+    "sha256": "fa896ab521c90a4a4fb2d3a16e9091ee31179814867e65605aaa853b99382194",
+    "documents": [
+      "actors:Seneb"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/seneb-herido.webp",
+    "format": "webp",
+    "bytes": 179724,
+    "sha256": "8559eee527c2c805bfd37f28ca416aa23a71e4853374be920aadd00011181acc",
+    "documents": [
+      "actors:Seneb"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/seneb-investigacion.webp",
+    "format": "webp",
+    "bytes": 148436,
+    "sha256": "5fd05e3ae9fbb8f7e93174818f54f046c1d13e89480db4393e0109ab8090aab3",
+    "documents": [
+      "actors:Seneb"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/serekh-combate.webp",
+    "format": "webp",
+    "bytes": 133740,
+    "sha256": "f7919101f407fefc92899895e79551b5014e0e740afa23f3001dc66c791302db",
+    "documents": [
+      "actors:Serekh"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/serekh-investigacion.webp",
+    "format": "webp",
+    "bytes": 115118,
+    "sha256": "dc23c0cf43ec1f861c466f60190ec6c24f6882bf710815614a03e3662009372d",
+    "documents": [
+      "actors:Serekh"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/servidor-combate.webp",
+    "format": "webp",
+    "bytes": 220676,
+    "sha256": "4a44714e4ff06832a6e918e03fd9741339066a5e5c22561de8b0aeeec82fd509",
+    "documents": [
+      "actors:Servidores sin nombre"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/sombra-chacal-combate.webp",
+    "format": "webp",
+    "bytes": 215602,
+    "sha256": "e36565d312b3176d6cb5e80e2462884bc10f38f44452c4a43106ac459bf8257b",
+    "documents": [
+      "actors:Sombras de chacal"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/sombra-chacal-poder.webp",
+    "format": "webp",
+    "bytes": 215714,
+    "sha256": "a4593994aeee51de5bb7ba448efedf9629966c40ad63de900b35b4b6c4877567",
+    "documents": [
+      "actors:Sombras de chacal"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/tamerit-alegre.webp",
+    "format": "webp",
+    "bytes": 117846,
+    "sha256": "be01792fa6904ef4864f44577769b020f763827d8677d25be149152ffcdbcc55",
+    "documents": [
+      "actors:Tamerit"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/tamerit-herido.webp",
+    "format": "webp",
+    "bytes": 135300,
+    "sha256": "b6486aa403ebc181d61aadbaa178618e27314531301f365449734151fa293bb9",
+    "documents": [
+      "actors:Tamerit"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/tia-alegre.webp",
+    "format": "webp",
+    "bytes": 128556,
+    "sha256": "32f13358de4939b012b796023a3b7185f5b86f38d384c85faf5d8ade6dce008b",
+    "documents": [
+      "actors:Tia"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/tia-herido.webp",
+    "format": "webp",
+    "bytes": 156192,
+    "sha256": "7a0d927d800b8d3b90ce4e2caf7194df9368b1d02d499b4aa3239aab91d242df",
+    "documents": [
+      "actors:Tia"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/tia-investigacion.webp",
+    "format": "webp",
+    "bytes": 121042,
+    "sha256": "7f2e70d90770401450c4b4c108489ebfc856f9c27c7f53c2edca362f363460ec",
+    "documents": [
+      "actors:Tia"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/zahra-alegre.webp",
+    "format": "webp",
+    "bytes": 153286,
+    "sha256": "f155500b4d4a38ad81110ae37d2317bb9b6f7a11fe59015d5049118ee3aa2bf6",
+    "documents": [
+      "actors:Zahra"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/zahra-combate.webp",
+    "format": "webp",
+    "bytes": 194826,
+    "sha256": "aee245feb2b029146fcad5f8a38594dabb2f8ac4d4ab1431666fb0dbf0a3c479",
+    "documents": [
+      "actors:Zahra"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/zahra-herido.webp",
+    "format": "webp",
+    "bytes": 169476,
+    "sha256": "683e97e723ad61c72bdcf13e79da17ec5ba9c1e548ef64de71f6055717ed48a4",
+    "documents": [
+      "actors:Zahra"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
+    "distributed": "assets/animos/zahra-investigacion.webp",
+    "format": "webp",
+    "bytes": 159050,
+    "sha256": "97302bbd9dd19650a814cc4a0f85003d51206f7452f7b9d1ed7909efac8c7c46",
+    "documents": [
+      "actors:Zahra"
+    ],
+    "width": 1024,
+    "height": 1024,
+    "source": null
+  },
+  {
     "distributed": "assets/audio/music/amanecer.ogg",
     "format": "ogg",
     "bytes": 2263369,
@@ -924,8 +1704,8 @@
   {
     "distributed": "assets/characters/iru-token.webp",
     "format": "webp",
-    "bytes": 187572,
-    "sha256": "19580c882b64e3e840dc9f059ad563272140137d336dca0143cdb1db1cdb9b65",
+    "bytes": 187454,
+    "sha256": "0b0bd8a50319aa5f542f58b4108f1cbd28ec6da5cfc10f2ce79b971c60153448",
     "documents": [
       "actors:Iru"
     ],
@@ -973,8 +1753,8 @@
   {
     "distributed": "assets/characters/khaem-token.webp",
     "format": "webp",
-    "bytes": 224278,
-    "sha256": "84175b0a2011cc68848c87138572f371aedc377a608a61b07515b9f4c4204d22",
+    "bytes": 224094,
+    "sha256": "f35e1653b565073b1d0a1dbe335c4c5e6db43e2ed5c5735fc44aca31909ebf75",
     "documents": [
       "actors:Khaem"
     ],
@@ -1022,8 +1802,8 @@
   {
     "distributed": "assets/characters/neset-token.webp",
     "format": "webp",
-    "bytes": 195298,
-    "sha256": "b2d7ea9994f1bd58797746cbc3d449b388ac45ceb8d30e3766834e9cecf2d2eb",
+    "bytes": 195064,
+    "sha256": "6f63cef69675a3a67ad1ffab1a1704af058812870d3646b8978fffa9a0b48f4d",
     "documents": [
       "actors:Neset"
     ],
@@ -1071,8 +1851,8 @@
   {
     "distributed": "assets/characters/seneb-token.webp",
     "format": "webp",
-    "bytes": 182898,
-    "sha256": "0a74b6630482ec8a98e6b36eb3464ec5b0c40d607969d625b155107bb1f4c49b",
+    "bytes": 182716,
+    "sha256": "d60be540429a9c64b3920bdf37a2cf514c8844ca1e1f6863030a26c593cd7826",
     "documents": [
       "actors:Seneb"
     ],
@@ -1120,8 +1900,8 @@
   {
     "distributed": "assets/characters/zahra-token.webp",
     "format": "webp",
-    "bytes": 183718,
-    "sha256": "c598b7d8a0bf735c1a306275332e3f1cba36bcab331cf0136997b0a565a0598f",
+    "bytes": 183570,
+    "sha256": "5eecdc7b6b14fa62a4940f48e2fc33b4412b242ca840da3ad4e4454063ea7027",
     "documents": [
       "actors:Zahra"
     ],
@@ -1622,8 +2402,8 @@
   {
     "distributed": "assets/npc/beset-token.webp",
     "format": "webp",
-    "bytes": 163956,
-    "sha256": "6bf37dad6b71e51870f30ce4bc2ab4b4b7ed3e4aa272098bd78ce5f4f816b6da",
+    "bytes": 163704,
+    "sha256": "09e996666d0e21c92098492de28923d4fc641a4bc48d17ab831f1ef634284789",
     "documents": [
       "actors:Beset"
     ],
@@ -1662,8 +2442,8 @@
   {
     "distributed": "assets/npc/borrado-token.webp",
     "format": "webp",
-    "bytes": 148840,
-    "sha256": "43ee8a2ade1e50afee64b6c101e91c98359eac7fb5bc551225e07ef1b71ab721",
+    "bytes": 148762,
+    "sha256": "d964884ebfcf487cb61d360021f7dc9f42c3287432de5d67a6f5a72d7e4a59b5",
     "documents": [
       "actors:Borrados"
     ],
@@ -1706,8 +2486,8 @@
   {
     "distributed": "assets/npc/dedi-token.webp",
     "format": "webp",
-    "bytes": 135886,
-    "sha256": "bea11be4aea69673afe5842d6a8ac9dfb850e50d77726ef545159b9e6c8dbfe6",
+    "bytes": 135590,
+    "sha256": "2608d200f23bb24df0aae6ef3e03f82ff1427e33132f89db47d1073fc76f1b3e",
     "documents": [
       "actors:Dedi"
     ],
@@ -1754,8 +2534,8 @@
   {
     "distributed": "assets/npc/henut-token.webp",
     "format": "webp",
-    "bytes": 164804,
-    "sha256": "2bb0391f74b9d34bfe1431c8738c933b04e681c14f0321534194922fa9e4947a",
+    "bytes": 164556,
+    "sha256": "bf779aa3303a172bd4278aa248bf4e92d344e3f19aa10abd8a743e5cb911b691",
     "documents": [
       "actors:Henut"
     ],
@@ -1802,8 +2582,8 @@
   {
     "distributed": "assets/npc/hori-token.webp",
     "format": "webp",
-    "bytes": 135758,
-    "sha256": "dc3447e71d101cd1e447a9ccdbf9ed91f6ec03354abddfffa4fcc6eb1e61ea45",
+    "bytes": 135662,
+    "sha256": "77255d9cfad960b142bdf2594693c8ac61092167f40ddd17201a7e496431ef16",
     "documents": [
       "actors:Hori"
     ],
@@ -1850,8 +2630,8 @@
   {
     "distributed": "assets/npc/kasa-token.webp",
     "format": "webp",
-    "bytes": 144280,
-    "sha256": "e853ee1c434629e9bb9f6d16f6e2a18ad6ee84b725253dff829897b4d709d3e6",
+    "bytes": 143980,
+    "sha256": "3c692b52e55abcbfd97bccdc15a1dd731498d1738fd414ad65bdee012e3624db",
     "documents": [
       "actors:Kasa"
     ],
@@ -1898,8 +2678,8 @@
   {
     "distributed": "assets/npc/khety-token.webp",
     "format": "webp",
-    "bytes": 145758,
-    "sha256": "d0bbec6473560a78dae979abfec3062fc9d3eb5ba7eb71fa899eda142d5719ae",
+    "bytes": 146592,
+    "sha256": "6afbfef3f88017e66db0ae1b1b9a0fc9a4dc67a08749b3239d5f6465566ec832",
     "documents": [
       "actors:Khety"
     ],
@@ -1946,8 +2726,8 @@
   {
     "distributed": "assets/npc/merit-token.webp",
     "format": "webp",
-    "bytes": 212172,
-    "sha256": "cd7efa3657149367dd40674d4ca3ef9a917e1960dbdb4c902e4993169d521619",
+    "bytes": 211966,
+    "sha256": "6c270232f0b248bc23b70b8651411035743ad63627c4dcb3a4f81c407e1eb50f",
     "documents": [
       "actors:Merit"
     ],
@@ -1994,8 +2774,8 @@
   {
     "distributed": "assets/npc/neb-sekhem-token.webp",
     "format": "webp",
-    "bytes": 189778,
-    "sha256": "fd7267afa649f1c4646d93805a4a46791d5f5d4b8c3c780f59b128b1e9ec4457",
+    "bytes": 189602,
+    "sha256": "948a638c78daecc71ac36500a8ed7acf84a7e65ddca56596ca3081b9b97a7af7",
     "documents": [
       "actors:Neb-Sekhem"
     ],
@@ -2042,8 +2822,8 @@
   {
     "distributed": "assets/npc/nefru-token.webp",
     "format": "webp",
-    "bytes": 169510,
-    "sha256": "cb813b8806adab549e58a1a674823e57677a0f222cd80f956244f1e1513fafd7",
+    "bytes": 169182,
+    "sha256": "0eb97705c09c2d086249df881618882111bab745686b7560dd5b954c47e2b5df",
     "documents": [
       "actors:Nefru"
     ],
@@ -2090,8 +2870,8 @@
   {
     "distributed": "assets/npc/panehsy-token.webp",
     "format": "webp",
-    "bytes": 127344,
-    "sha256": "6dcb71ed38a8fcfc92209ebdbebf53c8de5be04728bab09a722ba44dab2179f2",
+    "bytes": 127152,
+    "sha256": "6b1ee35dee6d5139e7d937f1daaa3616b824d44bb997677499565b8c731e1b38",
     "documents": [
       "actors:Panehsy"
     ],
@@ -2138,8 +2918,8 @@
   {
     "distributed": "assets/npc/paser-token.webp",
     "format": "webp",
-    "bytes": 148738,
-    "sha256": "f84b63ade4e4c3546ed11c0ab6172f6540f2df3554362cd2cd55d8288ac9950d",
+    "bytes": 148574,
+    "sha256": "b62c8d9d0514838310c3d69ce9d5616a65ca0de088e5fe6f6e78929896b05a4c",
     "documents": [
       "actors:Paser"
     ],
@@ -2178,8 +2958,8 @@
   {
     "distributed": "assets/npc/pesador-token.webp",
     "format": "webp",
-    "bytes": 179462,
-    "sha256": "fc2be25a0ed956b8c8b5049c1ec37eff8db306637934448cfb230324a3d77b99",
+    "bytes": 179414,
+    "sha256": "02ac82290c3734c305dbba28840365c9f6f1c292f3a6a4439050c879bd3542bd",
     "documents": [
       "actors:Pesadores"
     ],
@@ -2214,8 +2994,8 @@
   {
     "distributed": "assets/npc/planidera-token.webp",
     "format": "webp",
-    "bytes": 178320,
-    "sha256": "db8539e8a74778104d9c8efd00ddd115bf53af3a328e1fbe9bf7de7ce217942c",
+    "bytes": 177948,
+    "sha256": "aecfbca6ad2fde665feb7bebe617199d6ccf2ea792748bf31c38652ac23d0fc0",
     "documents": [
       "actors:Plañideras"
     ],
@@ -2258,8 +3038,8 @@
   {
     "distributed": "assets/npc/serekh-token.webp",
     "format": "webp",
-    "bytes": 132972,
-    "sha256": "bb20fb7999967816a635e020fc977cf90f95baa8d861ebf1702cfb9eaf7dbea3",
+    "bytes": 132632,
+    "sha256": "b9c3d82536c3eb86cf3aa59649c157ea55dcd753d6db4567080df40ae0134a09",
     "documents": [
       "actors:Serekh"
     ],
@@ -2306,8 +3086,8 @@
   {
     "distributed": "assets/npc/tamerit-token.webp",
     "format": "webp",
-    "bytes": 167492,
-    "sha256": "a7961b85b9aa2d6349408516c64fec6c5b7bd50941ac994e7bbb29b30729b574",
+    "bytes": 167202,
+    "sha256": "c66b80f7dc44a8b544859a058c7b304af5b054691e2bea9ef4278b43ff018a4d",
     "documents": [
       "actors:Tamerit"
     ],
@@ -2354,8 +3134,8 @@
   {
     "distributed": "assets/npc/tia-token.webp",
     "format": "webp",
-    "bytes": 141066,
-    "sha256": "7f15d3750b3acfc14dc2c7c51e18534cccbdb531f71224d504c37ee964efc635",
+    "bytes": 140900,
+    "sha256": "b49302e4cff31054ba79a322447d25e2da06bdc1c76f7d061ebf4b5c8be37db0",
     "documents": [
       "actors:Tia"
     ],
@@ -2451,8 +3231,8 @@
   {
     "distributed": "assets/objects/custodio.webp",
     "format": "webp",
-    "bytes": 268776,
-    "sha256": "de01f15c2badc15319086d321bfe81db076dba72789511702567a25ce797b28e",
+    "bytes": 268622,
+    "sha256": "9867b99e9627cfc46e3d2b05195a26b86c72a5ebeb1462b63125ecb39ac79239",
     "documents": [
       "actors:Custodios de la corte"
     ],
@@ -2539,8 +3319,8 @@
   {
     "distributed": "assets/objects/servidor.webp",
     "format": "webp",
-    "bytes": 201792,
-    "sha256": "0e18c2282a0ccfaa373fe22c27155a1e800cc8524b88fcff016d71120aa192b8",
+    "bytes": 201608,
+    "sha256": "0f80e8c45213a4abb25d59f60009bab2d5db53d2c70304a27c482c55e47cee2f",
     "documents": [
       "actors:Servidores sin nombre"
     ],
@@ -2555,8 +3335,8 @@
   {
     "distributed": "assets/objects/sombra-chacal.webp",
     "format": "webp",
-    "bytes": 263752,
-    "sha256": "c846f7b5f2902fcfae804c64fb072ab2f0d3b397005a5bc0ed7756fc459d9283",
+    "bytes": 263658,
+    "sha256": "efa4740f5af8ee1be0d450cbd1c487a12fb1688684d0d9ea492af3f64ac55a03",
     "documents": [
       "actors:Sombras de chacal"
     ],
@@ -2705,133 +3485,481 @@
   {
     "distributed": "assets/primer-plano/banquete-1.webp",
     "format": "webp",
-    "bytes": 91164,
-    "sha256": "1a1cc2e36ba96e5bd2ce699a37602d1885214cc4e27d808877db4df987f75914",
+    "bytes": 85640,
+    "sha256": "b5d17ab0a93897d8b3d739b44ee348a11189d30c3befdb5ba099b3d70d8b6fce",
     "documents": [
       "scenes:El banquete"
     ],
-    "width": 1409,
-    "height": 287,
+    "width": 1431,
+    "height": 351,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/banquete-2.webp",
+    "format": "webp",
+    "bytes": 16436,
+    "sha256": "bc3b83aad1156c80792b535bc00cf675e634212dad78f742d612bd6b6226f0c5",
+    "documents": [
+      "scenes:El banquete"
+    ],
+    "width": 175,
+    "height": 350,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/banquete-3.webp",
+    "format": "webp",
+    "bytes": 15802,
+    "sha256": "f69a4689d0a6e291485541138f5787c789f454433a8ec7a042b246375df32c12",
+    "documents": [
+      "scenes:El banquete"
+    ],
+    "width": 175,
+    "height": 369,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-nefru-1.webp",
     "format": "webp",
-    "bytes": 64822,
-    "sha256": "58a30efb78b572716ef230716db32c3e6a1aac12121e2dc0f0f62d508a3e43b2",
+    "bytes": 81836,
+    "sha256": "d0e0b087cdb1042ed65603ad6f19de8952a3c053f645ea57d08ac5f32ffe28de",
     "documents": [
       "scenes:Casa de Nefru"
     ],
-    "width": 890,
-    "height": 288,
+    "width": 887,
+    "height": 483,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-nefru-2.webp",
     "format": "webp",
-    "bytes": 66760,
-    "sha256": "3f013306ae3ae5856b38fb689e0c89b1c084561052d42084a35ce026819816a5",
+    "bytes": 24886,
+    "sha256": "32a7d8cb4f4de96fc026833ea3657864a3c136414e690021e338b7a07961f8f6",
     "documents": [
       "scenes:Casa de Nefru"
     ],
-    "width": 1017,
-    "height": 262,
+    "width": 356,
+    "height": 238,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-nefru-3.webp",
+    "format": "webp",
+    "bytes": 25858,
+    "sha256": "20d71fcf9b9d3da39cb96bd988d0ae88b1efe87ef3b9693d82161d5981f60972",
+    "documents": [
+      "scenes:Casa de Nefru"
+    ],
+    "width": 348,
+    "height": 208,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-nefru-4.webp",
+    "format": "webp",
+    "bytes": 14250,
+    "sha256": "7aeb62887e345fb497d3b2afbc21ec8f8a309d3b35c840f770cf329ff25f5a42",
+    "documents": [
+      "scenes:Casa de Nefru"
+    ],
+    "width": 287,
+    "height": 191,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/casa-panehsy-1.webp",
     "format": "webp",
-    "bytes": 64556,
-    "sha256": "823fa014d58db4811ad0c970d6e3504083d23f77f0a118e8dcd536b16b00ef29",
+    "bytes": 109340,
+    "sha256": "f867680380c7c9a687604571ec41cc14cb8719b05fed8e2fbb28002883c8f233",
     "documents": [
       "scenes:Casa de Panehsy"
     ],
-    "width": 924,
-    "height": 418,
+    "width": 1082,
+    "height": 687,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-panehsy-2.webp",
+    "format": "webp",
+    "bytes": 31490,
+    "sha256": "60e696d49d893d46b1d7d23fb72e54dea6d35f8b22c94efe535210aac74bd235",
+    "documents": [
+      "scenes:Casa de Panehsy"
+    ],
+    "width": 487,
+    "height": 278,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-panehsy-3.webp",
+    "format": "webp",
+    "bytes": 27610,
+    "sha256": "7050378956e26a134b1e6b272c95b2b0d01d8b0ea7f8aac76651258aaeddae43",
+    "documents": [
+      "scenes:Casa de Panehsy"
+    ],
+    "width": 348,
+    "height": 342,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-panehsy-4.webp",
+    "format": "webp",
+    "bytes": 9842,
+    "sha256": "3b258f7d01fe2c17651ce00806b76bd5a5c58c3e88be1837a0912725b6e31a15",
+    "documents": [
+      "scenes:Casa de Panehsy"
+    ],
+    "width": 139,
+    "height": 271,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/casa-panehsy-5.webp",
+    "format": "webp",
+    "bytes": 11934,
+    "sha256": "dfd084f1d05ea8196cff7942473d4573abc953f295674ac42bfa9e3d90b3a1ee",
+    "documents": [
+      "scenes:Casa de Panehsy"
+    ],
+    "width": 130,
+    "height": 298,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-1.webp",
     "format": "webp",
-    "bytes": 32050,
-    "sha256": "55a303bf5b29379dfa1af991d4dce47b8a0c22db5c354eb2857d1e3a271ef19c",
+    "bytes": 39606,
+    "sha256": "78ddddd6ba4083c8cefc1402303c1695bd4818b327bbbf55c358940482e7ed01",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 521,
-    "height": 287,
+    "width": 563,
+    "height": 304,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/dormitorio-victimas-2.webp",
     "format": "webp",
-    "bytes": 48700,
-    "sha256": "9b3312c70922a6d0753fff85b31d06f10aea894f4271c42cb8d7dacdda57caa1",
+    "bytes": 18030,
+    "sha256": "2cfbe1cb71a954c2d775fbd22eeb7d2195762ddc81ee3530d46d23cdf0ace421",
     "documents": [
       "scenes:El dormitorio de las víctimas"
     ],
-    "width": 637,
-    "height": 320,
+    "width": 429,
+    "height": 143,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/dormitorio-victimas-3.webp",
+    "format": "webp",
+    "bytes": 8828,
+    "sha256": "68b3508ce66790e1fb4132a8529516cf29541cf10ebec9a0fd366d6c6ca52b71",
+    "documents": [
+      "scenes:El dormitorio de las víctimas"
+    ],
+    "width": 308,
+    "height": 118,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/dormitorio-victimas-4.webp",
+    "format": "webp",
+    "bytes": 31154,
+    "sha256": "e48ec55f597a2ef6be9352bf06e32584f5c91416fd3d6da5cfb6e2b98cec01c2",
+    "documents": [
+      "scenes:El dormitorio de las víctimas"
+    ],
+    "width": 516,
+    "height": 237,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/dormitorio-victimas-5.webp",
+    "format": "webp",
+    "bytes": 15500,
+    "sha256": "ec9d3597f8af33a09da91a15c2bd6f59fccfbb451d33d6c1d819b2771f9cc1b7",
+    "documents": [
+      "scenes:El dormitorio de las víctimas"
+    ],
+    "width": 406,
+    "height": 177,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/dormitorio-victimas-6.webp",
+    "format": "webp",
+    "bytes": 7280,
+    "sha256": "f655ba9b19eebf8086cea56e064aca2386744a56d6d9454bf01c69a1db654416",
+    "documents": [
+      "scenes:El dormitorio de las víctimas"
+    ],
+    "width": 293,
+    "height": 82,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/funeral-1.webp",
     "format": "webp",
-    "bytes": 64916,
-    "sha256": "600f80d9731c5dedd95fec333a1fead6c80cd83b6d74e5344381462dcafc7ac3",
+    "bytes": 78356,
+    "sha256": "0ba59bdae04e63c574e95173a8922be866fdb64f712ddfe085b5eee4494ddcac",
     "documents": [
       "scenes:El funeral imposible"
     ],
-    "width": 813,
-    "height": 266,
+    "width": 709,
+    "height": 409,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-2.webp",
+    "format": "webp",
+    "bytes": 12914,
+    "sha256": "dfe62e73180a63d3d1b62f9962c1a05047d2e0d68e7c7c837b4715ec90eb87ec",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 118,
+    "height": 313,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-3.webp",
+    "format": "webp",
+    "bytes": 11352,
+    "sha256": "1614b0da9e9aef681e04674879ad6a47bee1427d2b948ac5bd58ee3ca2495806",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 232,
+    "height": 189,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/inscripcion-merit-1.webp",
     "format": "webp",
-    "bytes": 121574,
-    "sha256": "1307d6aab3fd1a56adb3c57e956a3118434eb2c44fb1b6f16aae69e0c50ad160",
+    "bytes": 214016,
+    "sha256": "ee1a5e0e72bfd96cfba9998a9902d9c04bd77aecb72189a2b84c02327858fad4",
     "documents": [
       "scenes:El testimonio de Merit"
     ],
-    "width": 1202,
-    "height": 471,
+    "width": 1322,
+    "height": 712,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/inscripcion-merit-2.webp",
+    "format": "webp",
+    "bytes": 18260,
+    "sha256": "937c9dc683b8f0fe6f132610a58b5481aac82a76d8cd93aa7dba68d3d0aa59aa",
+    "documents": [
+      "scenes:El testimonio de Merit"
+    ],
+    "width": 263,
+    "height": 265,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/merit-eco-1.webp",
     "format": "webp",
-    "bytes": 98808,
-    "sha256": "fcc723a68784fecbf7ef81d77ead57087e293ef1ea8aac2fb41e40da8f7212fd",
+    "bytes": 57182,
+    "sha256": "4fce47f9c39933117c3cfef011a66c149626e65322f25d216d77975980206609",
     "documents": [
       "scenes:Merit · El eco que elige"
     ],
-    "width": 732,
-    "height": 465,
+    "width": 525,
+    "height": 303,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/merit-eco-2.webp",
+    "format": "webp",
+    "bytes": 22184,
+    "sha256": "af1b1f91b085442c07afdf3e7436e839f86f79f64a64354ad8b413286537a9e0",
+    "documents": [
+      "scenes:Merit · El eco que elige"
+    ],
+    "width": 429,
+    "height": 187,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/merit-eco-3.webp",
+    "format": "webp",
+    "bytes": 90028,
+    "sha256": "15a31b7caa9cc46ad7f017cf9e09e0a0b30a3f2887df035ec0ba5fe4827a1427",
+    "documents": [
+      "scenes:Merit · El eco que elige"
+    ],
+    "width": 774,
+    "height": 726,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/sala-vasijas-1.webp",
     "format": "webp",
-    "bytes": 290588,
-    "sha256": "6c986ba0991b0f75e22b262d0caf435d7fc1e3593922a68c5e4203bda63cd4dd",
+    "bytes": 38688,
+    "sha256": "39a41db2cebffdd86ffd0cdfb185a49910bf4718e95ba847453b20b549ca5eae",
     "documents": [
       "scenes:La sala de las vasijas"
     ],
-    "width": 1918,
-    "height": 514,
+    "width": 305,
+    "height": 520,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-2.webp",
+    "format": "webp",
+    "bytes": 38654,
+    "sha256": "cb842113a81307869d9de36d017dc56a832f7e983f965155031e23b30b7e86bd",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 280,
+    "height": 521,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-3.webp",
+    "format": "webp",
+    "bytes": 39990,
+    "sha256": "9fd7c70dc732c7305a8485b0885e4a22e2a5a1ab36a7f98dcb1a3077c7dc88a6",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 275,
+    "height": 522,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-4.webp",
+    "format": "webp",
+    "bytes": 38420,
+    "sha256": "0c21ebea26f7e5b17f3ed46776b2349e82475f502c07e08af10a7e01b3bb54d7",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 252,
+    "height": 524,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-5.webp",
+    "format": "webp",
+    "bytes": 37516,
+    "sha256": "3e8e681022dfac27fa1cf1f6657eba8e55c330e831dfc1ec95e36b9facf556f0",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 248,
+    "height": 523,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-6.webp",
+    "format": "webp",
+    "bytes": 37952,
+    "sha256": "92f8c716da87c3af5872dcf842a23ab6382eedc0dcf296c213dcfc1d013ce8b0",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 264,
+    "height": 523,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/sala-vasijas-7.webp",
+    "format": "webp",
+    "bytes": 32282,
+    "sha256": "d670e9d7bbb01ce9b0e3df1fb83304d3a90fed939b6cd4dc601acbc182bc6b30",
+    "documents": [
+      "scenes:La sala de las vasijas"
+    ],
+    "width": 318,
+    "height": 320,
     "source": null
   },
   {
     "distributed": "assets/primer-plano/taller-tia-1.webp",
     "format": "webp",
-    "bytes": 47396,
-    "sha256": "cf1b088c29a47582e0afc0f9d352cb3000cd6d41b40477cec969b031182f63c4",
+    "bytes": 33640,
+    "sha256": "5a58a01e6b3c5398be6a636892c107f78920863fc9c5a20072d645687b8474bf",
     "documents": [
       "scenes:Taller de Tia"
     ],
-    "width": 990,
-    "height": 225,
+    "width": 862,
+    "height": 308,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-2.webp",
+    "format": "webp",
+    "bytes": 43760,
+    "sha256": "4b486bc610ab8a6d029d1aad0e6fc56a6361c288e7540f6bd946327166963bc2",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 590,
+    "height": 313,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-3.webp",
+    "format": "webp",
+    "bytes": 28402,
+    "sha256": "6aa56d9582e09503bfe7ddee139441f9a387e54fe79242bd4e7e427d25bd158b",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 432,
+    "height": 393,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-4.webp",
+    "format": "webp",
+    "bytes": 15372,
+    "sha256": "2d410c4f3e7b296bc6fd7602f4617625d40dca47379388592e68baf9b423e097",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 238,
+    "height": 213,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-5.webp",
+    "format": "webp",
+    "bytes": 11136,
+    "sha256": "0a5b046bf25b224b770bc4e601512954645bdc29c55a426b6033a9bb16086710",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 118,
+    "height": 208,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-6.webp",
+    "format": "webp",
+    "bytes": 27068,
+    "sha256": "59714604607c96551c54874dd5b3d2f2359fafbb0c0711860fd0b06059a5a62e",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 343,
+    "height": 324,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/taller-tia-7.webp",
+    "format": "webp",
+    "bytes": 10864,
+    "sha256": "a43b8bd234f58924e95c26b64ab67e63680dd6ca1d06c007421c5e5e5ddf173d",
+    "documents": [
+      "scenes:Taller de Tia"
+    ],
+    "width": 186,
+    "height": 173,
     "source": null
   },
   {

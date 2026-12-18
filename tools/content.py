@@ -109,6 +109,16 @@ for sc in scenes:
 for a in actors:
  tok=a.setdefault('prototypeToken',{}).setdefault('texture',{})
  if not tok.get('src') or tok['src'].startswith('icons/'):tok['src']=a['img']
+# Variantes de ánimo (tools/animos.py) para MR- Dirección ≥0.17: bandera mr-direccion.moods = {ánimo: ruta}; content/animos.json
+# (slug del actor → ánimos) lo usa js/art-upgrade.mjs para los mundos importados antes.
+import sys;sys.path.insert(0,str(root/'tools'));from animos import VARIANTES,ruta as ruta_animo
+FIGURA={'Sombras de chacal':'sombra-chacal','Custodios de la corte':'custodio','Servidores sin nombre':'servidor','Borrados':'borrado','Plañideras':'planidera','Pesadores':'pesador'}
+animos={}
+for a in actors:
+ k=FIGURA.get(a['name'],a['name'].lower())
+ m={x:prefix+ruta_animo(k,x) for x in VARIANTES.get(k,{}) if (root/ruta_animo(k,x)).exists()}
+ if m:a['flags'].setdefault('mr-direccion',{})['moods']=m;animos[a['flags'][mod]['slug']]=m
+(root/'content/animos.json').write_text(json.dumps(animos,ensure_ascii=False,indent=1))
 adv={'_id':uid('adventure/trono'),'img':prefix+'assets/emblems/portada.webp','name':'MR · El Trono de la Sed — La Corte del Rey sin Nombre','description':'<p>Aventura completa con dirección de escenas, lecturas enlazadas y audio instrumental. La importación añade documentos ausentes y conserva los existentes.</p>','actors':actors,'items':items,'journal':journals,'scenes':scenes,'macros':[macro],'folders':folders,'playlists':playlists,'tables':[],'cards':[],'flags':flags('aventura')}
 (root/'_data').mkdir(exist_ok=True);(root/'_data/aventura.json').write_text(json.dumps([adv],ensure_ascii=False,indent=2));(root/'docs/manuscrito.md').write_text('\n\n'.join(md))
 print(json.dumps({'actors':len(actors),'items':len(items),'journals':len(journals),'scenes':len(scenes),'words':len(' '.join(md).split())}))

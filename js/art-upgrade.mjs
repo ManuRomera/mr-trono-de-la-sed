@@ -19,6 +19,12 @@ export async function upgradeArtwork() {
     return (patch.img && a.img!==patch.img) || (patch['prototypeToken.texture.src'] && a.prototypeToken.texture.src!==patch['prototypeToken.texture.src']);
   });
   if(patches.length) await Actor.updateDocuments(patches);
+  // 2.1: variantes de ánimo de MR- Dirección (bandera mr-direccion.moods) en los actores importados antes; no pisa las del máster.
+  let animos={};
+  try{animos=await (await fetch(`modules/${MOD}/content/animos.json`)).json();}catch{}
+  const moods=game.actors.contents.filter(a=>a.flags?.[MOD]?.source===MOD&&animos[a.flags[MOD].slug]&&!Object.keys(a.flags?.['mr-direccion']?.moods??{}).length)
+    .map(a=>({_id:a.id,'flags.mr-direccion.moods':animos[a.flags[MOD].slug]}));
+  if(moods.length) await Actor.updateDocuments(moods);
   // Los tokens ya colocados también conservan imágenes personales.
   for(const scene of game.scenes.contents) {
     const updates=[];

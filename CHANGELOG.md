@@ -1,5 +1,16 @@
 # Cambios
 
+## 2.1.0 — 18 de diciembre de 2026
+
+- **Variantes de ánimo (MR- Dirección 0.17.1+).** 64 imágenes nuevas para 25 figuras, cada una con el equipo de su personaje y encuadrada como la original (pies a la misma altura y mismo tamaño): **Combate**, **Investigar** (siempre con papiros), **Herido** y **Alegre** para los cinco protagonistas; variantes de investigación, heridas y alegría para Tia, Panehsy y Nefru; los cautivos **agotados** y **liberados**; y **Poder** para los malos (Neb-Sekhem bebiendo un nombre, Khety, Merit, Custodios, Pesadores, Plañideras, Borrados y sombras de chacal). Sin estado «asustado»: el paquete fija los ánimos Combate, Investigar, Herido, Alegre y Poder.
+- **Cada escena trae su ánimo**: el camino de los chacales, Combate; la casa de Panehsy, la galería, la inscripción y la sala de las vasijas, Investigar; la coronación, Poder; el último amanecer, Alegre. Los mundos ya importados reciben las variantes en sus actores sin tocar las que el Narrador haya elegido.
+- **Primeros planos rehechos.** Los 40 objetos de 9 escenas (antes recortados por profundidad, con bordes imprecisos) se recortan ahora con su forma exacta y lo que tienen encima, con huecos transparentes entre las patas: tras una mesa se ven los pies y todo lo que el tablero no tapa. Los mundos importados reciben las baldosas nuevas y pierden las que sobran; las baldosas propias del Narrador no se tocan.
+- La marca MR de las fichas pasa al pie de cada figura.
+- Capturas nuevas en el README.
+- Probada en Foundry 13.351 y 14.371 con mist-engine-fvtt 14.5.4 y MR- Dirección 0.17.2.
+
+**English.** **Mood variants** for MR- Dirección 0.17.1+: 64 new images for 25 figures, framed like the original token (Combat, Investigate with papyri, Wounded, Joyful; captives drained and freed; **Power** for the villains). No *scared* mood. Each scene sets its own mood, and imported worlds receive the variants without overwriting the Narrator's choices. **Foregrounds rebuilt:** the 40 objects in 9 scenes are cut out along their exact shape with transparent gaps between legs, so a figure behind a table shows its feet and everything the surface does not cover; imported worlds get the new tiles. The MR mark on tokens moves to the foot. New README screenshots. Tested on Foundry 13.351 and 14.371 with mist-engine-fvtt 14.5.4 and MR- Dirección 0.17.2.
+
 ## 2.0.0 — 16 de diciembre de 2026
 
 Edición rehecha a partir de la evaluación de la 1.8.0: **campaña de duración abierta**.

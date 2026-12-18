@@ -26,6 +26,10 @@ HANDOUTS = {'funeral': ['advertencia-henut'], 'muhar': ['invitacion'], 'casa-pan
             'casa-nefru': ['nota-nefru'], 'pozo': ['relieve-pozo', 'fragmento-cancion'], 'map-pozo': ['relieve-pozo'], 'banquete': ['invitacion'],
             'galeria-rostros': ['inscripcion-merit'], 'inscripcion-merit': ['inscripcion-merit'], 'merit-eco': ['carta-merit'],
             'pesaje': ['notas-khety'], 'lamina-khety': ['notas-khety'], 'lamina-merit': ['carta-merit']}
+# Ánimo de escena (Dirección ≥0.17): las figuras que tienen esa variante salen con ella al colocarlas; las demás, normales.
+MOOD = {'camino-chacales': 'combate', 'casa-panehsy': 'investigacion', 'galeria-rostros': 'investigacion', 'inscripcion-merit': 'investigacion',
+        'sala-vasijas': 'investigacion', 'coronacion': 'poder', 'amanecer': 'alegre'}
+import sys; sys.path.insert(0, str(root / 'tools')); from animos import MOODS
 titles = {h['id']: h['title'] for h in read('content/narrative.json').get('handouts', [])}
 out = []
 for i, d in enumerate(direction):
@@ -35,7 +39,7 @@ for i, d in enumerate(direction):
                 'cues': [{'label': sounds[e], 'icon': ICON.get(e, 'wave-square'), 'sound': flag('slug', e)} for e in d.get('effects', []) if e not in GLOBAL],
                 'ambient': None, 'figures': [{'ref': flag('slug', actor_slug[a]), 'label': a} for a in d.get('actors', [])],
                 'handouts': [{'ref': flag('slug', h), 'label': titles[h]} for h in HANDOUTS.get(slug, [])], 'notes': '',
-                'thumb': sc.get('thumb') or '', 'stage': {'method': 'manual', 'mode': 'horizon', 'eye': st.get('eye', .5), 'anchors': st.get('anchors', [])}})
+                'mood': MOOD.get(slug), 'thumb': sc.get('thumb') or '', 'stage': {'method': 'manual', 'mode': 'horizon', 'eye': st.get('eye', .5), 'anchors': st.get('anchors', [])}})
 # Los planos (corte, mapas) no están en direction.json: entran sin música ni reparto.
 for slug, sc in scenes.items():
     if not any(o['ref']['flag'][2] == slug for o in out):
@@ -44,7 +48,7 @@ for slug, sc in scenes.items():
                     'notes': '', 'thumb': sc.get('thumb') or '', 'stage': {'method': 'none', 'mode': 'none', 'eye': .5, 'anchors': []}})
 version = read('module.json')['version']
 pack = {'schema': 1, 'id': MOD, 'title': 'MR · El Trono de la Sed', 'version': version, 'author': 'Manu Romera', 'license': 'CC BY-NC-SA 4.0',
-        'settings': {'fade': 3.5, 'motifs': [{'id': m, 'label': l, 'icon': ic, 'music': flag('slug', m)} for m, l, ic in MOTIFS],
+        'settings': {'fade': 3.5, 'moods': MOODS, 'motifs': [{'id': m, 'label': l, 'icon': ic, 'music': flag('slug', m)} for m, l, ic in MOTIFS],
                      'effects': [{'id': e, 'label': sounds[e], 'icon': ICON[e], 'sound': flag('slug', e)} for e in GLOBAL],
                      'markers': {'milestones': [], 'clocks': []}}, 'scenes': out}
 missing = [f for s in out for f in s['figures'] if f['ref']['flag'][2] not in actor_slug.values()]

@@ -24,9 +24,28 @@ export async function upgradeDirection(){
   if(Object.keys(p).length>1)patches.push(p);
  }
  if(patches.length)await Scene.updateDocuments(patches);
- // Baldosas nuevas de la 2.0 (marca MR animada y primeros planos) en mundos importados antes: solo las que falten, por id.
+ // Baldosas propias (marca MR animada y primeros planos) en mundos importados antes: se crean las que falten y los primeros planos
+ // se ponen como en el paquete (2.1: recortes nuevos, más objetos); las baldosas del máster no se tocan.
  for(const s of game.scenes.contents){const t=targets.get(s.id);if(!t||s.getFlag(MOD,'source')!==MOD)continue;
-  const faltan=(t.tiles??[]).filter(x=>(x.flags?.[MOD]?.marca||x.flags?.[MOD]?.primerPlano!==undefined)&&!s.tiles.has(x._id));
-  if(faltan.length)await s.createEmbeddedDocuments('Tile',faltan,{keepId:true});
+  const p=tilesPatch(s.tiles.contents.map(x=>x.toObject()),t.tiles??[]);
+  if(p.borrar.length)await s.deleteEmbeddedDocuments('Tile',p.borrar);
+  if(p.cambiar.length)await s.updateEmbeddedDocuments('Tile',p.cambiar);
+  if(p.crear.length)await s.createEmbeddedDocuments('Tile',p.crear,{keepId:true});
  }
+}
+const propia=x=>x.flags?.[MOD]?.marca||x.flags?.[MOD]?.primerPlano!==undefined;
+const esPP=x=>x.flags?.[MOD]?.primerPlano!==undefined;
+/** Diferencias entre las baldosas propias de la escena y las del paquete: {borrar:[id], cambiar:[{_id,…}], crear:[datos]}. */
+export function tilesPatch(actuales,objetivo){
+ const quiero=new Map(objetivo.filter(propia).map(x=>[x._id,x]));
+ const borrar=actuales.filter(x=>esPP(x)&&!quiero.has(x._id)).map(x=>x._id);
+ const cambiar=[];
+ for(const x of actuales){const o=quiero.get(x._id);if(!o||!esPP(o))continue;
+  const c={};for(const k of ['x','y','width','height','elevation'])if(x[k]!==o[k])c[k]=o[k];
+  if(x.texture?.src!==o.texture?.src)c['texture.src']=o.texture.src;
+  if(x.flags?.[MOD]?.primerPlano!==o.flags[MOD].primerPlano)c[`flags.${MOD}.primerPlano`]=o.flags[MOD].primerPlano;
+  if(Object.keys(c).length)cambiar.push({_id:x._id,...c});
+ }
+ const hay=new Set(actuales.map(x=>x._id));
+ return {borrar,cambiar,crear:[...quiero.values()].filter(x=>!hay.has(x._id))};
 }

@@ -2,107 +2,339 @@
  "banquete": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/banquete-1.webp",
-   "x": 0.16822916666666668,
-   "y": 0.5972222222222222,
-   "w": 0.7338541666666667,
-   "h": 0.2657407407407407,
-   "base": 0.86
+   "x": 0.1890625,
+   "y": 0.5685185185185185,
+   "w": 0.7453125,
+   "h": 0.325,
+   "base": 0.8917
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/banquete-2.webp",
+   "x": 0.10677083333333333,
+   "y": 0.5435185185185185,
+   "w": 0.09114583333333333,
+   "h": 0.32407407407407407,
+   "base": 0.8657
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/banquete-3.webp",
+   "x": 0.8447916666666667,
+   "y": 0.5518518518518518,
+   "w": 0.09114583333333333,
+   "h": 0.3416666666666667,
+   "base": 0.8917
   }
  ],
  "casa-nefru": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-nefru-1.webp",
-   "x": 0.15833333333333333,
-   "y": 0.5564814814814815,
-   "w": 0.4635416666666667,
-   "h": 0.26666666666666666,
-   "base": 0.82
+   "x": 0.17708333333333334,
+   "y": 0.5527777777777778,
+   "w": 0.46197916666666666,
+   "h": 0.44722222222222224,
+   "base": 0.9981
   },
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-nefru-2.webp",
-   "x": 0.11458333333333333,
-   "y": 0.7564814814814815,
-   "w": 0.5296875,
-   "h": 0.24259259259259258,
+   "x": 0.11041666666666666,
+   "y": 0.7796296296296297,
+   "w": 0.18541666666666667,
+   "h": 0.22037037037037038,
    "base": 1.0
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-nefru-3.webp",
+   "x": 0.46145833333333336,
+   "y": 0.8074074074074075,
+   "w": 0.18125,
+   "h": 0.1925925925925926,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-nefru-4.webp",
+   "x": 0.8505208333333333,
+   "y": 0.8231481481481482,
+   "w": 0.14947916666666666,
+   "h": 0.17685185185185184,
+   "base": 0.9981
   }
  ],
  "casa-panehsy": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-panehsy-1.webp",
-   "x": 0.0005208333333333333,
-   "y": 0.5435185185185185,
-   "w": 0.48125,
-   "h": 0.387037037037037,
-   "base": 0.97
+   "x": 0.0,
+   "y": 0.3638888888888889,
+   "w": 0.5635416666666667,
+   "h": 0.6361111111111111,
+   "base": 0.9981
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-panehsy-2.webp",
+   "x": 0.2453125,
+   "y": 0.7425925925925926,
+   "w": 0.25364583333333335,
+   "h": 0.2574074074074074,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-panehsy-3.webp",
+   "x": 0.5109375,
+   "y": 0.6592592592592592,
+   "w": 0.18125,
+   "h": 0.31666666666666665,
+   "base": 0.9741
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-panehsy-4.webp",
+   "x": 0.5369791666666667,
+   "y": 0.362962962962963,
+   "w": 0.07239583333333334,
+   "h": 0.25092592592592594,
+   "base": 0.612
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/casa-panehsy-5.webp",
+   "x": 0.9322916666666666,
+   "y": 0.4759259259259259,
+   "w": 0.06770833333333333,
+   "h": 0.2759259259259259,
+   "base": 0.75
   }
  ],
  "dormitorio-victimas": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-1.webp",
-   "x": 0.0005208333333333333,
-   "y": 0.49722222222222223,
-   "w": 0.2713541666666667,
-   "h": 0.2657407407407407,
-   "base": 0.76
+   "x": 0.0,
+   "y": 0.5787037037037037,
+   "w": 0.29322916666666665,
+   "h": 0.2814814814814815,
+   "base": 0.8583
   },
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-2.webp",
-   "x": 0.6677083333333333,
-   "y": 0.49722222222222223,
-   "w": 0.33177083333333335,
-   "h": 0.2962962962962963,
-   "base": 0.79
+   "x": 0.14010416666666667,
+   "y": 0.5055555555555555,
+   "w": 0.2234375,
+   "h": 0.13240740740740742,
+   "base": 0.6361
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-3.webp",
+   "x": 0.228125,
+   "y": 0.48703703703703705,
+   "w": 0.16041666666666668,
+   "h": 0.10925925925925926,
+   "base": 0.5944
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-4.webp",
+   "x": 0.73125,
+   "y": 0.5925925925925926,
+   "w": 0.26875,
+   "h": 0.21944444444444444,
+   "base": 0.8102
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-5.webp",
+   "x": 0.6635416666666667,
+   "y": 0.5138888888888888,
+   "w": 0.21145833333333333,
+   "h": 0.1638888888888889,
+   "base": 0.6759
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/dormitorio-victimas-6.webp",
+   "x": 0.6177083333333333,
+   "y": 0.5037037037037037,
+   "w": 0.15260416666666668,
+   "h": 0.07592592592592592,
+   "base": 0.5778
   }
  ],
  "funeral": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1.webp",
-   "x": 0.5484375,
-   "y": 0.5972222222222222,
-   "w": 0.4234375,
-   "h": 0.2462962962962963,
-   "base": 0.84
+   "x": 0.5760416666666667,
+   "y": 0.5407407407407407,
+   "w": 0.3692708333333333,
+   "h": 0.3787037037037037,
+   "base": 0.9176
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-2.webp",
+   "x": 0.9385416666666667,
+   "y": 0.6972222222222222,
+   "w": 0.06145833333333333,
+   "h": 0.2898148148148148,
+   "base": 0.9852
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-3.webp",
+   "x": 0.7098958333333333,
+   "y": 0.41203703703703703,
+   "w": 0.12083333333333333,
+   "h": 0.175,
+   "base": 0.5852
   }
  ],
  "inscripcion-merit": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/inscripcion-merit-1.webp",
-   "x": 0.22604166666666667,
-   "y": 0.562962962962963,
-   "w": 0.6260416666666667,
-   "h": 0.4361111111111111,
-   "base": 1.0
+   "x": 0.1453125,
+   "y": 0.3398148148148148,
+   "w": 0.6885416666666667,
+   "h": 0.6592592592592592,
+   "base": 0.9972
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/inscripcion-merit-2.webp",
+   "x": 0.8630208333333333,
+   "y": 0.3824074074074074,
+   "w": 0.13697916666666668,
+   "h": 0.24537037037037038,
+   "base": 0.6259
   }
  ],
  "merit-eco": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/merit-eco-1.webp",
-   "x": 0.6182291666666667,
-   "y": 0.5685185185185185,
-   "w": 0.38125,
-   "h": 0.4305555555555556,
+   "x": 0.7265625,
+   "y": 0.5675925925925925,
+   "w": 0.2734375,
+   "h": 0.28055555555555556,
+   "base": 0.8463
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/merit-eco-2.webp",
+   "x": 0.6328125,
+   "y": 0.8268518518518518,
+   "w": 0.2234375,
+   "h": 0.17314814814814813,
    "base": 1.0
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/merit-eco-3.webp",
+   "x": 0.42552083333333335,
+   "y": 0.032407407407407406,
+   "w": 0.403125,
+   "h": 0.6722222222222223,
+   "base": 0.7028
   }
  ],
  "sala-vasijas": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-1.webp",
-   "x": 0.0005208333333333333,
-   "y": 0.3972222222222222,
-   "w": 0.9989583333333333,
-   "h": 0.4759259259259259,
-   "base": 0.87
+   "x": 0.017708333333333333,
+   "y": 0.3990740740740741,
+   "w": 0.15885416666666666,
+   "h": 0.48148148148148145,
+   "base": 0.8787
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-2.webp",
+   "x": 0.1578125,
+   "y": 0.4,
+   "w": 0.14583333333333334,
+   "h": 0.4824074074074074,
+   "base": 0.8806
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-3.webp",
+   "x": 0.28958333333333336,
+   "y": 0.3990740740740741,
+   "w": 0.14322916666666666,
+   "h": 0.48333333333333334,
+   "base": 0.8806
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-4.webp",
+   "x": 0.42604166666666665,
+   "y": 0.39814814814814814,
+   "w": 0.13125,
+   "h": 0.48518518518518516,
+   "base": 0.8815
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-5.webp",
+   "x": 0.5635416666666667,
+   "y": 0.39814814814814814,
+   "w": 0.12916666666666668,
+   "h": 0.4842592592592593,
+   "base": 0.8806
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-6.webp",
+   "x": 0.6875,
+   "y": 0.3990740740740741,
+   "w": 0.1375,
+   "h": 0.4842592592592593,
+   "base": 0.8815
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/sala-vasijas-7.webp",
+   "x": 0.8166666666666667,
+   "y": 0.5861111111111111,
+   "w": 0.165625,
+   "h": 0.2962962962962963,
+   "base": 0.8806
   }
  ],
  "taller-tia": [
   {
    "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-1.webp",
-   "x": 0.23802083333333332,
-   "y": 0.5351851851851852,
-   "w": 0.515625,
-   "h": 0.20833333333333334,
-   "base": 0.74
+   "x": 0.26510416666666664,
+   "y": 0.5675925925925925,
+   "w": 0.44895833333333335,
+   "h": 0.2851851851851852,
+   "base": 0.8509
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-2.webp",
+   "x": 0.0,
+   "y": 0.7101851851851851,
+   "w": 0.3072916666666667,
+   "h": 0.2898148148148148,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-3.webp",
+   "x": 0.1828125,
+   "y": 0.6361111111111111,
+   "w": 0.225,
+   "h": 0.3638888888888889,
+   "base": 0.9981
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-4.webp",
+   "x": 0.6401041666666667,
+   "y": 0.6861111111111111,
+   "w": 0.12395833333333334,
+   "h": 0.19722222222222222,
+   "base": 0.8815
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-5.webp",
+   "x": 0.38177083333333334,
+   "y": 0.7703703703703704,
+   "w": 0.06145833333333333,
+   "h": 0.1925925925925926,
+   "base": 0.9611
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-6.webp",
+   "x": 0.8213541666666667,
+   "y": 0.5972222222222222,
+   "w": 0.17864583333333334,
+   "h": 0.3,
+   "base": 0.8954
+  },
+  {
+   "src": "modules/mr-trono-de-la-sed/assets/primer-plano/taller-tia-7.webp",
+   "x": 0.8994791666666667,
+   "y": 0.7398148148148148,
+   "w": 0.096875,
+   "h": 0.16018518518518518,
+   "base": 0.8981
   }
  ]
 }
