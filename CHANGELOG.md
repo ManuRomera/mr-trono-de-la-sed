@@ -1,5 +1,16 @@
 # Cambios
 
+## 2.2.1 — 19 de diciembre de 2026
+
+- **Portada del mundo también en mundos que ya existían.** Antes solo se ponía al importar la aventura en un mundo con el fondo del sistema, así que en un mundo con otro fondo se seguía viendo ese. Ahora se pone una vez en cualquier mundo con el módulo activo; si el Narrador elige después otro fondo, se respeta.
+- **Escenas que se pueden alejar.** Con MR- Dirección activa, la presentación propia del Trono se aparta: ya no obliga a llenar la pantalla, así que con la rueda del ratón se puede ver la escena en pequeño (MR- Dirección 0.18.1).
+- **Escala recalibrada con objetos de tamaño conocido.** En la coronación las figuras eran más altas que media escalinata: ahora guardan proporción con los peldaños y con el trono. En el funeral, las figuras de la derecha, junto al sarcófago, salen más grandes.
+- **El sarcófago del funeral, en tiras.** Un objeto en diagonal con una sola línea de suelo tapaba a quien estaba delante de su extremo lejano. Ahora va en 14 tiras, cada una con su línea de suelo (`tools/rebanar.py`). Los mundos importados reciben las tiras.
+- **Capturas nuevas en el README**, con los personajes en sus ánimos en cada escena (también en la sección inglesa), recorrido animado, manual, banner y tarjeta social.
+- Probada en Foundry 13.351 y 14.371 con mist-engine-fvtt 14.5.4 y MR- Dirección 0.18.1.
+
+**English.** **World cover in existing worlds too:** before, it was set only when importing into a world that still had the system background; now it is set once in any world with the module active, and a background the Narrator picks later is kept. **Scenes you can zoom out of:** with MR- Dirección active, the Throne's own presentation steps aside and no longer forces the scene to fill the screen (MR- Dirección 0.18.1). **Scale recalibrated against objects of known size:** at the coronation, figures no longer stand taller than half the stairs; at the funeral, figures next to the sarcophagus are larger. **The funeral sarcophagus is cut into 14 strips**, each with its own floor line, so a figure in front of its far end is no longer hidden. **New README screenshots** with every scene's characters in their moods (in the English section too), plus a new animated tour, manual preview, banner and social card. Tested on Foundry 13.351 and 14.371 with mist-engine-fvtt 14.5.4 and MR- Dirección 0.18.1.
+
 ## 2.2.0 — 18 de diciembre de 2026
 
 - **Manual del Narrador más legible.** Fuera las notas de versión («Lo que cambia en esta edición», la edición en el índice): en su lugar, **Seis reglas de esta aventura** en lista. Letra algo mayor y con más interlineado, más aire entre párrafos, 59 párrafos largos partidos y, en cada escena, los apartados (*Qué hay*, *Qué quieren*, *Desarrollo*, *Si falla*, *Etiquetas*…) como rótulos propios en lugar de negritas dentro del texto. Ninguna página queda casi vacía. **Sin claves de escena en el texto:** donde antes ponía «(C2)» o «juega P5», ahora pone el sitio y su página, «el banquete (pág. 46)», «juega la coronación (pág. 61)»; las claves solo quedan como etiqueta en los títulos de escena y en el índice. En los diarios de Foundry, el nombre sin página.

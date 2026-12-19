@@ -102,6 +102,7 @@ pp=json.loads((root/'content/primer-plano.json').read_text())
 for sc in scenes:
  slug=sc['flags'][mod]['slug']
  for n,o in enumerate(pp.get(slug,[])):
+  if o.get('oculto'):continue # recorte entero sustituido por sus tiras (tools/rebanar.py)
   sc['tiles'].append({'_id':uid(f'primer-plano/{slug}/{n}'),'texture':{'src':o['src']},'x':round(o['x']*sc['width']),'y':round(o['y']*sc['height']),
    'width':round(o['w']*sc['width']),'height':round(o['h']*sc['height']),'elevation':o['base']*100,'sort':10+n,'locked':True,'alpha':1,
    'occlusion':{'mode':0,'alpha':0},'restrictions':{'light':False,'weather':False},'flags':{mod:{'primerPlano':o['base']}}})

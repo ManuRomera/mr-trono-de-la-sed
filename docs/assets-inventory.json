@@ -3687,13 +3687,179 @@
     "source": null
   },
   {
+    "distributed": "assets/primer-plano/funeral-1-t0.webp",
+    "format": "webp",
+    "bytes": 3124,
+    "sha256": "f5866a0be44816db4957875aeacb58853a35ce30b4e1da42d021581170d8e030",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 50,
+    "height": 146,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t1.webp",
+    "format": "webp",
+    "bytes": 5856,
+    "sha256": "8c2c61b1982b691b485f1cf3d2a68dc4a9c919f62af6344cdf8d2d5665895bb8",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 337,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t10.webp",
+    "format": "webp",
+    "bytes": 7290,
+    "sha256": "e00ae7b68207cc6a90e22d5b1ebc334a49f5faba8558bcfbcd21643fdbd956c2",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 315,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t11.webp",
+    "format": "webp",
+    "bytes": 5232,
+    "sha256": "7e68b6d0425249877c659f9690113ecb950d21e7102709be7b6eb28756c7a9e0",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 50,
+    "height": 247,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t12.webp",
+    "format": "webp",
+    "bytes": 5356,
+    "sha256": "b98c679ae2b2698f50740e71d426f89630a98567de80d8806822b66306497ab3",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 243,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t13.webp",
+    "format": "webp",
+    "bytes": 4560,
+    "sha256": "a9becf4cf5a12d7fff8afd43085a070d8ec2be05883a156ee219c667f6ed8e4f",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 224,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t2.webp",
+    "format": "webp",
+    "bytes": 6568,
+    "sha256": "00077f15ce7ab5812de31b24a140d98d155fbc85f320487680f4ed1577e89776",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 50,
+    "height": 360,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t3.webp",
+    "format": "webp",
+    "bytes": 8482,
+    "sha256": "7cb593faa30ff7febef6667f70655c7ff216f0ac0115981f6fcfcd0277c5a6b3",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 370,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t4.webp",
+    "format": "webp",
+    "bytes": 9250,
+    "sha256": "b43d03e2babd4da7ecb2cecd3087b1823b6aca31bede2c324534f2133cead309",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 371,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t5.webp",
+    "format": "webp",
+    "bytes": 8342,
+    "sha256": "a17af31dab386f182839e337bf20fe03f35bfcc7e68b3b1f89c267d1b60d2cc9",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 50,
+    "height": 364,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t6.webp",
+    "format": "webp",
+    "bytes": 8506,
+    "sha256": "341d4e7b80d7b48b558c3c21045d55420b2869339b3615053983aeefdcbaa22f",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 363,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t7.webp",
+    "format": "webp",
+    "bytes": 8246,
+    "sha256": "7e7c7b283053e3f89b66573343fdda9ff216155600cddbd46a7a3e6b67653022",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 377,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t8.webp",
+    "format": "webp",
+    "bytes": 7820,
+    "sha256": "0afa37f47a547ea9c24053ea6698215d6987b1b043cdc2706d73dc20fa19b919",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 50,
+    "height": 363,
+    "source": null
+  },
+  {
+    "distributed": "assets/primer-plano/funeral-1-t9.webp",
+    "format": "webp",
+    "bytes": 7618,
+    "sha256": "dc47c609234829ff08028e944efa3d0c4f7886d33fe479753ef00f8a76898108",
+    "documents": [
+      "scenes:El funeral imposible"
+    ],
+    "width": 51,
+    "height": 334,
+    "source": null
+  },
+  {
     "distributed": "assets/primer-plano/funeral-1.webp",
     "format": "webp",
     "bytes": 78356,
     "sha256": "0ba59bdae04e63c574e95173a8922be866fdb64f712ddfe085b5eee4494ddcac",
-    "documents": [
-      "scenes:El funeral imposible"
-    ],
+    "documents": [],
     "width": 709,
     "height": 409,
     "source": null

@@ -1,6 +1,8 @@
 /** Encuadre panorámico y figuras: ajustes limitados a las escenas de esta aventura. */
 const MOD='mr-trono-de-la-sed';
-const owned=s=>s?.getFlag?.(MOD,'source')===MOD;
+// Con MR- Dirección activa, ella lleva la perspectiva, el tamaño de las figuras y el encuadre: la presentación propia del Trono se aparta
+// (antes seguía obligando a cubrir la pantalla, así que no se podía alejar la escena, y reajustaba el tamaño de sus fichas por su cuenta).
+const owned=s=>s?.getFlag?.(MOD,'source')===MOD&&!globalThis.game?.modules?.get('mr-direccion')?.active;
 const activeGM=()=>game.user.isGM&&(!game.users.activeGM||game.users.activeGM.id===game.user.id);
 export const DEFAULT_PRESENTATION=Object.freeze({tokenPixels:360,lockRotation:true,hideTrails:true,cover:true,depthScale:true});
 export function presentationOptions(value={}){

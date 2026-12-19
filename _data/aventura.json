@@ -11036,33 +11036,6 @@
             }
           },
           {
-            "_id": "ede2572b8b52130e",
-            "texture": {
-              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1.webp"
-            },
-            "x": 1106,
-            "y": 584,
-            "width": 709,
-            "height": 409,
-            "elevation": 91.75999999999999,
-            "sort": 10,
-            "locked": true,
-            "alpha": 1,
-            "occlusion": {
-              "mode": 0,
-              "alpha": 0
-            },
-            "restrictions": {
-              "light": false,
-              "weather": false
-            },
-            "flags": {
-              "mr-trono-de-la-sed": {
-                "primerPlano": 0.9176
-              }
-            }
-          },
-          {
             "_id": "8bccfd5efb96b340",
             "texture": {
               "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-2.webp"
@@ -11113,6 +11086,384 @@
             "flags": {
               "mr-trono-de-la-sed": {
                 "primerPlano": 0.5852
+              }
+            }
+          },
+          {
+            "_id": "2aee70d9e20d6343",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t0.webp"
+            },
+            "x": 1106,
+            "y": 597,
+            "width": 50,
+            "height": 146,
+            "elevation": 67.63,
+            "sort": 13,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.6763
+              }
+            }
+          },
+          {
+            "_id": "df86a821633b9b28",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t1.webp"
+            },
+            "x": 1156,
+            "y": 592,
+            "width": 51,
+            "height": 337,
+            "elevation": 69.85,
+            "sort": 14,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.6985
+              }
+            }
+          },
+          {
+            "_id": "74087fe54a0d9e12",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t2.webp"
+            },
+            "x": 1207,
+            "y": 588,
+            "width": 50,
+            "height": 360,
+            "elevation": 72.07000000000001,
+            "sort": 15,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.7207
+              }
+            }
+          },
+          {
+            "_id": "82dd8b13c7a613f7",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t3.webp"
+            },
+            "x": 1257,
+            "y": 585,
+            "width": 51,
+            "height": 370,
+            "elevation": 74.29,
+            "sort": 16,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.7429
+              }
+            }
+          },
+          {
+            "_id": "94be3fceb912cf7e",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t4.webp"
+            },
+            "x": 1308,
+            "y": 586,
+            "width": 51,
+            "height": 371,
+            "elevation": 76.53,
+            "sort": 17,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.7653
+              }
+            }
+          },
+          {
+            "_id": "b89beb816a140b00",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t5.webp"
+            },
+            "x": 1359,
+            "y": 595,
+            "width": 50,
+            "height": 364,
+            "elevation": 78.75,
+            "sort": 18,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.7875
+              }
+            }
+          },
+          {
+            "_id": "6de4fc4eea41d9ea",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t6.webp"
+            },
+            "x": 1409,
+            "y": 605,
+            "width": 51,
+            "height": 363,
+            "elevation": 80.97,
+            "sort": 19,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8097
+              }
+            }
+          },
+          {
+            "_id": "ae64e36033002404",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t7.webp"
+            },
+            "x": 1460,
+            "y": 615,
+            "width": 51,
+            "height": 377,
+            "elevation": 83.21,
+            "sort": 20,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8321
+              }
+            }
+          },
+          {
+            "_id": "56054c17cc0f91b2",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t8.webp"
+            },
+            "x": 1511,
+            "y": 627,
+            "width": 50,
+            "height": 363,
+            "elevation": 84.03,
+            "sort": 21,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8403
+              }
+            }
+          },
+          {
+            "_id": "9db91eb4354b2fa3",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t9.webp"
+            },
+            "x": 1561,
+            "y": 638,
+            "width": 51,
+            "height": 334,
+            "elevation": 82.89999999999999,
+            "sort": 22,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.829
+              }
+            }
+          },
+          {
+            "_id": "efa72929a0e90542",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t10.webp"
+            },
+            "x": 1612,
+            "y": 649,
+            "width": 51,
+            "height": 315,
+            "elevation": 81.76,
+            "sort": 23,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8176
+              }
+            }
+          },
+          {
+            "_id": "986cd9b0fd30f032",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t11.webp"
+            },
+            "x": 1663,
+            "y": 661,
+            "width": 50,
+            "height": 247,
+            "elevation": 80.64,
+            "sort": 24,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8064
+              }
+            }
+          },
+          {
+            "_id": "c36b20db8c6fd770",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t12.webp"
+            },
+            "x": 1713,
+            "y": 676,
+            "width": 51,
+            "height": 243,
+            "elevation": 80.0,
+            "sort": 25,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8
+              }
+            }
+          },
+          {
+            "_id": "f9a0f1be8a677004",
+            "texture": {
+              "src": "modules/mr-trono-de-la-sed/assets/primer-plano/funeral-1-t13.webp"
+            },
+            "x": 1764,
+            "y": 693,
+            "width": 51,
+            "height": 224,
+            "elevation": 80.0,
+            "sort": 26,
+            "locked": true,
+            "alpha": 1,
+            "occlusion": {
+              "mode": 0,
+              "alpha": 0
+            },
+            "restrictions": {
+              "light": false,
+              "weather": false
+            },
+            "flags": {
+              "mr-trono-de-la-sed": {
+                "primerPlano": 0.8
               }
             }
           }

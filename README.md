@@ -16,7 +16,7 @@
 
 ---
 
-<p align="center"><img src="docs/img/recorrido.gif" alt="Recorrido: las figuras aparecen sobre el suelo del banquete, la barra se arrastra con el botón derecho, el ambiente pasa de claro a oscuro y se marcan los hitos" width="100%"></p>
+<p align="center"><img src="docs/img/recorrido.gif" alt="Recorrido: el banquete con los protagonistas en distintos ánimos, el menú de ánimos del HUD, el menú Figuras, el ambiente oscuro, las siete luces del altar y tres escenas más: el camino de los chacales, la Cámara del Pesaje y la coronación" width="100%"></p>
 
 ## 🕯️ La aventura
 
@@ -39,14 +39,14 @@ Para **Legend in the Mist** (sistema oficial gratuito [`mist-engine-fvtt`](https
 
 La **barra del Narrador** vive sobre el lienzo y reúne lo que necesitas durante la sesión: elegir escena, **leer** el texto preparado, **mostrar** la escena a todos con su música, bajar el fondo mientras lees, lanzar efectos y ajustar las figuras.
 
-<p align="center"><img src="docs/img/foundry-direccion.webp" alt="Barra del Narrador con la marca MR sobre la escena del funeral" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-direccion.webp" alt="Barra del Narrador sobre el funeral: Panehsy y Zahra investigan con papiros, Henut está herida junto al sarcófago y Serekh espera al fondo" width="100%"></p>
 
 - **Muévela donde quieras:** mantén pulsado el **botón derecho** sobre la barra y arrástrala. Recuerda su posición por usuario; «Centrar barra» la devuelve a su sitio.
 - **Plégala** a una sola fila cuando solo necesitas elegir y mostrar escena.
 - **Un botón por acción:** Leer escena · Mostrar a todos · Música · Modo lectura · Parar audio · Ajustar pantalla · Figuras. Los efectos de cada escena aparecen como botones redondos.
-- **Cubrir pantalla** adapta el lienzo de cada participante sin bandas grises ni deformar el dibujo.
+- **Ajustar pantalla** llena la pantalla con la escena sin bandas grises ni deformar el dibujo; con la rueda del ratón puedes **alejarla** hasta verla en pequeño (necesita MR- Dirección 0.18.1).
 
-<p align="center"><img src="docs/img/foundry-figuras.webp" alt="Menú Figuras: tamaño al aparecer, presets, escala por profundidad, bloqueo de giro, ocultar recorrido y cubrir pantalla" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-figuras.webp" alt="Menú Figuras sobre el banquete: colocar el reparto, tamaño de las fichas, escala por profundidad, giro, línea de desplazamiento, pantalla completa y tokens animados" width="100%"></p>
 
 ## 🧍 Figuras que respetan la perspectiva
 
@@ -54,8 +54,9 @@ Cada fondo declara su **línea de horizonte** y los puntos donde realmente cabe 
 
 | | |
 |---|---|
-| <img src="docs/img/foundry-camino.webp" alt="Camino de los chacales: los protagonistas en Combate, Seneb Herido y una sombra de chacal usando su Poder"> | <img src="docs/img/foundry-dormitorio.webp" alt="Dormitorio de los seis: los cautivos Heridos tras las camas, Beset Alegre y Neset y Nefru investigando con papiros"> |
-| <img src="docs/img/foundry-pesaje.webp" alt="Cámara del Pesaje: Neb-Sekhem, Khety y Merit usando sus poderes frente a los protagonistas en Combate"> | <img src="docs/img/foundry-galeria.webp" alt="Galería de los rostros borrados con Merit y los protagonistas"> |
+| <img src="docs/img/foundry-camino.webp" alt="Camino de los chacales: tres sombras de chacal, una usando su Poder, contra los protagonistas en Combate; Seneb, Herido"> | <img src="docs/img/foundry-dormitorio.webp" alt="Dormitorio de las víctimas: Hori, Paser y Kasa Heridos, Tamerit y Beset Alegres, Zahra investigando con su papiro y Khaem en Combate"> |
+| <img src="docs/img/foundry-pesaje.webp" alt="Cámara del Pesaje: Neb-Sekhem, Khety y Merit usan sus poderes ante la balanza, frente a los protagonistas en Combate"> | <img src="docs/img/foundry-galeria.webp" alt="Galería de los rostros borrados: Merit y Seneb Alegres, Iru y Zahra investigando con papiros"> |
+| <img src="docs/img/foundry-taller.webp" alt="Taller de Tia: Tia, Iru y Zahra investigan con papiros y Neset, en Combate, vigila la entrada"> | <img src="docs/img/foundry-amanecer.webp" alt="El último amanecer: los cautivos liberados y los protagonistas Alegres; Khaem, Herido"> |
 
 Los 26 fondos son de 1920 × 1080 y no llevan personajes integrados; las 25 siluetas completas, transparentes, llevan la marca **MR** diminuta en el pie.
 
@@ -63,7 +64,7 @@ Los 26 fondos son de 1920 × 1080 y no llevan personajes integrados; las 25 silu
 
 Neb-Sekhem no es un villano al que se derrota: es un **rey que se cree dios**, y la aventura está escrita para que la mesa se sienta pequeña ante él (demostraciones de poder, la corte que se inclina, la sed). Pero **puede equivocarse**: sabe lo que ha visto, deduce lo demás y se le puede engañar. Sus muertos —**Borrados**, **Plañideras** y **Pesadores**, de horror gótico y sin una sola momia— traen acción, persecuciones e infiltración. El capítulo de **Har’Akir** reúne los símbolos egipcios (el nombre, el corazón, la pluma, la balanza) para que todo suene a Egipto.
 
-<p align="center"><img src="docs/img/foundry-borrados.webp" alt="Borrados y un Pesador en el Laberinto junto a los cinco protagonistas" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-borrados.webp" alt="El Laberinto: dos Borrados, uno usando su Poder, y un Pesador contra los protagonistas en Combate; Seneb Herido e Iru investigando" width="100%"></p>
 
 ## 🎭 Ánimos: cada figura cambia con la escena
 
@@ -76,34 +77,34 @@ Con **MR- Dirección 0.17.1** o posterior, cada figura tiene **variantes de áni
 
 | | |
 |---|---|
-| <img src="docs/img/foundry-animos.webp" alt="Ventana Variantes de ánimo con los cinco protagonistas y sus cuatro variantes"> | <img src="docs/img/foundry-hud-animo.webp" alt="Menú de ánimos del HUD sobre Khaem en el banquete"> |
+| <img src="docs/img/foundry-animos.webp" alt="Ventana Variantes de ánimo filtrada a los cinco protagonistas, con Combate, Investigar, Herido y Alegre"> | <img src="docs/img/foundry-hud-animo.webp" alt="Menú de ánimos del HUD sobre Khaem, detrás de la mesa del banquete"> |
 
-<p align="center"><img src="docs/img/foundry-coronacion.webp" alt="La coronación: Neb-Sekhem, Merit y los Custodios usando sus poderes en la escalinata" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-coronacion.webp" alt="La coronación: Neb-Sekhem en el trono, Merit y Khety en la escalinata y los Custodios usando sus poderes; los protagonistas, a escala con los peldaños" width="100%"></p>
 
 ## 🪑 Primeros planos que dejan ver los pies
 
-En 9 escenas de interior, **40 objetos de primer plano** (mesas, camas, taburetes, sarcófagos, vasijas) están recortados con su forma exacta, con lo que tienen encima y con huecos transparentes entre las patas. Quien queda detrás de una mesa se ve tapado solo donde la mesa lo tapa: los pies asoman entre las patas y el cuerpo por encima del tablero.
+En 9 escenas de interior, **40 objetos de primer plano** (mesas, camas, taburetes, sarcófagos, vasijas) están recortados con su forma exacta, con lo que tienen encima y con huecos transparentes entre las patas. Quien queda detrás de una mesa se ve tapado solo donde la mesa lo tapa: los pies asoman entre las patas y el cuerpo por encima del tablero. Los objetos en diagonal, como el sarcófago del funeral, van en tiras con su propia línea de suelo, así que quien está delante del extremo lejano ya no queda tapado.
 
-<p align="center"><img src="docs/img/foundry-primer-plano.webp" alt="Casa de Panehsy: Iru detrás de la mesa de trabajo y Zahra detrás del taburete, con las piernas visibles entre las patas" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-primer-plano.webp" alt="Casa de Panehsy: Panehsy, Iru y Zahra investigan con papiros detrás de la mesa de trabajo y del taburete" width="100%"></p>
 
 El panel de hitos incluye, solo para el Narrador, **las siete luces del altar**: seis con la marca de un cautivo, que se encienden cuando recupera su nombre, y una sin marca. Cuentan lo que ha ocurrido, no el tiempo:
 
-<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="El banquete con la barra de MR- Dirección, sus efectos de escena y el panel con las siete luces del altar y los hitos" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="El banquete con la barra de MR- Dirección y el panel con tres de las siete luces del altar encendidas y cuatro hitos marcados" width="100%"></p>
 
 ## 🌘 Ambiente y hitos
 
-<p align="center"><img src="docs/img/foundry-ambiente.webp" alt="Banquete en modo oscuro" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-ambiente.webp" alt="El banquete en modo oscuro, con los protagonistas en distintos ánimos" width="100%"></p>
 
 - **Ambiente** (menú de la barra): *claro, penumbra u oscuro* cambian a la vez la luz de la escena y el volumen del fondo musical, y se recuerdan por escena.
 - **Hitos de la investigación** (insignia abajo a la izquierda o **Alt+H**): doce descubrimientos sin spoilers que marca el Narrador. Toda la mesa ve el progreso y recibe un aviso con cada hito nuevo; sirven de pausa natural al cierre de una escena.
 
-<p align="center"><img src="docs/img/foundry-hitos.webp" alt="Panel de hitos con cuatro desbloqueados" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-hitos.webp" alt="Panel de hitos con cuatro desbloqueados sobre la Cámara del Pesaje" width="100%"></p>
 
 ## 🎓 Tutoriales guiados
 
 Tres recorridos nativos de Foundry (Configuración → MR · El Trono de la Sed → Tutoriales): **Narrador** (libros), **dirección de escena** (mover la barra, figuras con profundidad, ambiente y hitos) y **jugadores** (recuerdos e hitos).
 
-<p align="center"><img src="docs/img/foundry-tutorial.webp" alt="Tutorial de dirección de escena señalando la escala por profundidad" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-tutorial.webp" alt="Tutorial del Narrador presentando el Libro de los Muertos" width="100%"></p>
 
 ## 📖 Diarios, libros y fichas
 
@@ -113,7 +114,7 @@ Cada escena tiene su **diario de dirección**: el texto para leer en voz alta, l
 
 | | |
 |---|---|
-| <img src="docs/img/foundry-libro.webp" alt="Libro de los Muertos con pestañas"> | <img src="docs/img/foundry-altar.webp" alt="Altar de los siete nombres con las vasijas"> |
+| <img src="docs/img/foundry-libro.webp" alt="Libro de los Muertos con pestañas"> | <img src="docs/img/foundry-altar.webp" alt="Altar de los siete nombres con las vasijas de los cautivos"> |
 
 - **Libro de los Muertos** (Alt+B): campaña, altar de los siete nombres, protagonistas, documentos, panel de Neb-Sekhem y guía de uso.
 - **Libro de los Recuerdos** (Alt+M): los recuerdos de cada protagonista y sus estados oficiales.
@@ -126,7 +127,7 @@ Cinco héroes nativos con cuatro temas cada uno, mochila, relaciones y tema comp
 
 <p align="center"><img src="docs/img/manual.webp" alt="Portada y páginas interiores del Manual del Narrador" width="100%"></p>
 
-El **Manual del Narrador** (87 páginas), el **cuaderno de protagonistas** (10) y las **tarjetas de PNJ** (2) están escritos y maquetados como una gran campaña gótica: introducción con «Cómo describir el horror», capítulo del villano con sus metas y su forma de interpretarlo, lugares con clave (M1–M7, C1–C6, P1–P5) y bloques fijos *Qué hay · Qué quieren · Pistas · Desarrollo · Etiquetas · Riesgos*, tarjetas de personaje, acontecimientos especiales, seis finales, tablas aleatorias y la **Lectura de la Arena**, que cambia tres hechos de la partida para que no se repita. Texto justificado y guionado en español, cajas de lectura, planos grabados en piedra y documentos para entregar. Cada release incluye además las **tarjetas de PNJ recortables** (6 por A4, con retrato) y una **edición de imprenta** con 3 mm de sangrado.
+El **Manual del Narrador** (112 páginas), el **cuaderno de protagonistas** (11) y las **tarjetas de PNJ** (3) están escritos y maquetados como una gran campaña gótica: introducción con «Cómo describir el horror», capítulo del villano con sus metas y su forma de interpretarlo, lugares con clave (M1–M7, C1–C6, P1–P5) y bloques fijos *Qué hay · Qué quieren · Pistas · Desarrollo · Etiquetas · Riesgos*, tarjetas de personaje, acontecimientos especiales, seis finales, tablas aleatorias y la **Lectura de la Arena**, que cambia tres hechos de la partida para que no se repita. Texto justificado y guionado en español, cajas de lectura, planos grabados en piedra y documentos para entregar. Cada release incluye además las **tarjetas de PNJ recortables** (6 por A4, con retrato) y una **edición de imprenta** con 3 mm de sangrado.
 
 ## 🎵 Sonido al servicio de la voz
 
@@ -154,7 +155,7 @@ Necesitas **Foundry VTT v13 o v14** y el sistema oficial gratuito **mist-engine-
 https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/module.json
 ```
 
-**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.17.1 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada, la perspectiva de las figuras y sus 64 variantes de ánimo. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
+**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.18.1 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada, la perspectiva de las figuras y sus 64 variantes de ánimo. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
 
 Activa **MR · El Trono de la Sed** en un mundo del sistema. En un mundo vacío, acepta la importación que ofrece el Narrador; en un mundo existente, entra en **Configuración → MR · El Trono de la Sed → Libro de los Muertos → Importar la aventura**. Asigna cada protagonista a su jugador; la compañía ya está vinculada. Si instalas a mano, reemplaza la carpeta completa del módulo en lugar de mezclar archivos de dos versiones.
 
@@ -189,8 +190,16 @@ Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**.
 
 **The Throne of Thirst — The Court of the Nameless King** is a Spanish-language gothic horror adventure for **Legend in the Mist** in **Foundry VTT 13**: an open-length campaign for four or five players: three places that can be revisited and a fourth part for going home in between. There is no clock; pausing is free. In the desert city of Muhar people vanish, and then the memory that they ever existed vanishes too. A funeral without a name leads to a court under the sand, to a courteous prince, and to a scale that weighs a promise.
 
-It includes a 102-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, 21 licensed instrumental tracks (Kevin MacLeod, CC BY), 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
+It includes a 112-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, 21 licensed instrumental tracks (Kevin MacLeod, CC BY), 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
 
 **Moods.** With MR- Dirección 0.17.1+, 25 figures get **64 mood variants** (Combat, Investigate with papyri, Wounded, Joyful, and **Power** for the villains), framed exactly like the original token so feet and size never move. Each scene sets its mood (Combat on the jackal road, Investigate in Panehsy's house, Power at the coronation, Joyful at dawn) and the token HUD's mask button switches a figure's mood during play. **Foregrounds:** 40 objects in 9 interior scenes are cut out along their exact shape, with transparent gaps between table legs, so a figure behind a table shows its feet and everything the surface does not cover.
 
-Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.17.1+ recommended, which takes over scenes, music, per-scene effects, cast, handouts and mood variants in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.
+| | |
+|---|---|
+| <img src="docs/img/foundry-pesaje.webp" alt="The Weighing Chamber: Neb-Sekhem, Khety and Merit use their powers before the scale while the heroes fight"> | <img src="docs/img/foundry-coronacion.webp" alt="The coronation: Neb-Sekhem on the throne, Merit and Khety on the stairs, the court guards using their powers; the heroes scaled to the steps"> |
+| <img src="docs/img/foundry-dormitorio.webp" alt="The victims' dormitory: wounded and joyful captives, Zahra investigating with her papyrus and Khaem ready to fight"> | <img src="docs/img/foundry-primer-plano.webp" alt="Panehsy's house: three figures investigating with papyri behind the work table and the stool"> |
+| <img src="docs/img/foundry-animos.webp" alt="Mood variants window with the five heroes and their Combat, Investigate, Wounded and Joyful variants"> | <img src="docs/img/foundry-libro.webp" alt="The Book of the Dead, the Narrator's private panel"> |
+
+**Scenes you can zoom out of** (MR- Dirección 0.18.1): the mouse wheel shrinks the scene well below full screen. Scale was recalibrated against objects of known size (the coronation stairs, the funeral sarcophagus), and diagonal foreground objects are cut into strips with their own floor line.
+
+Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.18.1+ recommended, which takes over scenes, music, per-scene effects, cast, handouts and mood variants in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.

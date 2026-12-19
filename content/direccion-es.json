@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-trono-de-la-sed",
  "title": "MR · El Trono de la Sed",
- "version": "2.2.0",
+ "version": "2.2.1",
  "author": "Manu Romera",
  "license": "CC BY-NC-SA 4.0",
  "settings": {
@@ -356,7 +356,7 @@
       0.88
      ]
     ],
-    "k": 0.45,
+    "k": 0.6,
     "walk": [
      [
       [
@@ -3797,7 +3797,7 @@
    "stage": {
     "method": "manual",
     "mode": "horizon",
-    "eye": 0.58,
+    "eye": 0.4,
     "anchors": [
      [
       0.5,
@@ -3832,6 +3832,7 @@
       0.68
      ]
     ],
+    "k": 0.48,
     "walk": [
      [
       [
@@ -3872,7 +3873,7 @@
         0.8
        ]
       ],
-      "h": 0.2
+      "h": 0.17
      },
      {
       "quad": [
@@ -3893,7 +3894,7 @@
         0.54
        ]
       ],
-      "h": 0.17
+      "h": 0.15
      }
     ]
    }
@@ -4642,7 +4643,7 @@
       0.88
      ]
     ],
-    "k": 0.45,
+    "k": 0.6,
     "walk": [
      [
       [

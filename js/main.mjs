@@ -525,6 +525,7 @@ export function openMemories(actorId) {
 
 Hooks.once('init', () => {
   game.settings.register(MOD, 'imported', {scope:'world', config:false, type:Boolean, default:false});
+  game.settings.register(MOD, 'portada', {scope:'world', config:false, type:Boolean, default:false});
   game.settings.register(MOD,'privateKeys',{scope:'client',config:false,type:Object,default:{}});
   game.settings.register(MOD, 'registryId', {scope:'world', config:false, type:String, default:''});
   game.settings.register(MOD, 'offered', {scope:'client', config:false, type:Boolean, default:false});
@@ -553,7 +554,7 @@ Hooks.once('ready', async () => {
   game.modules.get(MOD).api = Object.freeze({openGMBook, openMemories, importAdventure, startTutorial,openSceneGuide,dispatchDirector});
   if (game.system.id !== 'mist-engine-fvtt') { ui.notifications.error(t('WrongSystem')); return; }
   globalThis.document?.body?.classList.toggle('mr-trono-piel',game.settings.get(MOD,'piel'));
-  if (game.user.isGM && game.settings.get(MOD,'imported')) await ponerPortada();
+  if (game.user.isGM && (!game.users.activeGM || game.users.activeGM.id === game.user.id)) await ponerPortada();
   await upgradeArtwork();
   if (globalThis.Scene) {
     try {await upgradeDirection();await upgradeEditorial();}
@@ -569,15 +570,19 @@ Hooks.once('ready', async () => {
   } else if (game.user.isGM && game.settings.get(MOD,'imported')) await ensureRegistry();
 });
 
-/** Portada y descripción del mundo, solo si el mundo no tiene ya las suyas (pantalla de unirse). */
+/** Portada y descripción del mundo (pantalla de unirse y tarjeta del mundo). La primera vez que el Trono está activo en un mundo
+ *  se pone la suya, salvo que el fondo ya sea del Trono; después se respeta lo que el Narrador elija. */
 async function ponerPortada(){
-  const cambios={};
-  // El mundo nuevo hereda el fondo del sistema: eso también se sustituye; una portada elegida por el Narrador, no.
-  if(!game.world.background||game.world.background===game.system.background)cambios.background=`modules/${MOD}/assets/portada-mundo.webp`;
+  const cambios={},propia=`modules/${MOD}/`,bg=game.world.background??'';
+  if(!game.settings.get(MOD,'portada')&&!bg.startsWith(propia))cambios.background=`${propia}assets/portada-mundo.webp`;
   if(!game.world.description?.trim())cambios.description=t('WorldDescription');
-  if(!Object.keys(cambios).length)return;
-  try{await foundry.utils.fetchJsonWithTimeout(foundry.utils.getRoute('setup'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'editWorld',id:game.world.id,...cambios})});}
-  catch(e){console.warn(`${MOD} | portada del mundo`,e);}
+  if(Object.keys(cambios).length){
+    try{
+      const r=await foundry.utils.fetchJsonWithTimeout(foundry.utils.getRoute('setup'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'editWorld',id:game.world.id,...cambios})});
+      if(r?.error)throw new Error(r.error);
+    }catch(e){console.warn(`${MOD} | portada del mundo`,e);return;}
+  }
+  if(!game.settings.get(MOD,'portada'))await game.settings.set(MOD,'portada',true);
 }
 Hooks.once('init',()=>{registerPresentation();registerDirector();registerHitos();registrarPrimerPlano();});
 // MR- Dirección: si está activa, el Trono le entrega su paquete (escenas, música, efectos por escena, reparto, ayudas y perspectiva)
