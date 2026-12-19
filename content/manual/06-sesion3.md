@@ -91,6 +91,15 @@ Neb-Sekhem llega por el arco superior cuando sabe que el cofre está abierto: un
 
 El vampiro ofrece liberar todos los nombres que sigan cautivos a cambio de que cierren el cofre y le entreguen los testimonios. Puede cumplir la primera parte si se estructura un intercambio verificable. Los héroes pueden exigir liberar uno a uno antes de entregar nada, reservar una copia o imponer una custodia compartida. Neb intenta buscar una cláusula que conserve su dominio, pero no obtiene derecho a incumplir una acción ya completada porque sea el antagonista.
 
+:::caja Palancas en caliente · qué ofrece Neb según el tablero
+| Estado al abrir P4 | Qué busca Neb primero | Concesión real que acepta |
+|---|---|---|
+| **Siguen los dos sellos en pie** | Romper uno sin perder el control ceremonial | Libera a un cautivo de inmediato para demostrar buena fe si cierran el cofre |
+| **Solo resiste el sello de Merit** | Aislar o desmentir el testimonio vivo | Ofrece salida segura para todos menos la copia o la pluma que él señale |
+| **Merit no está presente** | Ganar tiempo para que la corte retenga el cofre | Propone pacto por escrito; si los héroes conservan una prueba, sigue obligado |
+| **Khety retenido como testigo** | Que el sacerdote calle o vuelva a su sitio | Acepta negociar primero la entrega del cuerpo de Khety antes que el cofre |
+:::
+
 **El Primer Gesto.** Si los héroes atacan, la corte entera se inclina; la sombra del héroe que golpea se arrodilla (*sombra-arrodillada-2*) y Neb-Sekhem baja la mirada hacia él con una curiosidad infinita. **Cómo permitir que el rey pierda.** No puede ser destruido sin el corazón, pero sí inmovilizado, apartado del cofre, privado de la iniciativa o retenido mientras otros evacuan. Distingue eliminarlo de obligarle a ceder terreno, y concede lo segundo cuando lo ganen.
 
 **«Dejadlos pasar».** Si el grupo se ha ganado la salida y el príncipe sigue presente:
@@ -120,9 +129,9 @@ Si la conversación termina en violencia, describe una amenaza concreta: soplar 
 ### Tres actos, tres obstáculos
 La coronación es una **secuencia de acción en tres actos**; cada acto se puede interrumpir y cada interrupción cambia el siguiente. Resuelve la oposición con el desafío **La coronación** y los de sus servidores. Retirar un requisito decisivo —la vasija, la víctima, el oficiante— puede bastar antes de alcanzar el límite.
 
-1. **Nombrar.** El oficiante pronuncia el nombre ante testigos. *Interrumpir:* hablar más alto que él (Seneb), arrancarle la lectura (Zahra), poner otro nombre en su lugar. Los **Borrados** rodean el altar para protegerlo.
-2. **Atraer.** La respuesta del nombre se desliza hacia la vasija. *Interrumpir:* retirar la vasija (Neset), interponerse (Khaem), mostrar el símbolo que anula el sello (Iru). Las **Plañideras** gimen y desorientan.
-3. **Sellar.** La vasija se encaja en la ranura. *Interrumpir:* romper el soporte, liberar a la persona o cerrar el cofre. Los **Pesadores** avanzan.
+1. **Nombrar.** El oficiante pronuncia el nombre ante testigos. *Interrumpir:* hablar más alto que él (Seneb), arrancarle la lectura (Zahra) o poner otro nombre en su lugar. *Sin especialista:* cualquier héroe puede romper la línea de visión, volcar un brasero o nombrar en voz alta a otra persona del cuarto para confundir al oficiante. *Si solo se frena a medias:* el rito se detiene un turno y los **Borrados** rodean el altar para protegerlo.
+2. **Atraer.** La respuesta del nombre se desliza hacia la vasija. *Interrumpir:* retirar la vasija (Neset), interponerse (Khaem) o mostrar el símbolo que anula el sello (Iru). *Sin especialista:* usar una tela mojada, un objeto personal de la víctima o una cuerda para desplazar el recipiente fuera del haz de las cintas. *Si solo se frena a medias:* el nombre oscila entre la víctima y el barro, y las **Plañideras** gimen y desorientan.
+3. **Sellar.** La vasija se encaja en la ranura. *Interrumpir:* romper el soporte, liberar a la persona o cerrar el cofre. *Sin especialista:* calzar la ranura con piedra o madera, cortar las cintas o sacar a la víctima del alcance del altar. *Si solo se frena a medias:* la tapa queda desencajada y los **Pesadores** avanzan para asegurarla antes del golpe final.
 
 **Neb-Sekhem no combate: atiende.** No ataca al grupo; **ordena**. Por cada acto interrumpido, el príncipe da una orden a un tipo de muerto. Si el nombre ya estaba extraído o el recipiente ya encajado, empieza por el primer acto pendiente.
 

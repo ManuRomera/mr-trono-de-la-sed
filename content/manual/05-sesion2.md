@@ -79,6 +79,10 @@ Los servidores no impiden que los héroes se levanten, pero Neb pregunta por qu�
 2. **Intimidad.** Dirige una tentación a un héroe y deja intervenir a otro. **No hace falta presentar las cinco en esta cena:** reserva alguna para otro encuentro (en el umbral, en la galería, por escrito en Muhar). Neb pregunta al compañero si está dispuesto a negar el alivio ofrecido. El objetivo es que los héroes se hablen entre ellos, no que respondan solo al villano.
 3. **Precio.** Pide el escarabajo, la pluma o la séptima vasija; si no los tienen, solicita que no lean la inscripción de la galería. Expresa la condición con la claridad suficiente para poder rechazarla.
 
+:::caja Ritmo del banquete · repartir las cinco tentaciones
+Abre **una o dos** tentaciones en esta mesa y traslada el resto a escenas donde el jugador no quede como público: la de **Zahra** o **Iru** funciona por carta o tablilla en Muhar; la de **Khaem** encaja en el umbral de la cámara; la de **Seneb**, frente a la galería de los rostros borrados; la de **Neset**, al recoger o transportar la vasija. Tras cada oferta, lanza una pregunta al compañero que menos ha hablado: *«Tú lo has oído: ¿qué precio te parece justo pagar para que no se lleve eso?»* (ver reparto completo en Apéndice C).
+:::
+
 Al concluir, deja que los héroes elijan entre investigar, exigir ver a los cautivos, retirarse o negociar. La cena está lograda si han tomado una decisión informada sobre su anfitrión, aunque no hayan descubierto todos los secretos. Si se marchan sin decir nada, los platos quedan enfriándose: no hay más castigo.
 
 **Demostración de poder.** Cuando los héroes se sientan, Neb recita, palabra por palabra, lo último que cada uno dijo desde que pisó la escalera del pozo: «No os asustéis. Hace mucho que aprendí a escuchar». Lo anterior no lo sabe; si quiere aparentarlo, pregunta como quien afirma: «¿Seguís guardando un sitio para él?». Si alguien lo ataca, insulta o le da la espalda, **la corte se inclina** (servidores, Borrados y lámparas) y la sombra del héroe se arrodilla (*sombra-arrodillada-2*). Él no se mueve.

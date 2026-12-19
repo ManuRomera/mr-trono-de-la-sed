@@ -366,11 +366,11 @@ h1,h2,h3,h4{break-after:avoid;text-align:left;margin:0}
 .cols{column-count:2;column-gap:9mm;column-fill:balance}
 .cols>p:first-of-type::first-letter{font:900 41pt/.82 Cin;color:var(--ruby);float:left;margin:1.4mm 1.6mm -1mm 0}
 h2{font-variant:small-caps;font-weight:700;font-size:14.5pt;letter-spacing:.045em;line-height:1.12;color:var(--ruby);
- margin:5mm 0 2.4mm;padding-bottom:1.2mm;border-bottom:.3mm solid var(--gold);position:relative}
+ margin:5mm 0 2.4mm;padding-bottom:1.2mm;border-bottom:.3mm solid var(--gold);position:relative;break-after:avoid;page-break-after:avoid}
 h2 .key{font:700 11.5pt/1 "EBG";letter-spacing:.06em;background:var(--ruby);color:var(--paper);padding:.9mm 2.2mm .7mm;margin-right:2.6mm;border-radius:.7mm;font-variant:normal;display:inline-block;transform:translateY(-.4mm)}
 h2 .time{font:italic 400 9pt "EBG";font-variant:normal;letter-spacing:.02em;color:#6b5c4b;float:right;margin-top:1.2mm}
 h2.first{margin-top:0}
-h3{font:700 11pt "EBG";font-variant:small-caps;letter-spacing:.06em;color:#4c2a36;margin:3.4mm 0 1.2mm}
+h3{font:700 11pt "EBG";font-variant:small-caps;letter-spacing:.06em;color:#4c2a36;margin:3.4mm 0 1.2mm;break-after:avoid;page-break-after:avoid}
 h4{font:700 10.4pt "EBG";font-variant:small-caps;letter-spacing:.07em;color:var(--ruby);margin:0 0 1.6mm}
 blockquote{margin:2.4mm 0 3.4mm;padding:2.6mm 3.4mm 1mm 4.2mm;background:rgba(113,52,71,.075);border-left:1.3mm solid var(--ruby);
  font-size:10.2pt;line-height:1.38;break-inside:auto;color:#2b2830}
@@ -419,7 +419,8 @@ figure.cut.right{float:right;margin:0 0 1mm 4mm}
 .stat{break-inside:auto;border-top:.5mm solid var(--ruby);padding-top:1.4mm;margin-top:2.4mm}
 .stat h3{font-size:12.4pt;margin:0 0 1mm}
 .stat p{margin:0 0 1mm;font-size:9.6pt;line-height:1.3}
-.handout{break-inside:avoid;background:#efe3c8;border:.3mm solid #b49a68;box-shadow:inset 0 0 8mm rgba(120,84,30,.22);padding:3.4mm 4.4mm 1.4mm;margin:0 0 4mm;font-size:10.8pt;font-style:italic;line-height:1.42}
+.stat .st{font-style:italic;font-weight:700;color:var(--ruby)}
+.handout{break-inside:avoid;page-break-inside:avoid;background:#efe3c8;border:.35mm dashed #9d8c70;box-shadow:inset 0 0 8mm rgba(120,84,30,.22);padding:3.6mm 4.6mm 1.8mm;margin:0 0 5mm;font-size:10.8pt;font-style:italic;line-height:1.42}
 .handout h4{text-align:center;font-style:normal;letter-spacing:.14em}
 .handout p{text-align:left;margin-bottom:2mm}
 '''
@@ -453,7 +454,7 @@ def cover_html(kind):
 def back_html():
     story = load('content/narrative.json'); f = web_image('scene-amanecer', 1600)
     return (f'<div class="back"><img class="bg" src="{f}" alt=""><div class="veil"></div><div class="in"><h2>Nadie debería ser una ausencia</h2>'
-            f'<p>{html.escape(story["publicationBlurb"])}</p><p class="meta">AVENTURA DE HORROR GÓTICO · 4–5 PROTAGONISTAS · TRES SESIONES</p></div>'
+            f'<p>{html.escape(story["publicationBlurb"])}</p><p class="meta">AVENTURA DE HORROR GÓTICO · 4–5 PROTAGONISTAS · DURACIÓN ABIERTA</p></div>'
             '<img class="logo" src="brand/MR_11_Formal_Marfil_Transparente.png" alt="Manu Romera · Digital RPG Design">'
             '<div class="url">github.com/ManuRomera/mr-trono-de-la-sed · CC BY-NC-SA 4.0</div></div>')
 
@@ -520,6 +521,10 @@ def hero_sheet(a, secrets, first=False):
             f'<div class="themes">{cells}</div>'
             f'<p class="foot"><b>Equipo.</b> {html.escape(eq)}<br><b>Relación con {html.escape(rel.get("companion", ""))}.</b> {html.escape(rel.get("relationshipTag", ""))}</p></section>')
 
+def clean_status_tags(text):
+    """Convierte comandos Foundry [/sn estado-N] en texto legible para el PDF impreso."""
+    return re.sub(r'\[/sn\s+([^\]]+)\]', lambda m: f'<span class="st">{html.escape(m.group(1))}</span>', str(text))
+
 def stat_blocks(actors):
     out = ''
     for a in actors:
@@ -529,10 +534,10 @@ def stat_blocks(actors):
         if s.get('shortDescription'): out += f'<p>{html.escape(s["shortDescription"])}</p>'
         for lim in s.get('limits', []): out += f'<p><b>{html.escape(lim["name"])} {html.escape(str(lim["value"]))}.</b> {html.escape(lim.get("consequence", ""))}</p>'
         for asp in s.get('mightyAspects', []): out += f'<p><b>Might.</b> {html.escape(asp.get("level", ""))} · {html.escape(asp.get("aspect", ""))}</p>'
-        for f in s.get('specialFeatures', []): out += f'<p><b>{f["name"]}.</b> {f["description"]}</p>'
+        for f in s.get('specialFeatures', []): out += f'<p><b>{f["name"]}.</b> {clean_status_tags(f["description"])}</p>'
         for t in s.get('threatsAndConsequences', []):
-            out += f'<p><b>{t["name"]}.</b> {t.get("description", "")}</p>'
-            for x in t.get('list', []): out += f'<p>• {x}</p>'
+            out += f'<p><b>{t["name"]}.</b> {clean_status_tags(t.get("description", ""))}</p>'
+            for x in t.get('list', []): out += f'<p>• {clean_status_tags(x)}</p>'
         out += '</div>'
     return out
 
@@ -610,7 +615,13 @@ def locate(pdf, chapters, start=2):
         if p is not None: pages[c['id']] = p + 1; cur = p
         for i, s in enumerate(c['sections']):
             t2 = re.sub(r'\s+·\s+.*$', '', s['title']) if re.match(r'^[A-Z]\d+', s['title']) else s['title']; m = re.match(r'^([A-Z]\d+[a-z]?)\.\s+(.*)$', t2)
-            p = find(m.group(2) if m else t2, cur)
+            if m:
+                key_re = re.compile(r'\b' + re.escape(m.group(1).lower()) + r'\b')
+                q = re.sub(r'\s+', ' ', m.group(2)).lower()
+                p = next((j for j in range(cur, len(texts)) if q in texts[j] and key_re.search(texts[j])), None)
+                if p is None: p = find(q, cur)
+            else:
+                p = find(t2, cur)
             if p is not None: pages[f'{c["id"]}-{i}'] = p + 1; cur = p
     return pages
 
@@ -625,6 +636,29 @@ def closing_html():
             '<p>Instala mist-engine-fvtt 14.5.4 en Foundry v13 o v14. Con MR- Dirección activa, su barra lleva escenas, música, efectos y reparto del Trono. Descomprime el módulo en Data/modules y actívalo en un mundo del sistema; acepta la importación en un mundo vacío o usa Configuración → MR · El Trono de la Sed → Libro de los Muertos → Importar la aventura. La barra del Narrador, los diarios de escena, las listas de audio y las fichas nativas se enlazan desde esa importación.</p>'
             '<h3>Banda sonora instrumental</h3><p style="font-size:9.6pt">Música de Kevin MacLeod (incompetech.com), Creative Commons Attribution 4.0. Edición: recorte, bucle y normalización.</p>' + music + notice + '</div></div>')
 
+def add_bookmarks(pdf, chapters, pages):
+    """Añade marcadores navegables (TOC) al PDF a partir de las páginas localizadas."""
+    import fitz
+    toc = []
+    for c in chapters:
+        pg = pages.get(c['id'])
+        if pg:
+            label = f'{c["num"]} · {re.sub(r"<[^>]+>", "", c["title"])}' if c.get('num') else re.sub(r'<[^>]+>', '', c['title'])
+            toc.append([1, label, pg])
+        for i, s in enumerate(c['sections']):
+            if re.match(r'^[A-Z]\d+', s['title']) or c.get('toc') == 'all':
+                spg = pages.get(f'{c["id"]}-{i}')
+                if spg:
+                    toc.append([2, re.sub(r'\s+·\s+.*$', '', s['title']) if re.match(r'^[A-Z]\d+', s['title']) else s['title'], spg])
+    if not toc:
+        return
+    d = fitz.open(pdf)
+    d.set_toc(toc)
+    tmp = pdf.with_suffix('.toc.pdf')
+    d.save(tmp, garbage=3, deflate=True)
+    d.close()
+    tmp.replace(pdf)
+
 def build_manual(name='El-Trono-de-la-Sed-Manual'):
     chapters = [c for c in load_chapters(True) if c.get('audience', 'gm') != 'players']
     story = load('content/narrative.json'); actors = load('content/actors.json'); secrets = load('content/personal-secrets.json')
@@ -637,7 +671,7 @@ def build_manual(name='El-Trono-de-la-Sed-Manual'):
     body += [hero_sheet(a, secrets) for a in heroes[1:]]
     body.append('<div class="chapter"><div class="head" data-run="SECRETOS DE LOS PROTAGONISTAS"><div class="num">APÉNDICE E</div><h1 id="secrets">Secretos de los protagonistas</h1><div class="sub">Entrégalos de uno en uno. Cada participante decide cuándo compartir el suyo.</div></div><div class="cols">' +
                 ''.join(f'<h3>{a["name"]}</h3><blockquote><p>{html.escape(secrets[a["name"]])}</p></blockquote>' for a in heroes) + '</div></div>')
-    body.append('<div class="chapter"><div class="head" data-run="DESAFÍOS Y AMENAZAS"><div class="num">APÉNDICE F</div><h1 id="stats">Desafíos y amenazas</h1><div class="sub">Un límite expresa una forma de superar la oposición, no puntos de golpe. Usa el estado que corresponda a la vía elegida.</div></div><div class="cols">' + stat_blocks(actors) + '</div></div>')
+    body.append('<div class="chapter"><div class="head" data-run="DESAFÍOS Y AMENAZAS"><div class="num">APÉNDICE F</div><h1 id="stats">Desafíos y amenazas</h1><div class="sub">Un límite expresa una forma de superar la oposición, no puntos de golpe. Los estados propuestos aparecen destacados en cursiva y color rubí para que puedas aplicarlos con el método nativo del sistema.</div></div><div class="cols">' + stat_blocks(actors) + '</div></div>')
     pres = load('content/presentations.json')
     body.append('<div class="chapter"><div class="head" data-run="ROSTROS ANTE LA LÁMPARA"><div class="num">APÉNDICE G</div><h1 id="faces">Rostros ante la lámpara</h1><div class="sub">Lecturas de presentación. Léelas solo cuando esa persona entre en escena y adapta gestos, heridas y compañía a lo ocurrido.</div></div><div class="cols">' +
                 ''.join(f'<h2>{html.escape(n)}</h2><blockquote>' + ''.join(f'<p>{p}</p>' for p in ps) + '</blockquote>' for n, ps in pres.items()) + '</div></div>')
@@ -654,7 +688,9 @@ def build_manual(name='El-Trono-de-la-Sed-Manual'):
     def doc(pages):
         return fill_pages(cover_html('Manual del Narrador') + front.replace('@@TOC@@', toc_html(book_chapters, pages)) + ''.join(body), pages)
     pdf = render(doc(None), name)
-    pdf = render(doc(locate(pdf, book_chapters)), name)
+    pages = locate(pdf, book_chapters)
+    pdf = render(doc(pages), name)
+    add_bookmarks(pdf, book_chapters, locate(pdf, book_chapters))
     return pdf
 
 def build_players():
