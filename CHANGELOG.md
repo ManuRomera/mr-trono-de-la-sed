@@ -1,5 +1,20 @@
 # Cambios
 
+## 2.2.2 — 19 de diciembre de 2026
+
+- **Manual del Narrador revisado con `mr-narrativa-rol`:**
+  - **Sin comandos `[/sn ...]` crudos en Apéndice F:** el PDF transforma las 32 etiquetas de estado a texto legible en cursiva y color rubí, conservando intacto `content/actors.json` para Foundry VTT.
+  - **Contraportada unificada:** `DURACIÓN ABIERTA`, coherente con la introducción y la edición breve.
+  - **Marcadores PDF navegables (`TOC`):** 74 entradas jerárquicas generadas automáticamente para capítulos, escenas `M/C/P/V`, tablas y apéndices.
+  - **Índice de `C5. La sala de las vasijas` corregido (pág. 52):** `break-after: avoid` en `h2`/`h3` y búsqueda por clave exacta en `locate()`.
+  - **Ayudas de Apéndice H aisladas:** borde discontinuo de recorte y salto seguro entre piezas.
+- **Reestructuración narrativa y de dirección en el manual y los diarios de Foundry:**
+  - **C2 (Banquete):** recuadro *«Ritmo del banquete · repartir las cinco tentaciones»* con propuesta de reparto y pregunta para devolver el foco al resto de la mesa.
+  - **P4 (El príncipe pierde la cortesía):** tabla *«Palancas en caliente»* según cuántos sellos siguen en pie, si Merit está presente y si Khety fue retenido como testigo.
+  - **P5 (Coronación):** vía **sin especialista** y efecto **si solo se frena a medias** en los tres actos (*Nombrar*, *Atraer*, *Sellar*).
+
+**English.** **Narrator's Manual reviewed with `mr-narrativa-rol`:** all 32 raw `[/sn ...]` commands in Appendix F are rendered as clean italic ruby status tags in the PDF while keeping `content/actors.json` untouched for Foundry VTT; the back cover now reads *Open duration* (`DURACIÓN ABIERTA`); 74 hierarchical PDF bookmarks are generated automatically; Appendix H handouts have dashed cut-out borders; and the index entry for `C5. La sala de las vasijas` now points to page 52 with orphan-free headings. **Narrative & GM usability improvements (synced into Foundry journals):** *Banquet pacing* box in C2, *Live leverage* table in P4, and *No-specialist* / *partial interruption* options for every act of P5.
+
 ## 2.2.1 — 19 de diciembre de 2026
 
 - **Portada del mundo también en mundos que ya existían.** Antes solo se ponía al importar la aventura en un mundo con el fondo del sistema, así que en un mundo con otro fondo se seguía viendo ese. Ahora se pone una vez en cualquier mundo con el módulo activo; si el Narrador elige después otro fondo, se respeta.
