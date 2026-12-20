@@ -1,5 +1,19 @@
 # Cambios
 
+## 2.2.3 — 20 de diciembre de 2026
+
+- **Coherencia de pistas, ayudas y referencias (`mr-narrativa-rol`):**
+  - **Resguardo del archivo funerario (`Apéndice H` y ayuda de Foundry):** incluye en el dorso la prueba doméstica citada en `M1`, `M2` y la matriz de pistas (*«El de las manos de barro devuelve el pan duro. Mojadlo antes»*).
+  - **Invitación a cenar (`M7` y `Apéndice H`):** texto unificado y sin hora fija, coherente con la regla «sin reloj».
+  - **Casa de Nefru (`M4`, lecturas y ficha de actor):** sustituida la sandalia infantil sin vínculo por una taza astillada del mismo barro que el plato vacío, evitando confusiones con Khety (Nebu) y Henut (Dedi).
+  - **Tapas de vasijas (`C5` y `Apéndice B`):** asignadas las dos tapas restantes —Paser (tapa de carnero) y Hori (tapa de máscara humana)—.
+  - **Plano de la Corte y colofón:** el pie del plano indica `L` (Laberinto) y `C1b` (umbral exterior), y el colofón corrige la cuenta de música (*veintiún temas*).
+- **Dirección en mesa y diales opcionales:**
+  - **Apéndice C:** nueva sección *«Si tu mesa pide un filo más duro»* con tres diales opcionales y declarados para mesas que busquen un horror gótico más áspero sin añadir reloj oculto.
+  - **Escenas `M4`, `M6`, `C5`, `P1`, `P2` y `P6`:** redacción aligerada para consulta rápida en caliente.
+
+**English.** **Clue, handout and reference consistency (`mr-narrativa-rol`):** added the missing dry-bread note (*«El de las manos de barro devuelve el pan duro. Mojadlo antes»*) to the *Funeral Archive Receipt* handout; unified the dinner invitation across `M7` and Appendix H with no fixed time; replaced the unexplained child's sandal in Nefru's house (`M4`, readings and actor sheet) with a chipped clay cup; assigned the remaining canopic lids to Paser (ram) and Hori (human mask); clarified `L` and `C1b` in the Court map caption; fixed the music track count (*21 tracks*) in `NOTICE.md`; added optional sharper-horror dials in Appendix C; and trimmed repetitive GM caveats inside live scenes.
+
 ## 2.2.2 — 19 de diciembre de 2026
 
 - **Manual del Narrador revisado con `mr-narrativa-rol`:**

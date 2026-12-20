@@ -147,6 +147,13 @@ El objeto de Neset se refleja en una recompensa del banquete: la diferencia entr
 
 Después de una recuperación, cada respuesta regresa de forma favorable: otra persona recuerda la frase, reconoce la señal, devuelve el objeto, respeta el silencio de una canción o lee la copia. Así los vínculos no existen solo para que el vampiro los utilice.
 
+## Si tu mesa pide un filo más duro
+Por defecto, la aventura prioriza el cuidado y las decisiones conscientes sobre la pérdida irreversible. Si tu grupo busca un horror gótico más áspero, acuerda al empezar uno o varios de estos tres diales opcionales (sin añadir nunca un reloj oculto):
+
+- **La sed que silencia.** Permite que *sed* o *voz-seca* alcance el nivel **5**: el héroe pierde temporalmente la voz y no puede pronunciar nombres ni fórmulas hasta beber agua traída de Muhar o aceptar un cuenco del anfitrión.
+- **Costes que dejan huella.** Un fallo grave en la huida del dormitorio[[C4b]] o en El cincel[[C6]] tiene una consecuencia duradera visible: un soporte del testimonio se daña de verdad o un cautivo sufre una secuela de fatiga que requiere reposo en superficie antes de volver a actuar.
+- **Iniciativa ante avisos ignorados.** Cuando la mesa reciba una advertencia explícita y decida dejarla sin respuesta —por ejemplo, una copia del testimonio expuesta o un acceso sin vigilar—, Neb-Sekhem ejecuta una jugada concreta que altera el tablero antes de la siguiente visita y deja un rastro comprobable.
+
 ## Edición breve para otras mesas
 Si una mesa quiere una partida cerrada en una o dos noches, junta las voces y los lugares sin quitar las decisiones. **Primera noche:** vínculos y premisa, funeral, una escena conjunta en el archivo (Tia lleva allí sus cuentas y Nefru llega buscando a Henut), Serekh, cortejo y pozo; entra al banquete al final, presenta dos tentaciones e invita al resto a intervenir.
 

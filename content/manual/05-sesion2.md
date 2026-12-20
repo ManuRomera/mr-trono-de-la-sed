@@ -10,7 +10,7 @@ La corte es un solo edificio y aprovecha su arquitectura: un vestíbulo que ofre
 
 Se puede bajar varias veces. La primera suele ser la cena; las siguientes, visitas con una intención: sacar a alguien, copiar la inscripción, abrir una vasija ante su dueño, hablar con un servidor. Cada vez, pregunta por dónde entran, con quién y qué quieren conseguir. La corte recuerda lo que pasó en la visita anterior.
 
-@@fig mapa-corte-piedra full cap="La Corte de las Siete Lenguas, grabado de orientación sobre piedra. 1 Vestíbulo · 2 Banquete · 3 Galería · 4 Dormitorio · 5 Vasijas · 6 Inscripción · 7 Cámara del Pesaje. Los huecos en los muros son accesos; el plano no tiene escala métrica y no revela ninguna puerta secreta."
+@@fig mapa-corte-piedra full cap="La Corte de las Siete Lenguas, grabado de orientación sobre piedra. 1 Vestíbulo · 2 Banquete · 3 Galería · 4 Dormitorio · 5 Vasijas · 6 Inscripción · 7 Cámara del Pesaje. El Laberinto (L) conduce al vestíbulo y el umbral (C1b) queda en su acceso exterior. Los huecos en los muros son accesos; el plano no tiene escala métrica y no revela ninguna puerta secreta."
 
 ## L. Los corredores del Laberinto · descenso {slug=laberinto}
 > La arena deja de crujir. El cambio resulta pequeño y absoluto: donde antes cada paso tenía un sonido, ahora las suelas encuentran piedra húmeda y un eco corto, pegado a los tobillos. Los muros estrechan la luz de las lámparas. En sus relieves quedan manos cargadas de ofrendas, pájaros de alas abiertas, cuerpos vueltos hacia una figura principal. Los rostros han sido retirados a golpes de cincel; en algunos aún se distingue el borde de una mejilla bajo las marcas.
@@ -194,13 +194,13 @@ Cuando los héroes saquen a cautivos del dormitorio y alguien de la corte lo not
 >
 > Hay un séptimo lugar reservado. Su contorno limpio rompe la suciedad de la repisa; la piedra no ha sido tocada por años de polvo. Los soportes forman una disposición deliberada: seis presencias alrededor de una ausencia preparada. Desde fuera llega un paso amortiguado. En la sala, el leve raspado continúa con la paciencia de alguien que todavía intenta terminar una palabra.
 
-**Qué hay.** En seis nichos se conservan los nombres. El séptimo está vacío salvo que la séptima vasija haya llegado aquí por hechos jugados o por la Lectura A (resultado **4**). Las marcas: **Paser**, una espiral de torno alfarero; **Kasa**, una cuerda trenzada y tapa de chacal; **Tamerit**, hojas medicinales y tapa de ibis; **Beset**, dos anillos enlazados y tapa de gata; **Dedi**, un candil y tapa de halcón; **Hori**, dos cálamos cruzados.
+**Qué hay.** En seis nichos se conservan los nombres. El séptimo está vacío salvo que la séptima vasija haya llegado aquí por hechos jugados o por la Lectura A (resultado **4**). Las marcas: **Paser**, una espiral de torno alfarero y tapa de carnero; **Kasa**, una cuerda trenzada y tapa de chacal; **Tamerit**, hojas medicinales y tapa de ibis; **Beset**, dos anillos enlazados y tapa de gata; **Dedi**, un candil y tapa de halcón; **Hori**, dos cálamos cruzados y tapa de máscara humana.
 
-Sus nombres pueden leerse al iluminar las bases con luz lateral. No exijas acertar un acertijo para saber qué vasija corresponde a quién. Para llegar aquí desde la galería hay que cruzar la cámara que pesa[[C5b]].
+Sus nombres pueden leerse al iluminar las bases con luz lateral. Para llegar aquí desde la galería hay que cruzar la cámara que pesa[[C5b]].
 
 **Abrir una vasija.** Una apertura en calma, con su dueño, su nombre y un recuerdo verdadero, devuelve una identidad, y su lámpara del altar se enciende. Puede repetirse con cada persona sin una tirada por cabeza. Bajo oposición, resuelve la acción necesaria para hacerlo a tiempo.
 
-Quien pronuncia el nombre oye un fragmento y puede elegir conservarlo: no pierde un recuerdo propio a cambio. Si Neb interviene, ofrece una consecuencia como *voz-confundida* o la sed de su copa, con la reacción prevista por el sistema; aplicar consecuencias no significa que el nombre liberado vuelva a quedar atrapado por defecto.
+Quien pronuncia el nombre oye un fragmento y puede elegir conservarlo sin perder un recuerdo propio. Si Neb interviene, aplica *voz-confundida* o la sed de su copa con la reacción prevista por el sistema; el nombre liberado permanece libre salvo causa directa.
 
 **Llevarse una vasija cerrada.** Se puede transportar cerrada hasta su dueño y abrirla en casa. Advierte que llevar un nombre ajeno hace sonar la balanza de la cámara que pesa[[C5b]] si se cruza por allí: pueden pasarla otra persona, elegir la lavandería o asumir el riesgo. Explícalo también a la persona rescatada, que puede preferir bajar ella misma a buscarla. Si la vasija se rompe, la búsqueda del nombre sigue siendo jugable.
 

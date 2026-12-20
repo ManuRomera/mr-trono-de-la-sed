@@ -95,15 +95,15 @@ Si Seneb canta el fragmento soñado o Iru muestra el símbolo del escarabajo, el
 @@fig nefru left w=28mm
 > En el dintel hay seis rayas de carbón. La más reciente ha dejado polvo negro sobre el marco y una huella donde alguien vuelve a tocarla. Nefru abre apenas lo necesario para veros las manos. Lleva vendas limpias sobre un hombro; de la casa sale olor a hierbas machacadas, ropa húmeda y una sopa que lleva demasiado rato junto a las brasas. Antes de dejaros entrar, apoya dos dedos sobre la última raya.
 >
-> La habitación está ordenada con una obstinación doméstica. Dos platos, dos vasos, una esterilla doblada de forma que no estorbe el paso. Uno de los platos conserva el brillo liso de las cosas que nadie utiliza. Bajo un banco asoma una sandalia infantil; Nefru la endereza con el pie al advertir vuestra mirada, pero no da ninguna explicación.
+> La habitación está ordenada con una obstinación doméstica. Dos platos, dos vasos, una esterilla doblada de forma que no estorbe el paso. Uno de los platos conserva el brillo liso de las cosas que nadie utiliza. Junto a la pared hay una taza astillada del mismo barro que el plato vacío; Nefru la vuelve hacia la sombra al advertir vuestra mirada, pero no da ninguna explicación.
 >
 > Se acerca a la mesa y pasa el pulgar por un brazalete trenzado. El gesto parece anterior a la decisión de hacerlo. Durante un momento solo se oye la cuchara que golpea el borde de la olla. «Si mañana os digo que siempre he vivido sola, no me creáis.» Os mira uno a uno hasta comprobar que la habéis oído. Aún no retira la mano del brazalete.
 
 **Qué hay.** **Nefru** conserva fragmentos de **Beset** gracias a un brazalete trenzado que ambas repararon durante una enfermedad. No es inmune ni elegida por una profecía: cada vez que reconoce el nudo recuerda una discusión concreta y puede sostener unos instantes la existencia de su hermana. Ha visto a Khety salir del pozo con una mano herida y ha oído respiraciones en los palanquines de un traslado anterior.
 
-**La advertencia.** Cuenta que Henut le enseñó una mancha azul en la ropa del sacerdote y que Khety preguntó después si la lavandera vivía sola. «Eso no es una pregunta de un médico. Es la pregunta de un hombre que quiere que nadie note una ausencia.» **Advierte de forma inequívoca que Henut corre peligro.** Los héroes pueden llevarla al archivo, dejarla con Tia y un guardia de confianza, pedir protección a Serekh o acompañarla ellos. Explica los riesgos de cada opción sin convertir ninguna en un castigo oculto.
+**La advertencia.** Cuenta que Henut le enseñó una mancha azul en la ropa del sacerdote y que Khety preguntó después si la lavandera vivía sola. «Eso no es una pregunta de un médico. Es la pregunta de un hombre que quiere que nadie note una ausencia.» **Advierte de forma inequívoca que Henut corre peligro.** Los héroes pueden llevarla al archivo, dejarla con Tia y un guardia de confianza, pedir protección a Serekh o acompañarla ellos; aclara el riesgo de cada opción.
 
-**El brazalete.** Nefru lo entrega para Beset si alguien se compromete a devolvérselo. Si el grupo no quiere cargar con otro objeto, enseña el nudo y una frase: «Tiraste tan fuerte que rompiste la jarra». Será un recuerdo válido para liberar el nombre. Su información permite demostrar que las víctimas están vivas sin obligar a aceptar la interpretación sobrenatural.
+**El brazalete.** Nefru lo entrega para Beset si alguien se compromete a devolvérselo. Si el grupo no quiere cargar con otro objeto, enseña el nudo y una frase: «Tiraste tan fuerte que rompiste la jarra», recuerdo válido para liberar el nombre.
 
 **Una casa para volver.** Nefru pregunta a quién se permite entrar en su casa. Si el grupo saca a alguien de la corte, esta es una base de cuidados: agua, caldo, una esterilla. Las personas rescatadas pueden discrepar de quien las protege.
 
@@ -181,7 +181,7 @@ Uno de los servidores dibuja siete círculos con un dedo y señala su garganta: 
 
 **Lectura A.** Con el resultado **3**, la séptima vasija ya está encajada en su ranura y oculta bajo arena: quitarla sin romperla da una ventaja real, y dejarla ahorra a Khety el último acto del rito. Con el **5**, Serekh la muestra aquí o la reclama como reliquia.
 
-**Desarrollo.** Si traen la séptima vasija, poseen una ventaja real: Neb-Sekhem tendrá que negociarla o recuperarla, y no aparece otra idéntica a espaldas del grupo. Si la destruyen, Khety necesitará materiales, un taller y un trabajo que se vea para preparar un sustituto. Anota esa consecuencia: mientras no haya vasija, la amenaza se desplaza al corazón y a los testimonios.
+**Desarrollo.** Si traen la séptima vasija, Neb-Sekhem tendrá que negociarla o recuperarla. Si la destruyen, Khety necesitará materiales, un taller y un trabajo visible para preparar un sustituto; mientras tanto, la amenaza se desplaza al corazón y a los testimonios.
 
 **Pistas.** *Dos prisiones:* el relieve de las dos puertas y las siete ranuras.
 
@@ -198,6 +198,10 @@ Un servidor sube la escalera con un sobre para cada protagonista en juego. Si lo
 Neb-Sekhem, custodio de la Corte de las Siete Lenguas, os ofrece agua, pan y la cortesía debida a quienes todavía saben preguntar.
 
 Venid con vuestros nombres. Dejad fuera las respuestas que os hayan dado otros.
+
+Se ha dispuesto una mesa bajo el brocal occidental, abierta para cuando decidáis bajar. Ningún huésped estará obligado a comer ni a entregar sus armas. La cortesía de la mesa exige que nadie toque la sangre ajena.
+
+Traed aquello que no estéis dispuestos a perder.
 :::
 
 **La línea en blanco.** Pregunta en privado a cada jugador qué teme ver escrito ahí. Si le gusta la idea, puede verlo él solo; si no, la línea sigue en blanco. El anfitrión no conoce esa respuesta: es un miedo del jugador, no un secreto que el rey haya robado.

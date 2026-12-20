@@ -1923,7 +1923,7 @@
     ],
     "width": 768,
     "height": 768,
-    "source": "art/masters/banquete.png"
+    "source": null
   },
   {
     "distributed": "assets/emblems/caida.webp",
@@ -1983,7 +1983,7 @@
     ],
     "width": 768,
     "height": 768,
-    "source": "art/masters/corazon.png"
+    "source": null
   },
   {
     "distributed": "assets/emblems/coronacion.webp",
@@ -1995,7 +1995,7 @@
     ],
     "width": 768,
     "height": 768,
-    "source": "art/masters/scene-coronacion.png"
+    "source": null
   },
   {
     "distributed": "assets/emblems/funeral.webp",
@@ -2007,7 +2007,7 @@
     ],
     "width": 768,
     "height": 768,
-    "source": "art/masters/funeral.png"
+    "source": null
   },
   {
     "distributed": "assets/emblems/huida.webp",
@@ -2055,7 +2055,7 @@
     ],
     "width": 768,
     "height": 768,
-    "source": "art/masters/pesaje.png"
+    "source": null
   },
   {
     "distributed": "assets/emblems/portada.webp",
@@ -2089,7 +2089,7 @@
     ],
     "width": 768,
     "height": 768,
-    "source": "art/masters/scene-procesion.png"
+    "source": null
   },
   {
     "distributed": "assets/emblems/registros.webp",
@@ -2197,7 +2197,7 @@
     ],
     "width": 1536,
     "height": 1024,
-    "source": "art/masters/scene-inscripcion-merit.png"
+    "source": null
   },
   {
     "distributed": "assets/handouts/invitacion.webp",
@@ -2209,7 +2209,7 @@
     ],
     "width": 1024,
     "height": 1536,
-    "source": "art/masters/invitacion.png"
+    "source": null
   },
   {
     "distributed": "assets/handouts/memorias-inicial.webp",
@@ -4542,7 +4542,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-amanecer.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/banquete.webp",
@@ -4554,7 +4554,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/banquete.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/camino-chacales.webp",
@@ -4566,7 +4566,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-camino-chacales.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/casa-nefru.webp",
@@ -4578,7 +4578,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-casa-nefru.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/casa-panehsy.webp",
@@ -4590,7 +4590,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-casa-panehsy.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/coronacion.webp",
@@ -4602,7 +4602,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-coronacion.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/corte.webp",
@@ -4626,7 +4626,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-dormitorio-victimas.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/entrada-palacio.webp",
@@ -4638,7 +4638,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-entrada-palacio.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/funeral.webp",
@@ -4650,7 +4650,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/funeral.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/galeria-rostros.webp",
@@ -4662,7 +4662,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-galeria-rostros.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/inscripcion-merit.webp",
@@ -4674,7 +4674,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-inscripcion-merit.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/laberinto.webp",
@@ -4686,7 +4686,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/laberinto.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/lamina-corazon.webp",
@@ -4698,7 +4698,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/lamina-corazon.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/lamina-funeral.webp",
@@ -4710,7 +4710,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/lamina-funeral.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/lamina-khety.webp",
@@ -4722,7 +4722,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/lamina-khety.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/lamina-merit.webp",
@@ -4734,7 +4734,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/lamina-merit.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/lamina-nombres.webp",
@@ -4746,7 +4746,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/lamina-nombres.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/lamina-procesion.webp",
@@ -4758,7 +4758,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/lamina-procesion.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/map-muhar.webp",
@@ -4794,7 +4794,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/merit-eco.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/muhar.webp",
@@ -4806,7 +4806,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-muhar.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/neb-sekhem.webp",
@@ -4818,7 +4818,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-neb-sekhem.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/pesaje.webp",
@@ -4830,7 +4830,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/pesaje.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/pozo.webp",
@@ -4842,7 +4842,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-pozo.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/procesion.webp",
@@ -4854,7 +4854,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-procesion.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/sala-vasijas.webp",
@@ -4866,7 +4866,7 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-sala-vasijas.png"
+    "source": null
   },
   {
     "distributed": "assets/thumbs/taller-tia.webp",
@@ -4878,6 +4878,6 @@
     ],
     "width": 400,
     "height": 225,
-    "source": "art/masters/scene-taller-tia.png"
+    "source": null
   }
 ]

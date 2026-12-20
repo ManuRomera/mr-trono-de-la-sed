@@ -18,7 +18,7 @@ Aquí hay una sucesión de conversaciones con consecuencias: Khety se arrodilla 
 >
 > Desde dentro responde una voz: «Padre». Una sola palabra, clara y pequeña. Khety cierra los ojos. Los hombros se le aflojan y durante un instante parece descansar de verdad. Después abre los ojos hacia la misma oscuridad. La sandalia cruje entre sus dedos. Vuelve a llorar, en silencio al principio, mientras la lámpara continúa mostrando exactamente el mismo trozo vacío de puerta.
 
-**Qué hay.** El sacerdote ha bajado al patio interior para preparar el paso hacia el altar. Si conserva la séptima vasija, la tiene junto a él; si los héroes la destruyeron, sostiene sus fragmentos y pide al eco una instrucción que nunca llega. **Henut solo está presente si fue capturada en una situación jugada y no rescatada.** No introduzcas una víctima nueva atada porque necesites llenar la escena.
+**Qué hay.** El sacerdote ha bajado al patio interior para preparar el paso hacia el altar. Si conserva la séptima vasija, la tiene junto a él; si los héroes la destruyeron, sostiene sus fragmentos y pide al eco una instrucción que nunca llega. **Henut solo está presente si fue capturada en escena y no rescatada.**
 
 **Si ya lo detuvieron, convencieron o descubrieron.** Guarda este instante de todos modos. Khety puede pedir, escoltado, bajar una vez más a la puerta, o la escena puede ocurrir con el grupo presente y sin vasija. Al pedirle a la voz una respuesta que desconozca, ya está haciendo por sí mismo la prueba que sus acusadores podrían imponerle. Nadie lo libera fuera de escena para devolverlo al altar.
 
@@ -64,7 +64,7 @@ Si todos bajan con todo, la cámara estará concurrida pero será jugable: no us
 
 **Cómo se abre.** Abrir correctamente requiere un acto reconocible que restituya agencia: liberar un nombre ante su dueño (si ya lo hicieron antes, cuenta), devolver la pluma reconociendo la negativa de Merit o pedir que decida ella. Si el grupo no ha estado ante la inscripción[[C6]], esto último no tiene por qué ser una petición circular: la mano del relieve puede responder antes de abrir —se gira, se cierra, señala—, o una voz incompleta pregunta desde dentro: «¿Y si os digo que lo dejéis cerrado?».
 
-Aceptar de verdad la respuesta debe poder cambiar el plan. Si intentan forzar el cofre, es una vía posible con oposición sobrenatural, estados pertinentes y riesgo anunciado de dañar el soporte. **No conviertas una única frase moral en contraseña obligatoria.**
+Aceptar la respuesta puede cambiar el plan. Forzar el cofre es una vía posible con oposición sobrenatural, estados pertinentes y riesgo anunciado de dañar el soporte.
 
 **Símbolos.** La balanza, la pluma de Ma’at y el corazón son el juicio de los muertos egipcio; la mano que se aparta es la negativa de Merit; el agua inmóvil es un lago sin llama.
 
@@ -161,7 +161,7 @@ Antes de jugar nada, **consulta la tabla de los cautivos** y pregunta dónde est
 ## Llegan los servidores de Ankhtepot
 La intervención de Serekh depende de que conozca el pozo y disponga de ruta. Si lo han mantenido en secreto, no aparece milagrosamente bajo tierra. Si colaboraron con él, llega con cuatro custodios para guardar la salida y exige el corazón cuando lo descubre. No trae al faraón ni un poder que resuelva el conflicto. Sus hombres pueden sostener una puerta, escoltar cautivos y enfrentarse a servidores menores.
 
-Un acuerdo escrito de prioridad de las víctimas permite exigir ayuda antes de discutir la reliquia. Pruebas de Khety comprometen al inspector si se niega a escuchar. Merit puede denunciar que trasladar el corazón solo cambia la mano que ejerce dominio. Serekh responde que la custodia legítima evita una amenaza mayor. Ambas posiciones ponen una elección sobre la mesa; no anuncies que una autoridad tiene razón por definición.
+Un acuerdo escrito de prioridad de las víctimas permite exigir ayuda antes de discutir la reliquia. Pruebas de Khety comprometen al inspector si se niega a escuchar. Merit puede denunciar que trasladar el corazón solo cambia la mano que ejerce dominio; Serekh responde que la custodia legítima evita una amenaza mayor. Ambas posiciones dejan abierta la elección para la mesa.
 
 Si se llevan el corazón intacto, el vampiro pierde control directo sobre él pero la amenaza no termina, y el paso que sostenía el latido cede o no según dónde lo lleven: díselo antes. La nueva custodia será el centro de un epílogo inquietante. Si intentan arrebatárselo, presenta el conflicto como negociación, persecución o desafío físico según las acciones del grupo, no como combate inevitable contra todos los sacerdotes del dominio.
 

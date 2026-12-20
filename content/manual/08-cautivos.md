@@ -25,8 +25,8 @@ Sacar a una persona y restituir su identidad son cosas distintas, y quien ya ha 
 :::caja Las seis vasijas de un vistazo
 | Persona | Marca de la vasija | Ancla | Frase |
 |---|---|---|---|
-| Hori | Dos cálamos cruzados | Punzón de Panehsy | «Dos golpes» al oír su nombre |
-| Paser | Espiral de torno | Marca de sus manos en una jarra | «Una vasija torcida que se negó a romper» |
+| Hori | Dos cálamos cruzados, tapa de máscara humana | Punzón de Panehsy | «Dos golpes» al oír su nombre |
+| Paser | Espiral de torno, tapa de carnero | Marca de sus manos en una jarra | «Una vasija torcida que se negó a romper» |
 | Tamerit | Hojas medicinales, tapa de ibis | Tira de lino con tres nudos | «Calentad agua antes de preguntar» |
 | Kasa | Cuerda trenzada, tapa de chacal | Cuerda con hilo azul | «Ahora peso yo» |
 | Beset | Dos anillos, tapa de gata | Nudo del brazalete | «Tiraste tan fuerte que rompiste la jarra» |
