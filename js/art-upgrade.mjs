@@ -22,15 +22,34 @@ export async function upgradeArtwork() {
   // 2.1: variantes de ánimo de MR- Dirección (bandera mr-direccion.moods) en los actores importados antes; no pisa las del máster.
   let animos={};
   try{animos=await (await fetch(`modules/${MOD}/content/animos.json`)).json();}catch{}
-  const moods=game.actors.contents.filter(a=>a.flags?.[MOD]?.source===MOD&&animos[a.flags[MOD].slug]&&!Object.keys(a.flags?.['mr-direccion']?.moods??{}).length)
-    .map(a=>({_id:a.id,'flags.mr-direccion.moods':animos[a.flags[MOD].slug]}));
+  // 2.3: la variante que puso el módulo sigue al formato de esta versión (.webp fija o .webm animada); las que cambió el máster no se tocan.
+  const sinExt=s=>s?.replace(/\.web[mp]$/,'');
+  const moods=[];
+  for(const a of game.actors.contents){
+    const f=a.flags?.[MOD]?.source===MOD&&animos[a.flags[MOD].slug];if(!f)continue;
+    const d=a.flags?.['mr-direccion']?.moods??{};
+    if(!Object.keys(d).length){moods.push({_id:a.id,'flags.mr-direccion.moods':f});continue;}
+    const c={};for(const [m,src] of Object.entries(f)) if(d[m]!==src&&sinExt(d[m])===sinExt(src)) c[`flags.mr-direccion.moods.${m}`]=src;
+    if(Object.keys(c).length) moods.push({_id:a.id,...c});
+  }
   if(moods.length) await Actor.updateDocuments(moods);
+  const validos=new Set(Object.values(animos).flatMap(Object.values));
+  for(const scene of game.scenes.contents){
+    const t=[];
+    for(const k of scene.tokens?.contents??[]){
+      const src=k.texture.src;if(!src?.startsWith(`${prefix}animos/`)||validos.has(src))continue;
+      const otro=/\.webm$/.test(src)?src.replace(/\.webm$/,'.webp'):src.replace(/\.webp$/,'.webm');
+      if(validos.has(otro)) t.push({_id:k.id,'texture.src':otro});
+    }
+    if(t.length) await scene.updateEmbeddedDocuments('Token',t);
+  }
   // Los tokens ya colocados también conservan imágenes personales.
   for(const scene of game.scenes.contents) {
     const updates=[];
     for(const token of (scene.tokens?.contents ?? [])) {
       const actor=game.actors.get(token.actorId);if(!actor)continue;
       const p=artworkPatch(actor.toObject?.() ?? actor);const old=token.texture.src;
+      if(old?.startsWith(`${prefix}animos/`)) continue;  // ficha en un ánimo de Dirección: no volver a la imagen base
       if(p?.['prototypeToken.texture.src'] && (!old || old.startsWith('icons/') || old.startsWith(`modules/${MOD}/`)) && old!==p['prototypeToken.texture.src']) updates.push({_id:token.id,'texture.src':p['prototypeToken.texture.src']});
     }
     if(updates.length) await scene.updateEmbeddedDocuments('Token',updates);

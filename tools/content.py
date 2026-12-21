@@ -117,7 +117,8 @@ FIGURA={'Sombras de chacal':'sombra-chacal','Custodios de la corte':'custodio','
 animos={}
 for a in actors:
  k=FIGURA.get(a['name'],a['name'].lower())
- m={x:prefix+ruta_animo(k,x) for x in VARIANTES.get(k,{}) if (root/ruta_animo(k,x)).exists()}
+ vid=lambda r:r[:-5]+'.webm' if (root/(r[:-5]+'.webm')).exists() else r  # animada con Flow (tools/animar.py) si la hay
+ m={x:prefix+vid(ruta_animo(k,x)) for x in VARIANTES.get(k,{}) if (root/ruta_animo(k,x)).exists()}
  if m:a['flags'].setdefault('mr-direccion',{})['moods']=m;animos[a['flags'][mod]['slug']]=m
 (root/'content/animos.json').write_text(json.dumps(animos,ensure_ascii=False,indent=1))
 adv={'_id':uid('adventure/trono'),'img':prefix+'assets/emblems/portada.webp','name':'MR · El Trono de la Sed — La Corte del Rey sin Nombre','description':'<p>Aventura completa con dirección de escenas, lecturas enlazadas y audio instrumental. La importación añade documentos ausentes y conserva los existentes.</p>','actors':actors,'items':items,'journal':journals,'scenes':scenes,'macros':[macro],'folders':folders,'playlists':playlists,'tables':[],'cards':[],'flags':flags('aventura')}

@@ -1,5 +1,15 @@
 # Cambios
 
+## 2.3.0 — 20 de diciembre de 2026
+
+- **Las 65 variantes de ánimo se mueven.** Cada figura de ánimo de MR- Dirección (combate, investigar, herido, alegre y poder) es ahora un vídeo de Google Flow con transparencia: respiración, ropa y gesto, en bucle sin salto, con los pies y la escala de la figura fija y la marca en el pie (`tools/animar.py`). Sin disparos ni humo: el combate es estar en guardia.
+- **Los mundos ya importados pasan solos a las figuras animadas.** Las variantes que puso el módulo cambian de `.webp` a `.webm`, también en las fichas ya colocadas; las que cambió el Narrador se respetan.
+- **Corregido:** la lista de ánimos (`content/animos.json`) no entraba en el ZIP, así que los mundos importados antes de la 2.1 nunca recibían los ánimos.
+- **Corregido:** al cargar el mundo, las fichas de PNJ que estaban en un ánimo volvían a su imagen base.
+- Probada en Foundry 13.351 y 14.371 con mist-engine-fvtt 14.5.4 y MR- Dirección 0.18.4.
+
+**English.** **All 65 mood variants now move:** every MR- Dirección mood figure (combat, investigate, wounded, joyful, power) is a transparent Google Flow video — breathing, cloth and gesture in a seamless loop, with the still figure's feet, scale and foot mark (`tools/animar.py`); no gunfire or smoke, combat means standing on guard. **Already imported worlds switch automatically:** module-set variants move from `.webp` to `.webm`, placed tokens included; variants changed by the Narrator are kept. **Fixed:** the mood list (`content/animos.json`) was missing from the ZIP, so worlds imported before 2.1 never received moods. **Fixed:** NPC tokens shown in a mood reverted to their base image when the world loaded. Tested on Foundry 13.351 and 14.371 with mist-engine-fvtt 14.5.4 and MR- Dirección 0.18.4.
+
 ## 2.2.3 — 20 de diciembre de 2026
 
 - **Coherencia de pistas, ayudas y referencias (`mr-narrativa-rol`):**

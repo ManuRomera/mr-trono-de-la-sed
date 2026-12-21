@@ -68,7 +68,7 @@ Neb-Sekhem no es un villano al que se derrota: es un **rey que se cree dios**, y
 
 ## 🎭 Ánimos: cada figura cambia con la escena
 
-Con **MR- Dirección 0.17.1** o posterior, cada figura tiene **variantes de ánimo**: el mismo personaje, con su ropa y su equipo, en otra actitud. Son **64 imágenes** para 25 figuras, todas encuadradas como la original (cuerpo entero, pies a la misma altura), así que cambiar de ánimo no mueve ni encoge la ficha.
+Con **MR- Dirección 0.17.1** o posterior, cada figura tiene **variantes de ánimo**: el mismo personaje, con su ropa y su equipo, en otra actitud. Son **65 figuras animadas** para 25 personajes (vídeos de Google Flow con transparencia: respiran, se les mueve la ropa y el gesto), todas encuadradas como la original (cuerpo entero, pies a la misma altura), así que cambiar de ánimo no mueve ni encoge la ficha.
 
 - **Combate**, **Investigar** (siempre con papiros), **Herido** y **Alegre** para los cinco protagonistas; Tia, Panehsy y Nefru investigan, se hieren y se alegran; los cautivos aparecen **agotados** o **liberados**.
 - **Poder** para los malos: Neb-Sekhem bebe un nombre, Khety alza el ojo de Horus, Merit brilla como espíritu y los Custodios, Pesadores, Plañideras, Borrados y sombras de chacal desatan lo suyo.
@@ -155,7 +155,7 @@ Necesitas **Foundry VTT v13 o v14** y el sistema oficial gratuito **mist-engine-
 https://github.com/ManuRomera/mr-trono-de-la-sed/releases/latest/download/module.json
 ```
 
-**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.18.1 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada, la perspectiva de las figuras y sus 64 variantes de ánimo. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
+**Recomendado: [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.18.1 o posterior.** Con ella activa, el Trono le entrega su paquete y queda una sola barra: las 29 escenas con su música, 64 efectos repartidos por escena, el reparto de cada una, las ayudas para enseñar, la lectura enlazada, la perspectiva de las figuras y sus 65 variantes de ánimo animadas. Sin ella, la barra propia del Trono hace lo mismo de forma más sencilla.
 
 Activa **MR · El Trono de la Sed** en un mundo del sistema. En un mundo vacío, acepta la importación que ofrece el Narrador; en un mundo existente, entra en **Configuración → MR · El Trono de la Sed → Libro de los Muertos → Importar la aventura**. Asigna cada protagonista a su jugador; la compañía ya está vinculada. Si instalas a mano, reemplaza la carpeta completa del módulo en lugar de mezclar archivos de dos versiones.
 
@@ -192,7 +192,7 @@ Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**.
 
 It includes a 112-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, 21 licensed instrumental tracks (Kevin MacLeod, CC BY), 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
 
-**Moods.** With MR- Dirección 0.17.1+, 25 figures get **64 mood variants** (Combat, Investigate with papyri, Wounded, Joyful, and **Power** for the villains), framed exactly like the original token so feet and size never move. Each scene sets its mood (Combat on the jackal road, Investigate in Panehsy's house, Power at the coronation, Joyful at dawn) and the token HUD's mask button switches a figure's mood during play. **Foregrounds:** 40 objects in 9 interior scenes are cut out along their exact shape, with transparent gaps between table legs, so a figure behind a table shows its feet and everything the surface does not cover.
+**Moods.** With MR- Dirección 0.17.1+, 25 figures get **65 animated mood variants** (transparent Google Flow videos with breathing, cloth and gesture; Combat, Investigate with papyri, Wounded, Joyful, and **Power** for the villains), framed exactly like the original token so feet and size never move. Each scene sets its mood (Combat on the jackal road, Investigate in Panehsy's house, Power at the coronation, Joyful at dawn) and the token HUD's mask button switches a figure's mood during play. **Foregrounds:** 40 objects in 9 interior scenes are cut out along their exact shape, with transparent gaps between table legs, so a figure behind a table shows its feet and everything the surface does not cover.
 
 | | |
 |---|---|
