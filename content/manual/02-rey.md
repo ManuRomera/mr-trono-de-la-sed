@@ -98,12 +98,14 @@ Un lector atento se preguntará por qué un dios con ejércitos de muertos neces
 
 Esa es la verdadera debilidad de Neb-Sekhem: **para salir, necesita una persona que todavía tenga nombre y lo ceda**.
 
-## Las siete lámparas
-En el altar de la corte hay siete lámparas de oro. **No son un reloj.** Neb dice que le pertenecen.
+## Las seis lámparas
+En el altar de la corte hay seis lámparas de oro. **No son un reloj.** Neb dice que le pertenecen.
 
-> En el altar hay siete lámparas. Seis llevan las marcas de las vasijas. Cuando una persona recupera su nombre, su llama se enciende. La séptima carece de marca. Puede encenderse si alguien a quien la corte consideraba de su propiedad elige por sí mismo cómo quiere ser llamado y otra persona lo reconoce.
+> En el altar hay seis lámparas. Cada una lleva la marca de una vasija. Cuando una persona recupera su nombre, su llama se enciende.
 
-Al empezar, las seis lámparas de los cautivos están apagadas y la séptima espera. La estancia conserva otras luces: el altar no está a oscuras. Enseña la correspondencia cuando se libere el primer nombre. La séptima es una posibilidad poética —un servidor que elige nombre, una persona rescatada que decide cómo quiere que la llamen—, ajena a la vasija vacía, al rito y a cualquier requisito de victoria. Si puede inducir a confusión, déjala sin interpretar hasta el epílogo.
+Al empezar, las seis están apagadas. La estancia conserva otras luces: el altar no está a oscuras. Enseña la correspondencia cuando se libere el primer nombre.
+
+**La lámpara sin marca no está en el altar.** Cuelga sobre la puerta del corredor de servicio y no tiene nada que ver con la vasija vacía ni con el rito. Se enciende si alguien a quien la corte consideraba de su propiedad elige por sí mismo cómo quiere ser llamado y otra persona lo reconoce (un servidor que elige nombre o una persona rescatada que decide cómo quiere que la llamen).
 
 **Deja que las luces cuenten lo que ha ocurrido.** La corte puede seguir en pie con todas encendidas. El príncipe puede seguir preso con todas apagadas. Ninguna se apaga porque los héroes descansen, se demoren o terminen una escena sin decidir.
 
@@ -159,7 +161,7 @@ Los sacerdotes de Ankhtepot encerraron al príncipe mediante siete cavidades rit
 
 **Las seis cicatrices quedan.** Las fisuras se abrieron cuando se robaron los seis nombres, y siguen abiertas aunque sus dueños los recuperen: lo que el rito necesita es el séptimo.
 
-Por eso liberar un nombre no impide por sí solo la coronación, pero cada persona liberada puede intervenir en ella[[P5]]: reconocer una orden, impugnar un falso consentimiento o guiar a otra hacia la salida. Si prefieres que devolver un nombre repare su fisura e imposibilite la coronación, decláralo al empezar y aplícalo en todos los textos; no mezcles ambas lecturas.
+Por eso liberar un nombre no impide por sí solo la coronación, pero cada persona liberada puede intervenir en ella[[P5]]: reconocer una orden, impugnar un falso consentimiento o guiar a otra hacia la salida.
 
 Henut, una lavandera adulta que identificó a Khety durante una desaparición, es la candidata inicial. Nefru conoce el peligro y puede advertir al grupo. Si Henut queda protegida, no aparece otro secuestro consumado fuera de escena: Khety debe elegir una nueva tentativa visible, negociar o desistir. Un héroe puede ofrecerse; explica antes el riesgo y mantén siempre la posibilidad de interrumpir el rito.
 

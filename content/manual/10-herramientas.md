@@ -155,7 +155,25 @@ Por defecto, la aventura prioriza el cuidado y las decisiones conscientes sobre 
 - **Iniciativa ante avisos ignorados.** Cuando la mesa reciba una advertencia explícita y decida dejarla sin respuesta —por ejemplo, una copia del testimonio expuesta o un acceso sin vigilar—, Neb-Sekhem ejecuta una jugada concreta que altera el tablero antes de la siguiente visita y deja un rastro comprobable.
 
 ## Edición breve para otras mesas
-Si una mesa quiere una partida cerrada en una o dos noches, junta las voces y los lugares sin quitar las decisiones. **Primera noche:** vínculos y premisa, funeral, una escena conjunta en el archivo (Tia lleva allí sus cuentas y Nefru llega buscando a Henut), Serekh, cortejo y pozo; entra al banquete al final, presenta dos tentaciones e invita al resto a intervenir.
+### Una sola noche (cuatro horas)
+Decide la Lectura A antes de sentarte y deja fuera las visitas entre bajadas. Serekh no tiene escena propia: su oferta de escolta llega por carta al archivo.
+
+| Bloque | Minutos | Qué se juega |
+|---|---|---|
+| Vínculos, premisa y seguridad | 15 | Cada héroe dice qué recuerdo teme perder |
+| Funeral y archivo en una escena | 30 | El nombre de Hori; Tia y Nefru llegan allí con sus pistas |
+| Cortejo y pozo | 20 | La séptima ranura; quien siga al cortejo encuentra la invitación |
+| Banquete | 50 | Dos tentaciones completas; el resto de la mesa interviene en ellas |
+| Pausa | 10 | — |
+| Dormitorio, vasijas y Khety | 45 | Una sola secuencia: el testimonio de la galería está a la entrada de la cámara |
+| Cámara del Pesaje y negociación | 40 | La decisión sobre Merit y las víctimas |
+| Epílogos | 15 | Una pregunta por héroe y la de cierre |
+| Margen | 15 | Para la escena que la mesa quiera alargar |
+
+Si vas tarde al acabar el banquete, entra directamente en la Cámara y juega el dormitorio como un recuerdo que un rescatado cuenta allí. Lo que no se recorta es la decisión final.
+
+### Dos noches
+Si una mesa quiere una partida cerrada en dos noches, junta las voces y los lugares sin quitar las decisiones. **Primera noche:** vínculos y premisa, funeral, una escena conjunta en el archivo (Tia lleva allí sus cuentas y Nefru llega buscando a Henut), Serekh, cortejo y pozo; entra al banquete al final, presenta dos tentaciones e invita al resto a intervenir.
 
 **Segunda noche:** dormitorio y vasijas conectados, Khety, la Cámara del Pesaje, la negociación y los epílogos. Coloca el testimonio de la galería en el acceso a la cámara. Incluso así, no hay reloj: lo breve es la mesa, no el mundo. **No comprimas suprimiendo las decisiones sobre las víctimas o la voluntad de Merit.**
 

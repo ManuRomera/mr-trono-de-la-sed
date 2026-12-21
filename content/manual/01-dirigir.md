@@ -7,7 +7,7 @@ run: Introducción
 ---
 Bajo las tumbas de Muhar hay una corte. Sus lámparas no dejan humo, sus servidores no recuerdan quién fueron y su señor recibe a los huéspedes con una cortesía que lleva siglos ensayando. Seis personas de la ciudad han desaparecido; después de cada desaparición, el mundo ha olvidado también que existieron. Una taza menos en una estantería, una línea en blanco en un registro, una sandalia sin dueño. Ese es el rastro, y es lo único que el miedo necesita.
 
-*El Trono de la Sed* es una aventura de horror gótico para **Legend in the Mist** ambientada en Har’Akir, el dominio desértico de Ravenloft. Está pensada para un Narrador y cuatro o cinco jugadores, y **dura lo que la mesa necesite**: puede resolverse en una noche intensa o convertirse en una campaña de idas y vueltas entre Muhar y la corte.
+*El Trono de la Sed* es una aventura de horror gótico para **Legend in the Mist** ambientada en Har’Akir, el dominio desértico de Ravenloft. Está pensada para un Narrador y cuatro o cinco jugadores, y **dura lo que la mesa necesite**: puede resolverse en una noche intensa (hay una ruta de cuatro horas en las herramientas finales) o convertirse en una campaña de idas y vueltas entre Muhar y la corte.
 
 Empieza con un funeral al que le falta el nombre del difunto y termina cuando la mesa ha resuelto lo que decidió perseguir. En medio hay una investigación, un banquete donde cada invitado recibe la tentación exacta que le corresponde, personas rescatadas que vuelven a casa con opiniones propias y una elección moral sin respuesta correcta.
 

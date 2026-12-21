@@ -20,7 +20,7 @@ Vosotros sabéis algo que la plaza ha perdido: el difunto se llama Hori. Cuando 
 
 La aventura dura lo que necesitéis. Podéis investigar en Muhar, bajar a la corte, regresar con alguien, descansar y volver por otra puerta. Dejad que las personas a las que ayudéis os cuenten qué necesitan. Si alguna vez tenéis que elegir entre dos cosas que os importan, sabréis quién os pide elegir y qué puede hacer si os negáis.
 
-**Pausar es gratis.** Cenar en casa de una vecina, quedarse a escuchar a alguien, dormir o dejar la partida para otro día no apaga ninguna luz ni condena a nadie. Lo que cambia el mundo son las decisiones: las vuestras y las de quienes tienen un plan y medios para llevarlo a cabo. Cuando alguien prepare algo contra vosotros, lo notaréis.
+**Pausar es gratis.** Cenar en casa de una vecina, quedarse a escuchar a alguien, dormir o dejar la partida para otro día no apaga ninguna luz. Lo que cambia el mundo son las decisiones: las vuestras y las de quienes tienen un plan y medios para llevarlo a cabo. Cuando alguien prepare algo contra vosotros, lo notaréis; si no respondéis, seguirá adelante.
 
 ## Antes de jugar
 Esta aventura trata del duelo, de la pérdida de identidad, de la coacción y del abuso de poder. En concreto aparecen **la muerte previa de un niño**, **una voz que imita a un hijo muerto** y **un encierro presentado como cuidado**. Antes de empezar, hablad en voz alta de tres cosas: qué recuerdos de vuestros héroes pueden ser amenazados, qué asuntos quedan fuera de la mesa y cómo cualquiera puede detener una escena sin dar explicaciones.

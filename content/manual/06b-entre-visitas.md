@@ -23,13 +23,15 @@ Quien sigue abajo está alimentado y vivo: la corte lo necesita. Los cuidados me
 ## Qué hacen los demás cuando los héroes se toman su tiempo
 No hay un turno de villano al final de cada visita. Cada uno actúa cuando tiene lo que necesita. Si los jugadores desarman su plan, deja que el adversario busque algo distinto que realmente pueda conseguir.
 
-| Quién | Qué necesita para actuar | Cómo se percibe | Qué cambia si lo consigue |
-|---|---|---|---|
-| **Khety** | Saber dónde está Henut, tener acceso y decidir continuar | Pregunta a una vecina quién acompaña a la lavandera. Henut puede reconocerlo y pedir ayuda | Puede intentar llevársela. Si está protegida, ofrece un intercambio o pide que alguien escuche la voz de Nebu |
-| **Serekh** | Una prueba que permita intervenir y una ruta conocida | Dos funcionarios solicitan una copia del registro y preguntan de quién es la firma | Ofrece escolta. Si recibe la ruta, podrá reclamar el corazón. El acuerdo escrito de prioridad sigue obligándole |
-| **Neb-Sekhem** | Un testigo, una confidencia o una prueba a su alcance | Devuelve una frase exacta o manda retirar una copia identificable | Puede hacer una oferta fundada, disputar un soporte o perder una fuente. Las copias que ignora siguen seguras |
-| **Tia y Nefru** | La confianza de una persona rescatada y un lugar donde recibirla | Tia busca cajas. Nefru pregunta a quién se permite entrar en su casa | Hay una base de cuidados en superficie. Las personas rescatadas pueden discrepar de quien las protege |
-| **Un servidor antiguo** | Que alguien le pregunte qué quiere y una persona viva pueda abrirle camino | Cambia la jarra de mano y señala el corredor de servicio | Puede guiar a los héroes, pedir salir o decidir quedarse para ayudar a otros |
+**Si nadie responde a la señal, el adversario da el paso de la última columna.** Lo da cuando la ficción se lo permite (al volver a Muhar, al cambiar de lugar, al empezar la siguiente noche de juego), nunca por minutos de reloj. Ese paso también se ve: los héroes llegan a tiempo de intervenir si deciden hacerlo.
+
+| Quién | Qué necesita para actuar | Cómo se percibe | Qué cambia si lo consigue | Si nadie le responde |
+|---|---|---|---|---|
+| **Khety** | Saber dónde está Henut, tener acceso y decidir continuar | Pregunta a una vecina quién acompaña a la lavandera. Henut puede reconocerlo y pedir ayuda | Puede intentar llevársela. Si está protegida, ofrece un intercambio o pide que alguien escuche la voz de Nebu | Va a buscarla. Primero Henut encuentra un lino azul doblado en su cesta; después Khety se presenta en la lavandería y la escena empieza cuando los héroes se enteran |
+| **Serekh** | Una prueba que permita intervenir y una ruta conocida | Dos funcionarios solicitan una copia del registro y preguntan de quién es la firma | Ofrece escolta. Si recibe la ruta, podrá reclamar el corazón. El acuerdo escrito de prioridad sigue obligándole | Sella el archivo con la autoridad del templo. Tia pierde sus cuentas y quien quiera entrar tendrá que negociar con él |
+| **Neb-Sekhem** | Un testigo, una confidencia o una prueba a su alcance | Devuelve una frase exacta o manda retirar una copia identificable | Puede hacer una oferta fundada, disputar un soporte o perder una fuente. Las copias que ignora siguen seguras | Manda una invitación escrita al héroe que más le ha dicho, con una frase suya copiada al pie: la próxima cena tendrá un sitio preparado con su nombre |
+| **Tia y Nefru** | La confianza de una persona rescatada y un lugar donde recibirla | Tia busca cajas. Nefru pregunta a quién se permite entrar en su casa | Hay una base de cuidados en superficie. Las personas rescatadas pueden discrepar de quien las protege | Nefru acoge sola a quien suba. Tia pregunta en voz alta por los desaparecidos y atrae la atención de Serekh |
+| **Un servidor antiguo** | Que alguien le pregunte qué quiere y una persona viva pueda abrirle camino | Cambia la jarra de mano y señala el corredor de servicio | Puede guiar a los héroes, pedir salir o decidir quedarse para ayudar a otros | Deja de hacer la señal. La próxima vez sirve con la mano de siempre y no mira a los héroes |
 
 ## V1. El hombre que sabe cuidar
 **Entra en juego** si alguien busca a Khety en Muhar antes de la procesión. Dale una presencia cotidiana antes de que su hijo monopolice la explicación de sus actos. Si ya está detenido, traslada la petición a la puerta del archivo.
@@ -97,7 +99,7 @@ Nefru cae en la cuenta de que acaba de discutir con alguien a quien quería reco
 
 > La segunda vez os espera con la jarra en la mano izquierda. Ha pasado la derecha por el hueco de la puerta. En la arena del otro lado, con la punta de un dedo, está aprendiendo a escribir.
 
-**Pregúntale qué desea.** Quiere comprobar si el viento de fuera todavía le borra las huellas. Si le ofrecen un nombre, puede elegirlo, modificarlo o rechazarlo; si lo elige él y alguien lo reconoce, la **séptima lámpara**, la que no tiene marca, puede encenderse. Si alguien sale con él, respeta la regla de que un vivo debe abrir camino a los muertos. El servidor decide hasta dónde quiere ir. Cruzar el umbral aún deja abierta la cuestión de si podrá instalarse en Muhar.
+**Pregúntale qué desea.** Quiere comprobar si el viento de fuera todavía le borra las huellas. Si le ofrecen un nombre, puede elegirlo, modificarlo o rechazarlo; si lo elige él y alguien lo reconoce, se enciende la **lámpara sin marca** que cuelga sobre la puerta de servicio. Si alguien sale con él, respeta la regla de que un vivo debe abrir camino a los muertos. El servidor decide hasta dónde quiere ir. Cruzar el umbral aún deja abierta la cuestión de si podrá instalarse en Muhar.
 
 **Qué arriesgan.** Si lo reconocen como guía ante Serekh, el inspector tendrá un testigo del tránsito de personas y conocerá el corredor. Si preservan el secreto, conservan un acceso discreto. Pueden pedirle que elija qué contar. El servidor decidirá si vuelve a buscar a otros. Dedi puede reparar la correa de la jarra para dejarle las dos manos libres.
 

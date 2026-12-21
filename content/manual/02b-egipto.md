@@ -42,7 +42,7 @@ Elige uno por escena y déjalo aparecer sin explicarlo. Un símbolo bien colocad
 | **Ibis y halcón** | Tapas de vasija | Tot, el que escribe, y Horus, el que ve; Tamerit y Dedi llevan sus tapas porque escriben y miran. |
 | **Cobra** | Corona con una serpiente alzada | La realeza que muerde. La corona de Neb la lleva siempre vuelta hacia quien habla. |
 | **Disco solar alado** | Sobre las puertas del palacio | El dios del que Neb se cree heredero; el cielo de estrellas caídas es su burla. |
-| **Lámpara de aceite** | Siete en el altar | Seis llevan la marca de un cautivo y se encienden cuando recupera su nombre; la séptima no tiene marca (capítulo 1). |
+| **Lámpara de aceite** | Seis en el altar | Cada una lleva la marca de un cautivo y se enciende cuando recupera su nombre; otra, sin marca, cuelga sobre la puerta de servicio (capítulo 1). |
 | **Loto** | Flor azul sobre agua | Nacimiento y sed saciada; aparece en el dormitorio de las víctimas, sola, como una promesa. |
 | **Agua** | Cuenco, jarra, libación | La ofrenda más pequeña y la más poderosa; el arma de los vivos contra la sed y la forma más sencilla de cuidar a alguien. |
 

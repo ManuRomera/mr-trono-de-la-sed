@@ -1,5 +1,13 @@
 # Cambios
 
+## 2.3.1 — 21 de diciembre de 2026
+
+- **El mundo se mueve si nadie responde.** La tabla «Qué hacen los demás» (entre visitas) tiene una columna nueva, *Si nadie le responde*, con el paso visible de Khety, Serekh, Neb-Sekhem, Tia y Nefru y el servidor antiguo. Lo dan cuando la ficción lo permite, nunca por reloj, y los héroes siempre llegan a tiempo de intervenir. El cuaderno de jugadores ya no promete que descansar «no condena a nadie».
+- **Ruta de una sola noche.** La edición breve del Apéndice C empieza con una partida de cuatro horas, bloque a bloque y con margen, que conserva la decisión final; la introducción remite a ella.
+- **Sellos más claros.** Fuera la variante opcional que cambiaba qué rompe el segundo sello. En el altar quedan seis lámparas, una por cautivo; la lámpara sin marca cuelga sobre la puerta de servicio, separada del rito.
+
+**English.** **The world moves when nobody answers:** the «What the others do» table now has an *If nobody answers* column with a visible move for Khety, Serekh, Neb-Sekhem, Tia and Nefru and the old servant, triggered by fiction, never by a clock, always early enough to step in; the players' booklet no longer promises that resting «dooms no one». **One-night route:** Appendix C's short edition opens with a four-hour game, block by block with slack, that keeps the final decision; the introduction points to it. **Clearer seals:** removed the optional variant that changed what breaks the second seal; the altar now holds six lamps, one per captive, and the unmarked lamp hangs over the service door, apart from the rite.
+
 ## 2.3.0 — 20 de diciembre de 2026
 
 - **Las 65 variantes de ánimo se mueven.** Cada figura de ánimo de MR- Dirección (combate, investigar, herido, alegre y poder) es ahora un vídeo de Google Flow con transparencia: respiración, ropa y gesto, en bucle sin salto, con los pies y la escala de la figura fija y la marca en el pie (`tools/animar.py`). Sin disparos ni humo: el combate es estar en guardia.
