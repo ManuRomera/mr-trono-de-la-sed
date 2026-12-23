@@ -36,7 +36,7 @@ La **Parte IV**, «Entre una visita y otra», reúne seis escenas para cuando la
 No hay un orden obligatorio. Las escenas son lugares con gente dentro, no estaciones de un recorrido: los héroes pueden visitar el taller de Tia antes del archivo, saltarse la casa de Nefru, bajar al pozo sin esperar la invitación o no bajar nunca. Cada lugar ofrece una verdad esencial y, al menos, otra ruta que lleva a la misma verdad. Se puede cerrar la historia en cuanto se haya resuelto lo que la mesa decidió perseguir.
 
 ## Seis reglas de esta aventura
-- **No hay reloj.** Las siete luces del altar cuentan lo que ha ocurrido, no el tiempo que queda (capítulo 1). Pausar es gratis.
+- **No hay reloj.** Las siete luces cuentan lo que ha ocurrido, no el tiempo que queda (capítulo 1). Pausar es gratis.
 - **El rito se resuelve por sus requisitos**, nunca por una hora secreta.
 - **La sed es una decisión de cuidado**, no un castigo por entretenerse.
 - **Neb-Sekhem puede equivocarse.** Sabe lo que ha visto o le han contado, deduce lo demás y se le puede engañar.
@@ -65,9 +65,11 @@ La Corte de las Siete Lenguas, Neb-Sekhem, Merit, Khety, el mecanismo de los dos
 ## Las herramientas de Foundry
 La barra del Narrador reúne lo que usarás en mesa: **Leer escena**, **Mostrar a todos**, música, modo lectura, efectos, **Figuras** y un menú de **Ambiente** (claro, penumbra, oscuro) que cambia a la vez la luz de la escena y el volumen del fondo. Se mueve con el botón derecho pulsado y recuerda su sitio.
 
+Cada escena trae su música. El menú **Motivos** la cambia para un momento concreto y, al pulsar otra vez, vuelve la de la escena; en las herramientas finales hay una tabla que dice cuál usar y cuándo.
+
 Las figuras se colocan sobre puntos reales de cada fondo y **escalan por profundidad**. «Colocar protagonistas» solo coloca a los que estén **en juego**: con cuatro jugadores, retira al quinto desde la página Protagonistas del Libro de los Muertos.
 
-Los **Hitos** (Alt+H) son la memoria visible de la mesa: doce descubrimientos sin spoilers que marcas tú y que todos ven. Úsalos como pausa natural al final de una escena: «¿qué ha cambiado para vosotros?». En el mismo panel, solo para ti, están **las siete luces del altar**: seis con la marca de cada cautivo y una sin marca. Enciéndelas cuando ocurra lo que representan; no son un reloj.
+Los **Hitos** (Alt+H) son la memoria visible de la mesa: doce descubrimientos sin spoilers que marcas tú y que todos ven. Úsalos como pausa natural al final de una escena: «¿qué ha cambiado para vosotros?». En el mismo panel, solo para ti, están **las siete luces**: las seis del altar, con la marca de cada cautivo, y la lámpara sin marca de la puerta de servicio. Enciéndelas cuando ocurra lo que representan; no son un reloj.
 
 El **Libro de los Muertos** (Alt+B) guarda, cifrado en tu navegador, el estado de la campaña: el lugar de la aventura donde estáis, un **registro de jornadas** que conserva lo anterior, los dos sellos, el corazón y, en el Altar, **por separado**, dónde está cada persona, dónde está su vasija, qué ha pasado con su nombre y quién la acompaña.
 

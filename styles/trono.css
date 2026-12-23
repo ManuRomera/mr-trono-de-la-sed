@@ -160,7 +160,7 @@ section.mr-box p,section.mr-npc p,section.mr-doc p{margin:0 0 6px;color:#2a2630}
 #mr-trono-hitos-panel .mr-lamp:focus-visible{outline:2px solid #f0d28f;outline-offset:2px}
 
 /* Motivos musicales */
-#mr-trono-director .mr-motifs-menu{width:340px}
+#mr-trono-director .mr-motifs-menu{width:min(520px,92vw);max-height:calc(100vh - 170px);overflow:auto}
 #mr-trono-director .mr-motif-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 #mr-trono-director .mr-btn.mr-motif{height:30px;min-height:30px;font-size:12px;justify-content:flex-start;padding:0 9px}
 
@@ -195,6 +195,8 @@ section.mr-box p,section.mr-npc p,section.mr-doc p{margin:0 0 6px;color:#2a2630}
 #mr-trono-director .mr-director-menu{top:32px}
 #mr-trono-director{border-radius:12px}
 @media(max-width:1500px){#mr-trono-director .mr-secondary .mr-btn:not(.mr-icon) span{display:none}#mr-trono-director .mr-secondary .mr-btn:not(.mr-icon){width:26px;padding:0}}
+/* Dentro de los menús los rótulos se ven siempre: sin ellos los motivos son iconos iguales. */
+@media(max-width:1500px){#mr-trono-director .mr-director-menu .mr-btn:not(.mr-icon) span{display:inline;overflow:hidden;text-overflow:ellipsis}#mr-trono-director .mr-secondary .mr-director-menu .mr-btn:not(.mr-icon){width:auto;padding:0 9px}}
 
 /* Selector de escena con vista previa a los 2 s */
 #mr-trono-director .mr-scene-pick{width:190px;justify-content:space-between;gap:8px}

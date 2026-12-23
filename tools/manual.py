@@ -627,14 +627,14 @@ def locate(pdf, chapters, start=2):
 
 def closing_html():
     audio = load('content/audio.json')
-    music = ''.join(f'<p style="margin:0 0 1mm;font-size:9.6pt">{html.escape(d["name"])} · «{html.escape(d["title"])}» — Kevin MacLeod.</p>' for d in audio if d['kind'] == 'music')
+    music = ''.join(f'<p style="margin:0 0 1mm;font-size:9.6pt">{html.escape(d["title"])}</p>' for d in audio if d['kind'] == 'music')
     notice = ''
     for para in (root / 'NOTICE.md').read_text().split('\n\n'):
         if para.startswith('#'): notice += '<h3>' + html.escape(para.lstrip('# ').strip()) + '</h3>'
         elif not para.startswith('Fuentes consultadas:'): notice += '<p style="font-size:9.6pt">' + html.escape(para).replace('\n', '<br>') + '</p>'
     return ('<div class="chapter"><div class="head" data-run="FOUNDRY, AUTORÍA Y EDICIÓN"><div class="num">COLOFÓN</div><h1 id="colophon">Foundry, autoría y edición</h1></div><div class="cols"><p style="text-align:center;margin-bottom:5mm"><img src="brand/MR_08_Formal_Negro_Transparente.png" style="width:58mm" alt="Manu Romera · Digital RPG Design"></p>'
             '<p>Instala mist-engine-fvtt 14.5.4 en Foundry v13 o v14. Con MR- Dirección activa, su barra lleva escenas, música, efectos y reparto del Trono. Descomprime el módulo en Data/modules y actívalo en un mundo del sistema; acepta la importación en un mundo vacío o usa Configuración → MR · El Trono de la Sed → Libro de los Muertos → Importar la aventura. La barra del Narrador, los diarios de escena, las listas de audio y las fichas nativas se enlazan desde esa importación.</p>'
-            '<h3>Banda sonora instrumental</h3><p style="font-size:9.6pt">Música de Kevin MacLeod (incompetech.com), Creative Commons Attribution 4.0. Edición: recorte, bucle y normalización.</p>' + music + notice + '</div></div>')
+            '<h3>Banda sonora instrumental</h3><p style="font-size:9.6pt">Treinta y ocho temas hechos para El Trono de la Sed, con música generada con inteligencia artificial (Suno) por Manu Romera, con su licencia de Suno; cada uno lleva sus dos versiones unidas en un bucle largo.</p>' + music + notice + '</div></div>')
 
 def add_bookmarks(pdf, chapters, pages):
     """Añade marcadores navegables (TOC) al PDF a partir de las páginas localizadas."""

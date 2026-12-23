@@ -10,7 +10,7 @@ Se han utilizado herramientas de IA para redacción, programación e ilustració
 
 ## Música y sonido
 
-La música es de Kevin MacLeod (incompetech.com), con licencia Creative Commons Attribution 4.0. Los veintiún temas conservan su licencia propia. Se han recortado, adaptado a bucle y normalizado. El detalle de títulos, fuentes y cambios figura en AUDIO-CREDITS.md y en el diario Créditos · Música y sonido. No son composiciones originales del Proyecto MR.
+La banda sonora (treinta y ocho temas) se hizo para esta aventura: generada con inteligencia artificial (Suno) por Manu Romera, con su licencia de Suno. Cada tema une sus dos versiones en un bucle, con la sonoridad igualada. La lista figura en AUDIO-CREDITS.md.
 
 Los 18 efectos y ambientes son grabaciones de Freesound con licencia CC0 1.0 (dominio público); autor y ficha de cada una en AUDIO-CREDITS.md. La reproducción utiliza las listas nativas de Foundry VTT; no requiere servicios de audio externos.
 

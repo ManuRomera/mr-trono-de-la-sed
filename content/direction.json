@@ -38,7 +38,7 @@
   "slug": "casa-panehsy",
   "chapter": "sesion1",
   "section": 1,
-  "music": "muhar",
+  "music": "duelo",
   "actors": [
    "Panehsy",
    "Hori"
@@ -52,7 +52,7 @@
   "slug": "taller-tia",
   "chapter": "sesion1",
   "section": 2,
-  "music": "tumbas",
+  "music": "linea-borrada",
   "actors": [
    "Tia"
   ],
@@ -66,7 +66,7 @@
   "slug": "casa-nefru",
   "chapter": "sesion1",
   "section": 3,
-  "music": "merit",
+  "music": "misterio",
   "actors": [
    "Nefru",
    "Beset",
@@ -125,7 +125,7 @@
   "slug": "laberinto",
   "chapter": "sesion2",
   "section": 0,
-  "music": "laberinto",
+  "music": "horror",
   "actors": [
    "Sombras de chacal",
    "Servidores sin nombre",
@@ -180,7 +180,7 @@
   "slug": "galeria-rostros",
   "chapter": "sesion2",
   "section": 9,
-  "music": "tumbas",
+  "music": "tension",
   "actors": [
    "Merit"
   ],
@@ -195,7 +195,7 @@
   "slug": "dormitorio-victimas",
   "chapter": "sesion2",
   "section": 10,
-  "music": "merit",
+  "music": "sigilo",
   "actors": [
    "Hori",
    "Paser",
@@ -217,7 +217,7 @@
   "slug": "sala-vasijas",
   "chapter": "sesion2",
   "section": 12,
-  "music": "pesaje",
+  "music": "nombre",
   "actors": [
    "Custodios de la corte",
    "Hori",
@@ -301,7 +301,7 @@
   "slug": "neb-sekhem",
   "chapter": "sesion2",
   "section": 2,
-  "music": "banquete",
+  "music": "rey",
   "actors": [
    "Neb-Sekhem",
    "Custodios de la corte"
@@ -357,7 +357,7 @@
   "slug": "corte",
   "chapter": "sesion2",
   "section": 1,
-  "music": "banquete",
+  "music": "titulo",
   "actors": [
    "Serekh",
    "Servidores sin nombre"
@@ -373,7 +373,7 @@
   "slug": "map-muhar",
   "chapter": "mundo",
   "section": 0,
-  "music": "muhar",
+  "music": "palmas",
   "actors": [
    "Panehsy",
    "Nefru",
@@ -424,7 +424,7 @@
   "slug": "lamina-procesion",
   "chapter": "sesion1",
   "section": 7,
-  "music": "procesion",
+  "music": "amenaza",
   "actors": [
    "Servidores sin nombre"
   ],
@@ -439,7 +439,7 @@
   "slug": "lamina-nombres",
   "chapter": "sesion2",
   "section": 12,
-  "music": "pesaje",
+  "music": "nombre",
   "actors": [
    "Custodios de la corte",
    "Hori",
@@ -468,7 +468,7 @@
   "slug": "lamina-corazon",
   "chapter": "sesion3",
   "section": 2,
-  "music": "pesaje",
+  "music": "bestia",
   "actors": [
    "Neb-Sekhem",
    "Merit",
@@ -504,7 +504,7 @@
   "slug": "lamina-khety",
   "chapter": "sesion3",
   "section": 0,
-  "music": "procesion",
+  "music": "lino-rojo",
   "actors": [
    "Khety"
   ],

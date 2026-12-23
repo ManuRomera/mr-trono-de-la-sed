@@ -177,6 +177,34 @@ Si una mesa quiere una partida cerrada en dos noches, junta las voces y los luga
 
 **Segunda noche:** dormitorio y vasijas conectados, Khety, la Cámara del Pesaje, la negociación y los epílogos. Coloca el testimonio de la galería en el acceso a la cámara. Incluso así, no hay reloj: lo breve es la mesa, no el mundo. **No comprimas suprimiendo las decisiones sobre las víctimas o la voluntad de Merit.**
 
+## La banda sonora en la mesa
+La música de cada escena suena al mostrarla. Los **motivos** son para cuando la ficción cambia dentro de la escena: lánzalos con el hecho, no antes, y vuelve a la música de la escena cuando pase.
+
+| Cuándo | Tema |
+|---|---|
+| Al sentarse a la mesa, o en un reencuentro con la aventura | El Trono de la Sed |
+| Pelea a la luz del día, en Muhar o en el camino | Acero al sol |
+| Los Borrados o los chacales rodean al grupo | Arena en los dientes |
+| Pelea bajo tierra contra quienes ya no sienten dolor | Los que no sangran |
+| Alguien huye o persigue | Huellas en la sal |
+| Los héroes entran sin ser vistos | Pies descalzos |
+| Alguien los observa o una respuesta puede delatarlos | El testigo |
+| Lo que hay delante no debería estar ahí | La boca de piedra |
+| El rey deja de fingir cortesía | La sed del soberano |
+| Un adversario da su paso sin que nadie responda | El muro se acerca |
+| Alguien toca el cofre, o el corazón responde | Bajo el esternón |
+| Khety habla de su hijo o prepara el rito | Lino rojo |
+| Se cruzan registros, cuentas y testimonios | La línea borrada |
+| Se descubre un hueco donde había una persona | Lo que falta |
+| Alguien recupera su nombre | El nombre verdadero |
+| Una pausa en Muhar, una cena, una visita | A la sombra de las palmas |
+| Se reconoce una pérdida | Un lugar vacío |
+| Un rescatado llega a casa | Agua en las manos |
+
+**Los cinco héroes** tienen tema propio: *Tinta azul* (Zahra), *El umbral* (Khaem), *Una sonrisa de lado* (Neset), *Antes de despertar* (Seneb) y *La lente agrietada* (Iru). Úsalo cuando el rey les haga su oferta, cuando el héroe decida algo que lo define y en su epílogo. Si suena en cada intervención, deja de señalar nada.
+
+**Los finales** también. F1 suena con «El último amanecer»; los demás están en el menú de la Cámara del Pesaje, la coronación y el amanecer: *Polvo en las sandalias* (F0), *La grieta* (F2), *La vigilia* (F3), *El precio del agua* (F4), *Dos sombras* (F5) y *Sin horizonte* (F6). Si combinas finales, pon el tema de la última imagen que quieras dejar.
+
 ## Tras la primera partida de prueba
 Pregunta a la mesa: «¿Con quién os habría gustado quedaros un rato más?», «¿Qué creíais que iba a pasar si os marchabais?» y «¿Qué decisión vuestra notasteis al volver?». Si todos pensaban que descansar mataría a alguien, aún queda una señal de urgencia que revisar.
 

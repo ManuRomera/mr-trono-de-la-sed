@@ -1,28 +1,47 @@
 # Créditos de audio
 
-Las piezas instrumentales son de Kevin MacLeod (incompetech.com), bajo Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/. Se han recortado, adaptado para repetición y normalizado; sus nombres originales se conservan a continuación. No son composiciones originales del Proyecto MR.
+## Banda sonora
 
-- **Muhar al atardecer**: «Desert City» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100564). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **Viento entre las tumbas**: «Echoes of Time v2» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300030). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **Procesión funeraria**: «Oppressive Gloom» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100885). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **El Laberinto**: «Night of Chaos» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300042). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **El banquete**: «Ritual» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100466). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **La negativa de Merit**: «Evening Fall (Harp)» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100236). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **La Cámara del Pesaje**: «Dark Fog» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300031). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **La coronación**: «Lightless Dawn» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100655). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **El último amanecer**: «Evening Fall (Piano)» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100235). Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus.
-- **Batalla**: «Volatile Reaction» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Combate oscuro**: «Unholy Knight» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unholy%20Knight.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Persecución**: «Prelude and Action» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Sigilo e infiltración**: «Dark Walk» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Walk.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Tensión**: «Disquiet» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disquiet.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Horror**: «Anguish» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anguish.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **El rey sin nombre**: «Sovereign» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Amenaza creciente**: «Gathering Darkness» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Misterio**: «Crypto» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Duelo**: «Mourning Song» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mourning%20Song.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Esperanza**: «Eternal Hope» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
-- **Latido del corazón**: «Heart of the Beast» — Kevin MacLeod. [Ficha y licencia](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20the%20Beast.mp3). Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus.
+Treinta y ocho temas de la banda sonora de *El Trono de la Sed*, generada con inteligencia artificial (Suno) por Manu Romera, con su licencia de Suno. Cada archivo une las dos versiones del tema en un bucle largo.
+
+- **El Trono de la Sed** (2:51)
+- **Muhar al atardecer** (7:09)
+- **Viento entre las tumbas** (7:14)
+- **El funeral imposible** (6:28)
+- **Siete ranuras** (6:57)
+- **La mesa del rey** (6:44)
+- **Lo que el silencio no concede** (6:06)
+- **La pluma y el corazón** (6:46)
+- **Oro sobre la lengua** (6:22)
+- **El último amanecer** (6:51)
+- **Arena en los dientes** (6:03)
+- **Los que no sangran** (6:16)
+- **Huellas en la sal** (5:24)
+- **Pies descalzos** (6:10)
+- **El testigo** (6:36)
+- **La boca de piedra** (5:37)
+- **La sed del soberano** (6:16)
+- **El muro se acerca** (5:48)
+- **Lo que falta** (6:00)
+- **Un lugar vacío** (7:02)
+- **Agua en las manos** (6:01)
+- **Bajo el esternón** (5:20)
+- **Zahra · Tinta azul** (4:42)
+- **Khaem · El umbral** (5:11)
+- **Neset · Una sonrisa de lado** (4:50)
+- **Seneb · Antes de despertar** (5:25)
+- **Iru · La lente agrietada** (4:52)
+- **Acero al sol** (4:08)
+- **La línea borrada** (4:45)
+- **Lino rojo** (4:23)
+- **A la sombra de las palmas** (4:40)
+- **El nombre verdadero** (4:41)
+- **F0 · Polvo en las sandalias** (4:12)
+- **F2 · La grieta** (4:18)
+- **F3 · La vigilia** (4:29)
+- **F4 · El precio del agua** (4:04)
+- **F5 · Dos sombras** (4:34)
+- **F6 · Sin horizonte** (4:45)
 
 ## Efectos y ambientes
 

@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-trono-de-la-sed",
  "title": "MR · El Trono de la Sed",
- "version": "2.3.1",
+ "version": "2.4.0",
  "author": "Manu Romera",
  "license": "CC BY-NC-SA 4.0",
  "settings": {
@@ -36,6 +36,18 @@
   ],
   "motifs": [
    {
+    "id": "titulo",
+    "label": "Tema principal",
+    "icon": "ankh",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "titulo"
+     ]
+    }
+   },
+   {
     "id": "batalla",
     "label": "Batalla",
     "icon": "swords",
@@ -44,6 +56,18 @@
       "mr-trono-de-la-sed",
       "slug",
       "batalla"
+     ]
+    }
+   },
+   {
+    "id": "acero",
+    "label": "Combate al sol",
+    "icon": "sun",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "acero"
      ]
     }
    },
@@ -108,8 +132,32 @@
     }
    },
    {
+    "id": "amenaza",
+    "label": "Amenaza",
+    "icon": "cloud-bolt",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "amenaza"
+     ]
+    }
+   },
+   {
+    "id": "bestia",
+    "label": "Latido",
+    "icon": "heart-pulse",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "bestia"
+     ]
+    }
+   },
+   {
     "id": "rey",
-    "label": "El rey sin nombre",
+    "label": "El rey",
     "icon": "crown",
     "music": {
      "flag": [
@@ -120,14 +168,26 @@
     }
    },
    {
-    "id": "amenaza",
-    "label": "Amenaza creciente",
-    "icon": "cloud-bolt",
+    "id": "lino-rojo",
+    "label": "Khety",
+    "icon": "scroll",
     "music": {
      "flag": [
       "mr-trono-de-la-sed",
       "slug",
-      "amenaza"
+      "lino-rojo"
+     ]
+    }
+   },
+   {
+    "id": "linea-borrada",
+    "label": "Investigación",
+    "icon": "eraser",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "linea-borrada"
      ]
     }
    },
@@ -140,6 +200,30 @@
       "mr-trono-de-la-sed",
       "slug",
       "misterio"
+     ]
+    }
+   },
+   {
+    "id": "nombre",
+    "label": "Un nombre vuelve",
+    "icon": "signature",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "nombre"
+     ]
+    }
+   },
+   {
+    "id": "palmas",
+    "label": "Descanso",
+    "icon": "tree",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "palmas"
      ]
     }
    },
@@ -158,7 +242,7 @@
    {
     "id": "esperanza",
     "label": "Esperanza",
-    "icon": "sun",
+    "icon": "droplet",
     "music": {
      "flag": [
       "mr-trono-de-la-sed",
@@ -168,14 +252,134 @@
     }
    },
    {
-    "id": "bestia",
-    "label": "Latido",
-    "icon": "heart-pulse",
+    "id": "zahra",
+    "label": "Zahra",
+    "icon": "user",
     "music": {
      "flag": [
       "mr-trono-de-la-sed",
       "slug",
-      "bestia"
+      "zahra"
+     ]
+    }
+   },
+   {
+    "id": "khaem",
+    "label": "Khaem",
+    "icon": "user",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "khaem"
+     ]
+    }
+   },
+   {
+    "id": "neset",
+    "label": "Neset",
+    "icon": "user",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "neset"
+     ]
+    }
+   },
+   {
+    "id": "seneb",
+    "label": "Seneb",
+    "icon": "user",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "seneb"
+     ]
+    }
+   },
+   {
+    "id": "iru",
+    "label": "Iru",
+    "icon": "user",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "iru"
+     ]
+    }
+   },
+   {
+    "id": "final-polvo",
+    "label": "F0 · Polvo en las sandalias",
+    "icon": "shoe-prints",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "final-polvo"
+     ]
+    }
+   },
+   {
+    "id": "final-grieta",
+    "label": "F2 · La grieta",
+    "icon": "heart-crack",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "final-grieta"
+     ]
+    }
+   },
+   {
+    "id": "final-vigilia",
+    "label": "F3 · La vigilia",
+    "icon": "door-open",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "final-vigilia"
+     ]
+    }
+   },
+   {
+    "id": "final-agua",
+    "label": "F4 · El precio del agua",
+    "icon": "file-signature",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "final-agua"
+     ]
+    }
+   },
+   {
+    "id": "final-sombras",
+    "label": "F5 · Dos sombras",
+    "icon": "chess-king",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "final-sombras"
+     ]
+    }
+   },
+   {
+    "id": "final-horizonte",
+    "label": "F6 · Sin horizonte",
+    "icon": "moon",
+    "music": {
+     "flag": [
+      "mr-trono-de-la-sed",
+      "slug",
+      "final-horizonte"
      ]
     }
    }
@@ -235,7 +439,31 @@
      "procesion"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Campana funeraria",
@@ -457,7 +685,31 @@
      "muhar"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Pasos en la tumba",
@@ -626,10 +878,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "muhar"
+     "duelo"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Pasos en la tumba",
@@ -769,10 +1045,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "tumbas"
+     "linea-borrada"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Vasija de alabastro",
@@ -966,10 +1266,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "merit"
+     "misterio"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Agua en la cámara",
@@ -1146,7 +1470,31 @@
      "tumbas"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Pasos en la tumba",
@@ -1302,7 +1650,31 @@
      "procesion"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Campana funeraria",
@@ -1456,7 +1828,31 @@
      "laberinto"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Puerta de piedra",
@@ -1612,10 +2008,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "laberinto"
+     "horror"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Pasos en la tumba",
@@ -1832,7 +2252,31 @@
      "banquete"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Puerta de piedra",
@@ -1991,7 +2435,31 @@
      "banquete"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Vasija de alabastro",
@@ -2207,10 +2675,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "tumbas"
+     "tension"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Pasos en la tumba",
@@ -2370,10 +2862,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "merit"
+     "sigilo"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Agua en la cámara",
@@ -2620,10 +3136,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "pesaje"
+     "nombre"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Vasija de alabastro",
@@ -2870,7 +3410,31 @@
      "merit"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "El testimonio permanece",
@@ -3042,7 +3606,31 @@
      "merit"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "El testimonio permanece",
@@ -3226,7 +3814,37 @@
      "pesaje"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru",
+    "final-polvo",
+    "final-grieta",
+    "final-vigilia",
+    "final-agua",
+    "final-sombras",
+    "final-horizonte"
+   ],
    "cues": [
     {
      "label": "Agua en la cámara",
@@ -3472,10 +4090,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "banquete"
+     "rey"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Campana funeraria",
@@ -3669,7 +4311,37 @@
      "coronacion"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru",
+    "final-polvo",
+    "final-grieta",
+    "final-vigilia",
+    "final-agua",
+    "final-sombras",
+    "final-horizonte"
+   ],
    "cues": [
     {
      "label": "Ruptura del sello",
@@ -3922,7 +4594,37 @@
      "amanecer"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru",
+    "final-polvo",
+    "final-grieta",
+    "final-vigilia",
+    "final-agua",
+    "final-sombras",
+    "final-horizonte"
+   ],
    "cues": [
     {
      "label": "Agua en la cámara",
@@ -4083,10 +4785,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "banquete"
+     "titulo"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Puerta de piedra",
@@ -4231,10 +4957,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "muhar"
+     "palmas"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Pasos en la tumba",
@@ -4395,7 +5145,31 @@
      "laberinto"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Puerta de piedra",
@@ -4544,7 +5318,31 @@
      "procesion"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Campana funeraria",
@@ -4741,10 +5539,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "procesion"
+     "amenaza"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Campana funeraria",
@@ -4895,10 +5717,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "pesaje"
+     "nombre"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Vasija de alabastro",
@@ -5121,10 +5967,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "pesaje"
+     "bestia"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Agua en la cámara",
@@ -5341,7 +6211,31 @@
      "merit"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "El testimonio permanece",
@@ -5522,10 +6416,34 @@
     "flag": [
      "mr-trono-de-la-sed",
      "slug",
-     "procesion"
+     "lino-rojo"
     ]
    },
-   "motifs": null,
+   "motifs": [
+    "titulo",
+    "batalla",
+    "acero",
+    "batalla-oscura",
+    "persecucion",
+    "sigilo",
+    "tension",
+    "horror",
+    "amenaza",
+    "bestia",
+    "rey",
+    "lino-rojo",
+    "linea-borrada",
+    "misterio",
+    "nombre",
+    "palmas",
+    "duelo",
+    "esperanza",
+    "zahra",
+    "khaem",
+    "neset",
+    "seneb",
+    "iru"
+   ],
    "cues": [
     {
      "label": "Campana funeraria",

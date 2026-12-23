@@ -6,7 +6,7 @@ export const LAMPS=7;
 /** Posición libre de la insignia: se arrastra con el botón derecho y se recuerda por usuario. */
 export function clampPill(pos,size,view){return {x:Math.round(Math.min(Math.max(0,view[0]-size[0]),Math.max(0,pos.x))),y:Math.round(Math.min(Math.max(0,view[1]-size[1]),Math.max(0,pos.y)))};}
 export function panelSide(pill,view){return pill.y>view[1]/2?'above':'below';}
-/** Las siete luces del altar (2.0): cuentan lo ocurrido, no el tiempo. Seis con la marca de un cautivo y una sin marca. */
+/** Las siete luces (2.0): cuentan lo ocurrido, no el tiempo. Seis con la marca de un cautivo y una sin marca. */
 export const LIGHT_NAMES=Object.freeze(['Hori','Paser','Tamerit','Kasa','Beset','Dedi']);
 export function lightsValue(v){return Array.from({length:LAMPS},(_,i)=>Array.isArray(v)?v[i]===true:false);}
 export function lightsToggle(v,i){const out=lightsValue(v);if(i>=0&&i<LAMPS)out[i]=!out[i];return out;}

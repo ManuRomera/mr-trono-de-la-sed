@@ -1235,478 +1235,945 @@
     "source": null
   },
   {
+    "distributed": "assets/audio/music/acero.ogg",
+    "format": "ogg",
+    "bytes": 2387470,
+    "sha256": "cd19d6feefdd8229068f330dca9944a688d48645b23bac91246ee8d2e5bf1e9c",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/acero.ogg",
+    "seconds": 248.8,
+    "slug": "acero",
+    "name": "Combate al sol · Acero al sol",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Acero al sol",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "27A - Acero al sol.ogg",
+      "27B - Acero al sol.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
     "distributed": "assets/audio/music/amanecer.ogg",
     "format": "ogg",
-    "bytes": 2263369,
-    "sha256": "010182bc22e56ca4ce3c1ab03c97973799f0ea3f93a4844903a3bd29ef493acf",
+    "bytes": 4235635,
+    "sha256": "76207cf70e5432f7120a9b25a00729e9a45adc3086a2507913f25d3344922c52",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/amanecer.ogg",
-    "seconds": 143.1065,
+    "seconds": 411.0,
     "slug": "amanecer",
     "name": "El último amanecer",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Evening Fall (Piano)",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100235",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "El último amanecer",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "09A - El último amanecer.ogg",
+      "09B - El último amanecer.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/amenaza.ogg",
     "format": "ogg",
-    "bytes": 2873536,
-    "sha256": "953a3262a1a53b665e657cc9b8638c1737f561aa4e1c55c20d57e262b198c6ec",
+    "bytes": 3688020,
+    "sha256": "3bd273cdce25f73d698fc91171e45595c860599a9ab160b81bc7f0adb0de1441",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/amenaza.ogg",
-    "seconds": 243.0065,
+    "seconds": 348.4,
     "slug": "amenaza",
-    "name": "Amenaza creciente",
+    "name": "Amenaza · El muro se acerca",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Gathering Darkness",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "El muro se acerca",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "17A - El muro se acerca.ogg",
+      "17B - El muro se acerca.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/banquete.ogg",
     "format": "ogg",
-    "bytes": 3275068,
-    "sha256": "699f43e3f9c8a9a606a410e2946edb3658521b96625aaf0c2bf6d9d72d093709",
+    "bytes": 4045207,
+    "sha256": "a26653f58c17fa9890dd56ec7d67fe4bdd8cf8303eb032332ef6551ccd1a2c6b",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/banquete.ogg",
-    "seconds": 242.106521,
+    "seconds": 404.0,
     "slug": "banquete",
-    "name": "El banquete",
+    "name": "La mesa del rey",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Ritual",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100466",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "La mesa del rey",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "05A - La mesa del rey.ogg",
+      "05B - La mesa del rey.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/batalla-oscura.ogg",
     "format": "ogg",
-    "bytes": 1633527,
-    "sha256": "2e8a47b785ff7a5da53522ee18748a03ef466def2bfc79db7dfd6ca643d6e191",
+    "bytes": 3597704,
+    "sha256": "32f305fb299a3a15801ef6cc2bf0dded33af59112d5112a863a48b3c80a7b556",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/batalla-oscura.ogg",
-    "seconds": 132.4065,
+    "seconds": 376.9,
     "slug": "batalla-oscura",
-    "name": "Combate oscuro",
+    "name": "Combate oscuro · Los que no sangran",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Unholy Knight",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unholy%20Knight.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Los que no sangran",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "11A - Los que no sangran.ogg",
+      "11B - Los que no sangran.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/batalla.ogg",
     "format": "ogg",
-    "bytes": 1807148,
-    "sha256": "cd6a21c6590ceadcb6abbd43f01300e4d142fca1fd34433cc0074ffa5ad8348b",
+    "bytes": 3484389,
+    "sha256": "5c919e778ce47f9bb56c049c2f1c2bdb8410fd5bb035b5f504677c0ed978d14d",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/batalla.ogg",
-    "seconds": 143.4065,
+    "seconds": 363.6,
     "slug": "batalla",
-    "name": "Batalla",
+    "name": "Batalla · Arena en los dientes",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Volatile Reaction",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Arena en los dientes",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "10A - Arena en los dientes.ogg",
+      "10B - Arena en los dientes.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/bestia.ogg",
     "format": "ogg",
-    "bytes": 3183649,
-    "sha256": "7a948184e718333c57fbdbf97eeab9f7238af5c284fae27296c654cde33ff461",
+    "bytes": 3184172,
+    "sha256": "da4fc5b1772d3247fe2bfc876a446f3484d5c8bda1e866344ba97bb3c14c80fc",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/bestia.ogg",
-    "seconds": 275.4065,
+    "seconds": 320.4,
     "slug": "bestia",
-    "name": "Latido del corazón",
+    "name": "Latido · Bajo el esternón",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Heart of the Beast",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20the%20Beast.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Bajo el esternón",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "21A - Bajo el esternón.ogg",
+      "21B - Bajo el esternón.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/coronacion.ogg",
     "format": "ogg",
-    "bytes": 4758631,
-    "sha256": "7b1b50d3c9439f1720acc6666a7276d11a22ad5648358890b08714f1f9c49f14",
+    "bytes": 3713201,
+    "sha256": "bc1925dd62a71911083d3b60b0c7ae3194204be69cac04da8c8cfa481a258322",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/coronacion.ogg",
-    "seconds": 357.906521,
+    "seconds": 382.2,
     "slug": "coronacion",
-    "name": "La coronación",
+    "name": "Oro sobre la lengua",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Lightless Dawn",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100655",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Oro sobre la lengua",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "08A - Oro sobre la lengua.ogg",
+      "08B - Oro sobre la lengua.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/duelo.ogg",
     "format": "ogg",
-    "bytes": 987975,
-    "sha256": "d074d8e91b53e63e93084141bc90d4796c5fb07a8ed47d62f6afaebdafef9f57",
+    "bytes": 4271471,
+    "sha256": "ad2face4c9221b7fa32d09837908780f80b9948c98555b25f34daaad619561ab",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/duelo.ogg",
-    "seconds": 70.2065,
+    "seconds": 422.4,
     "slug": "duelo",
-    "name": "Duelo",
+    "name": "Duelo · Un lugar vacío",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Mourning Song",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mourning%20Song.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Un lugar vacío",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "19A - Un lugar vacío.ogg",
+      "19B - Un lugar vacío.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/esperanza.ogg",
     "format": "ogg",
-    "bytes": 3809952,
-    "sha256": "7e1eb604274fae0251bb565a86e17747b7c02bb24601688a13fd890e6c563c64",
+    "bytes": 3884375,
+    "sha256": "1860a47ded43f7bd02c83e090fbe89024f90772db3b13618bda157bffc7b6e74",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/esperanza.ogg",
-    "seconds": 262.1065,
+    "seconds": 361.2,
     "slug": "esperanza",
-    "name": "Esperanza",
+    "name": "Esperanza · Agua en las manos",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Eternal Hope",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eternal%20Hope.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Agua en las manos",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "20A - Agua en las manos.ogg",
+      "20B - Agua en las manos.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/final-agua.ogg",
+    "format": "ogg",
+    "bytes": 2613667,
+    "sha256": "b894d24fb8da2c9f64a3a00a11c8854d43f4765291807d55bd5de9a11b9349d5",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/final-agua.ogg",
+    "seconds": 244.1,
+    "slug": "final-agua",
+    "name": "F4 · El precio del agua",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "F4 · El precio del agua",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "35A - F4 · El precio del agua.ogg",
+      "35B - F4 · El precio del agua.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/final-grieta.ogg",
+    "format": "ogg",
+    "bytes": 2797829,
+    "sha256": "7256c478289966a053b929f4a7eaacb17d6bd774d5e5715862c58172ef148878",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/final-grieta.ogg",
+    "seconds": 258.4,
+    "slug": "final-grieta",
+    "name": "F2 · La grieta",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "F2 · La grieta",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "33A - F2 · La grieta.ogg",
+      "33B - F2 · La grieta.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/final-horizonte.ogg",
+    "format": "ogg",
+    "bytes": 2857415,
+    "sha256": "31028fcc6484bc8a907478acf495197a0f3ddd91bff497b1f4797afef3c03e50",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/final-horizonte.ogg",
+    "seconds": 285.4,
+    "slug": "final-horizonte",
+    "name": "F6 · Sin horizonte",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "F6 · Sin horizonte",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "37A - F6 · Sin horizonte.ogg",
+      "37B - F6 · Sin horizonte.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/final-polvo.ogg",
+    "format": "ogg",
+    "bytes": 2662361,
+    "sha256": "f080b1540c643ce32b3e83933a4c9456882d49d7ca25adcdc4604af5d9737e07",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/final-polvo.ogg",
+    "seconds": 252.9,
+    "slug": "final-polvo",
+    "name": "F0 · Polvo en las sandalias",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "F0 · Polvo en las sandalias",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "32A - F0 · Polvo en las sandalias.ogg",
+      "32B - F0 · Polvo en las sandalias.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/final-sombras.ogg",
+    "format": "ogg",
+    "bytes": 2942436,
+    "sha256": "48fafb72050c0626c89ff997e7b4e052b1cbfc040e38c820ab0815adb7c1dc1f",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/final-sombras.ogg",
+    "seconds": 274.2,
+    "slug": "final-sombras",
+    "name": "F5 · Dos sombras",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "F5 · Dos sombras",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "36A - F5 · Dos sombras.ogg",
+      "36B - F5 · Dos sombras.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/final-vigilia.ogg",
+    "format": "ogg",
+    "bytes": 2843107,
+    "sha256": "1eb9f34ebe7abbc01911d95b509131d45f7f07227cf84e8b478e10d685676b21",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/final-vigilia.ogg",
+    "seconds": 269.2,
+    "slug": "final-vigilia",
+    "name": "F3 · La vigilia",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "F3 · La vigilia",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "34A - F3 · La vigilia.ogg",
+      "34B - F3 · La vigilia.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/horror.ogg",
     "format": "ogg",
-    "bytes": 3021244,
-    "sha256": "180e4ee7f0d50b560237dd5799a37242edf71c98269cbe5b653c0c82f2103a0b",
+    "bytes": 3461184,
+    "sha256": "5f0eaa5abf9387e9fda148c746eaa3613e131221cc79762abd15eec49c85dcf3",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/horror.ogg",
-    "seconds": 217.1065,
+    "seconds": 337.8,
     "slug": "horror",
-    "name": "Horror",
+    "name": "Horror · La boca de piedra",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Anguish",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Anguish.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "La boca de piedra",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "15A - La boca de piedra.ogg",
+      "15B - La boca de piedra.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/iru.ogg",
+    "format": "ogg",
+    "bytes": 3233893,
+    "sha256": "14cda925eda99ba948a2d3a8154c086a4da060ef3dfd7d5325abe2c25a44ca48",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/iru.ogg",
+    "seconds": 292.6,
+    "slug": "iru",
+    "name": "Iru · La lente agrietada",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Iru · La lente agrietada",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "26A - Iru · La lente agrietada.ogg",
+      "26B - Iru · La lente agrietada.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/khaem.ogg",
+    "format": "ogg",
+    "bytes": 3139965,
+    "sha256": "c00a25fa90ead2fdc55d2d07d683e89656c9452882872826b9e39fd831559a1d",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/khaem.ogg",
+    "seconds": 311.3,
+    "slug": "khaem",
+    "name": "Khaem · El umbral",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Khaem · El umbral",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "23A - Khaem · El umbral.ogg",
+      "23B - Khaem · El umbral.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/laberinto.ogg",
     "format": "ogg",
-    "bytes": 2245262,
-    "sha256": "27955a07a1242d1af1d67750d0284c3423ed3b262194677a23100a8a1ba05a2a",
+    "bytes": 4305458,
+    "sha256": "f72ab94bbc8bdaef1bbe8c688c76c21532094446fc901ff8c9c79e79317bc8c0",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/laberinto.ogg",
-    "seconds": 188.106521,
+    "seconds": 417.8,
     "slug": "laberinto",
-    "name": "El Laberinto",
+    "name": "Siete ranuras",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Night of Chaos",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300042",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Siete ranuras",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "04A - Siete ranuras.ogg",
+      "04B - Siete ranuras.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
-    "distributed": "assets/audio/music/merit.ogg",
+    "distributed": "assets/audio/music/linea-borrada.ogg",
     "format": "ogg",
-    "bytes": 2088963,
-    "sha256": "c10cbaec8b40fe5003cbf01da3aceb26ed49cbe611e7591f8244eb3b997caead",
+    "bytes": 3062925,
+    "sha256": "f7b4dc5992e4e4290829cef42ea83922570c22a05f13055cd394b10107ce2524",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
-    "path": "assets/audio/music/merit.ogg",
-    "seconds": 123.3065,
-    "slug": "merit",
-    "name": "La negativa de Merit",
-    "kind": "music",
-    "repeat": true,
-    "instrumental": true,
-    "title": "Evening Fall (Harp)",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100236",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
-  },
-  {
-    "distributed": "assets/audio/music/misterio.ogg",
-    "format": "ogg",
-    "bytes": 2477566,
-    "sha256": "0e217b02c77668df77d8c6f876ca30d698e490b152863841c651aacbdb12fb29",
-    "documents": [
-      "playlists:MR · Música de la corte"
-    ],
-    "path": "assets/audio/music/misterio.ogg",
-    "seconds": 182.1065,
-    "slug": "misterio",
-    "name": "Misterio",
+    "path": "assets/audio/music/linea-borrada.ogg",
+    "seconds": 285.8,
+    "slug": "linea-borrada",
+    "name": "Investigación · La línea borrada",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Crypto",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "La línea borrada",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "28A - La línea borrada.ogg",
+      "28B - La línea borrada.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/lino-rojo.ogg",
+    "format": "ogg",
+    "bytes": 2725817,
+    "sha256": "df584775d0ad4e1dc06c22186f2e791736efc20e222a70561409b2c0f93dffb9",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/lino-rojo.ogg",
+    "seconds": 263.8,
+    "slug": "lino-rojo",
+    "name": "Khety · Lino rojo",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Lino rojo",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "29A - Lino rojo.ogg",
+      "29B - Lino rojo.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/merit.ogg",
+    "format": "ogg",
+    "bytes": 3901099,
+    "sha256": "e167dbcfbe47635b98928942de8f0f5f2dbd378a20ee61f0437663e884aa48d3",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/merit.ogg",
+    "seconds": 366.0,
+    "slug": "merit",
+    "name": "Lo que el silencio no concede",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "title": "Lo que el silencio no concede",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "06A - Lo que el silencio no concede.ogg",
+      "06B - Lo que el silencio no concede.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/misterio.ogg",
+    "format": "ogg",
+    "bytes": 3836267,
+    "sha256": "9876a685414ef0ff0ae58cb1fab27bfe947a4f45784a5587dafa778bb489f721",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/misterio.ogg",
+    "seconds": 360.4,
+    "slug": "misterio",
+    "name": "Misterio · Lo que falta",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Lo que falta",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "18A - Lo que falta.ogg",
+      "18B - Lo que falta.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/muhar.ogg",
     "format": "ogg",
-    "bytes": 998264,
-    "sha256": "5f7380b018760b0dd95fefdf493845e812c0095453208b5702c510051d9de090",
+    "bytes": 4318920,
+    "sha256": "474c1397f76fa3ee9392da5b1c8a94a9d8bfe839a29005b8a6107ee2969f2559",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/muhar.ogg",
-    "seconds": 67.4065,
+    "seconds": 429.4,
     "slug": "muhar",
     "name": "Muhar al atardecer",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Desert City",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100564",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Muhar al atardecer",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "01A - Muhar al atardecer.ogg",
+      "01B - Muhar al atardecer.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/neset.ogg",
+    "format": "ogg",
+    "bytes": 3263773,
+    "sha256": "b160c76c5f143987d41831d263e965a256b1683d1b091a1e6373e1fda568188d",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/neset.ogg",
+    "seconds": 290.9,
+    "slug": "neset",
+    "name": "Neset · Una sonrisa de lado",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Neset · Una sonrisa de lado",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "24A - Neset · Una sonrisa de lado.ogg",
+      "24B - Neset · Una sonrisa de lado.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/nombre.ogg",
+    "format": "ogg",
+    "bytes": 2841852,
+    "sha256": "60247d34bab3df2c527bc34943034f46e07f209b3660e0bac9fd32191e59dcc8",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/nombre.ogg",
+    "seconds": 281.6,
+    "slug": "nombre",
+    "name": "Un nombre vuelve · El nombre verdadero",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "El nombre verdadero",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "31A - El nombre verdadero.ogg",
+      "31B - El nombre verdadero.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/palmas.ogg",
+    "format": "ogg",
+    "bytes": 3084361,
+    "sha256": "5846e980cd8ea225d6fa8246ca56db19330c10b91ae1935fa1e188af0b0ea6d5",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/palmas.ogg",
+    "seconds": 280.4,
+    "slug": "palmas",
+    "name": "Descanso · A la sombra de las palmas",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "A la sombra de las palmas",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "30A - A la sombra de las palmas.ogg",
+      "30B - A la sombra de las palmas.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/persecucion.ogg",
     "format": "ogg",
-    "bytes": 964111,
-    "sha256": "7b36078cc6f2ff0e9098c12c46ee94978a10639481b927819a5453f2600a6fd8",
+    "bytes": 3296784,
+    "sha256": "52c6bcd89417a0c04790c292e7bc32a2cd389e3d6a5fef9d30d97f4dea1191de",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/persecucion.ogg",
-    "seconds": 76.9065,
+    "seconds": 324.0,
     "slug": "persecucion",
-    "name": "Persecución",
+    "name": "Persecución · Huellas en la sal",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Prelude and Action",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Huellas en la sal",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "12A - Huellas en la sal.ogg",
+      "12B - Huellas en la sal.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/pesaje.ogg",
     "format": "ogg",
-    "bytes": 2829852,
-    "sha256": "c783418dea035d97696cbefe04e8053e4c6a9670e14dd0bb49f162107bec86c2",
+    "bytes": 4231226,
+    "sha256": "891b2d9785c891826bc1d0b55ab9ea7e33570a339224f8a70021dad512bd0c6a",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/pesaje.ogg",
-    "seconds": 217.1065,
+    "seconds": 406.3,
     "slug": "pesaje",
-    "name": "La Cámara del Pesaje",
+    "name": "La pluma y el corazón",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Dark Fog",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300031",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "La pluma y el corazón",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "07A - La pluma y el corazón.ogg",
+      "07B - La pluma y el corazón.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/procesion.ogg",
     "format": "ogg",
-    "bytes": 2143326,
-    "sha256": "e5ffa2eb25089d54fad96aee73b89b80bf6e6ca091434dc012b5cc8b55fb777d",
+    "bytes": 3886186,
+    "sha256": "ee8ea0d6aa89d1d2c550f4fb9fa9ad838f36ecbc5ea23e762c0b9f1d91341296",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/procesion.ogg",
-    "seconds": 177.406521,
+    "seconds": 388.1,
     "slug": "procesion",
-    "name": "Procesión funeraria",
+    "name": "El funeral imposible",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Oppressive Gloom",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100885",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "El funeral imposible",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "03A - El funeral imposible.ogg",
+      "03B - El funeral imposible.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/rey.ogg",
     "format": "ogg",
-    "bytes": 4864965,
-    "sha256": "046fdc34eb7ec647c950d88bc7d0297c1cbcbaa88f93d470fc41861e10961065",
+    "bytes": 3762864,
+    "sha256": "673706b5a3b99c2b3ff06dd53a6d9652a843d3d8ae488871ef87659f0e5b2c6b",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/rey.ogg",
-    "seconds": 349.606521,
+    "seconds": 376.0,
     "slug": "rey",
-    "name": "El rey sin nombre",
+    "name": "El rey · La sed del soberano",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Sovereign",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "La sed del soberano",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "16A - La sed del soberano.ogg",
+      "16B - La sed del soberano.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/seneb.ogg",
+    "format": "ogg",
+    "bytes": 3587570,
+    "sha256": "1c61e09cd0002c24a0977b5656c39c788090d3e72535320cd6b21851c7842a7b",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/seneb.ogg",
+    "seconds": 325.7,
+    "slug": "seneb",
+    "name": "Seneb · Antes de despertar",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Seneb · Antes de despertar",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "25A - Seneb · Antes de despertar.ogg",
+      "25B - Seneb · Antes de despertar.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/sigilo.ogg",
     "format": "ogg",
-    "bytes": 879385,
-    "sha256": "d0c1ebe148073fdb7f5d14c42c146210757584bdd5521d0ee042d51de3a8658e",
+    "bytes": 3826527,
+    "sha256": "a3c5b4f8e4816053384fca32577402f0d0086800d4a759a937f97cf4f2c00216",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/sigilo.ogg",
-    "seconds": 63.9065,
+    "seconds": 370.6,
     "slug": "sigilo",
-    "name": "Sigilo e infiltración",
+    "name": "Sigilo · Pies descalzos",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Dark Walk",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Walk.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Pies descalzos",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "13A - Pies descalzos.ogg",
+      "13B - Pies descalzos.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/tension.ogg",
     "format": "ogg",
-    "bytes": 2278466,
-    "sha256": "8177a57bbf5b802ac22c786084d21ec074ec749699e59d1cdc16be1014c9179b",
+    "bytes": 4231680,
+    "sha256": "54d204f933fca2a8b9b1370ffbe68c369880e7aac71a9fd954a36ec3a03735d8",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/tension.ogg",
-    "seconds": 163.1065,
+    "seconds": 396.3,
     "slug": "tension",
-    "name": "Tensión",
+    "name": "Tensión · El testigo",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
     "motif": true,
-    "title": "Disquiet",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disquiet.mp3",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "El testigo",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "14A - El testigo.ogg",
+      "14B - El testigo.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/titulo.ogg",
+    "format": "ogg",
+    "bytes": 1742950,
+    "sha256": "88d9818a2616dc3b207abe62c220d25eaabce7d236997ffa9ca7eeace44e5ae9",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/titulo.ogg",
+    "seconds": 171.8,
+    "slug": "titulo",
+    "name": "Tema principal · El Trono de la Sed",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "El Trono de la Sed",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "00A - El Trono de la Sed.ogg",
+      "00B - El Trono de la Sed.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/music/tumbas.ogg",
     "format": "ogg",
-    "bytes": 3888995,
-    "sha256": "075ed9754f1657ad6f85d809527a86063f1b3bfbbe4edef7d59ac3d8db2f38d0",
+    "bytes": 4478058,
+    "sha256": "ec09b525b6ceeb8e42361e370c4193a005f4c879428354648500205d6fd4f5f3",
     "documents": [
       "playlists:MR · Música de la corte"
     ],
     "path": "assets/audio/music/tumbas.ogg",
-    "seconds": 263.206521,
+    "seconds": 434.2,
     "slug": "tumbas",
     "name": "Viento entre las tumbas",
     "kind": "music",
     "repeat": true,
     "instrumental": true,
-    "title": "Echoes of Time v2",
-    "author": "Kevin MacLeod",
-    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300030",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Recorte de introducción/cierre, solapamiento circular de 6 s, normalización a -26 LUFS y codificación Ogg Opus."
+    "title": "Viento entre las tumbas",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "02A - Viento entre las tumbas.ogg",
+      "02B - Viento entre las tumbas.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
+  },
+  {
+    "distributed": "assets/audio/music/zahra.ogg",
+    "format": "ogg",
+    "bytes": 3107016,
+    "sha256": "ad36114f175fb2251ea1d6a6a41e2d269ab3b1b6a90f93c69669776dcf490488",
+    "documents": [
+      "playlists:MR · Música de la corte"
+    ],
+    "path": "assets/audio/music/zahra.ogg",
+    "seconds": 282.6,
+    "slug": "zahra",
+    "name": "Zahra · Tinta azul",
+    "kind": "music",
+    "repeat": true,
+    "instrumental": true,
+    "motif": true,
+    "title": "Zahra · Tinta azul",
+    "author": "Manu Romera, con Suno (IA)",
+    "versions": [
+      "22A - Zahra · Tinta azul.ogg",
+      "22B - Zahra · Tinta azul.ogg"
+    ],
+    "changes": "Versiones A y B unidas en un bucle con fundidos cruzados de 5 s, sonoridad igualada a -26 LUFS y codificación Ogg Opus.",
+    "license": "Licencia de Suno del autor"
   },
   {
     "distributed": "assets/audio/sfx/agua.ogg",

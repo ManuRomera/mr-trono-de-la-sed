@@ -16,7 +16,7 @@
 
 ---
 
-<p align="center"><img src="docs/img/recorrido.gif" alt="Recorrido: el banquete con los protagonistas en distintos ánimos, el menú de ánimos del HUD, el menú Figuras, el ambiente oscuro, las siete luces del altar y tres escenas más: el camino de los chacales, la Cámara del Pesaje y la coronación" width="100%"></p>
+<p align="center"><img src="docs/img/recorrido.gif" alt="Recorrido: el banquete con los protagonistas en distintos ánimos, el menú de ánimos del HUD, el menú Figuras, el ambiente oscuro, las siete luces y tres escenas más: el camino de los chacales, la Cámara del Pesaje y la coronación" width="100%"></p>
 
 ## 🕯️ La aventura
 
@@ -87,9 +87,9 @@ En 9 escenas de interior, **40 objetos de primer plano** (mesas, camas, taburete
 
 <p align="center"><img src="docs/img/foundry-primer-plano.webp" alt="Casa de Panehsy: Panehsy, Iru y Zahra investigan con papiros detrás de la mesa de trabajo y del taburete" width="100%"></p>
 
-El panel de hitos incluye, solo para el Narrador, **las siete luces del altar**: seis con la marca de un cautivo, que se encienden cuando recupera su nombre, y una sin marca. Cuentan lo que ha ocurrido, no el tiempo:
+El panel de hitos incluye, solo para el Narrador, **las siete luces**: las seis del altar, con la marca de un cautivo, que se encienden cuando recupera su nombre, y la lámpara sin marca de la puerta de servicio. Cuentan lo que ha ocurrido, no el tiempo:
 
-<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="El banquete con la barra de MR- Dirección y el panel con tres de las siete luces del altar encendidas y cuatro hitos marcados" width="100%"></p>
+<p align="center"><img src="docs/img/foundry-lamparas.webp" alt="El banquete con la barra de MR- Dirección y el panel con tres de las siete luces encendidas y cuatro hitos marcados" width="100%"></p>
 
 ## 🌘 Ambiente y hitos
 
@@ -127,15 +127,15 @@ Cinco héroes nativos con cuatro temas cada uno, mochila, relaciones y tema comp
 
 <p align="center"><img src="docs/img/manual.webp" alt="Portada y páginas interiores del Manual del Narrador" width="100%"></p>
 
-El **Manual del Narrador** (112 páginas), el **cuaderno de protagonistas** (11) y las **tarjetas de PNJ** (3) están escritos y maquetados como una gran campaña gótica: introducción con «Cómo describir el horror», capítulo del villano con sus metas y su forma de interpretarlo, lugares con clave (M1–M7, C1–C6, P1–P5) y bloques fijos *Qué hay · Qué quieren · Pistas · Desarrollo · Etiquetas · Riesgos*, tarjetas de personaje, acontecimientos especiales, seis finales, tablas aleatorias y la **Lectura de la Arena**, que cambia tres hechos de la partida para que no se repita. Texto justificado y guionado en español, cajas de lectura, planos grabados en piedra y documentos para entregar. Cada release incluye además las **tarjetas de PNJ recortables** (6 por A4, con retrato) y una **edición de imprenta** con 3 mm de sangrado.
+El **Manual del Narrador** (114 páginas), el **cuaderno de protagonistas** (11) y las **tarjetas de PNJ** (3) están escritos y maquetados como una gran campaña gótica: introducción con «Cómo describir el horror», capítulo del villano con sus metas y su forma de interpretarlo, lugares con clave (M1–M7, C1–C6, P1–P5) y bloques fijos *Qué hay · Qué quieren · Pistas · Desarrollo · Etiquetas · Riesgos*, tarjetas de personaje, acontecimientos especiales, seis finales, tablas aleatorias y la **Lectura de la Arena**, que cambia tres hechos de la partida para que no se repita. Texto justificado y guionado en español, cajas de lectura, planos grabados en piedra y documentos para entregar. Cada release incluye además las **tarjetas de PNJ recortables** (6 por A4, con retrato) y una **edición de imprenta** con 3 mm de sangrado.
 
 ## 🎵 Sonido al servicio de la voz
 
-Muhar al atardecer, viento entre las tumbas, procesión, Laberinto, banquete, Merit, pesaje, coronación y último amanecer tienen su propio ambiente musical. Son piezas instrumentales de **Kevin MacLeod**, adaptadas a bucle con solapamiento y normalizadas para fondo. Los efectos incluyen viento, antorchas, piedra, campana, vasijas, corazón, sellos, pluma, pasos y agua.
+**Banda sonora propia: 38 temas y tres horas y media de música.** Cada escena tiene el suyo (Muhar al atardecer, El funeral imposible, La mesa del rey, La pluma y el corazón, Oro sobre la lengua…) y cada tema une sus dos versiones en un bucle de entre tres y siete minutos, sin costura y por debajo de la voz.
 
-**Doce motivos** (batalla, combate oscuro, persecución, sigilo, tensión, horror, el rey sin nombre, amenaza creciente, misterio, duelo, esperanza y latido) se lanzan desde el menú «Motivos» de la barra del Narrador. Todas las transiciones usan un **fundido cruzado de 3,5 s sin hueco**, incluso al repetir la pista, y los bucles no tienen costura. La **insignia de hitos** se arrastra con el botón derecho y recuerda dónde la dejaste. Las 13 **ayudas** llegan como piezas ilustradas (carta, lino, rollo, cuaderno…) con el texto ya compuesto, y las escenas traen su miniatura.
+**Motivos para cada momento**, desde la barra del Narrador: combate, persecución, sigilo, tensión, horror, investigación, descanso, un nombre que vuelve… **Los cinco héroes tienen tema propio** y **cada uno de los finales también**. El manual incluye una tabla que dice cuál usar y cuándo. Todas las transiciones usan un **fundido cruzado de 3,5 s sin hueco**.
 
-Las piezas conservan su licencia **CC BY 4.0** y su atribución en [AUDIO-CREDITS.md](AUDIO-CREDITS.md), en el manual y en un diario del módulo. Los 18 efectos y ambientes son grabaciones CC0 de Freesound, también acreditadas. No hay pistas vacías ni dependencia de servicios de reproducción externos.
+La **insignia de hitos** se arrastra con el botón derecho y recuerda dónde la dejaste. Las 13 **ayudas** llegan como piezas ilustradas (carta, lino, rollo, cuaderno…) con el texto ya compuesto, y las escenas traen su miniatura. Los 18 efectos y ambientes (viento, antorchas, piedra, campana, vasijas, corazón, agua…) son grabaciones CC0 de Freesound. La música está generada con inteligencia artificial (Suno) por Manu Romera, con su licencia de Suno. Lista completa en [AUDIO-CREDITS.md](AUDIO-CREDITS.md). No hay dependencia de servicios de reproducción externos.
 
 ## 🎒 Primeros pasos
 
@@ -182,7 +182,7 @@ La edición digital se prueba en Foundry 13.351 con Mist Engine 14.5.4. No se ha
 
 Aventura de **Manuel Romera**. Publicada por indicación del autor y su declaración de permisos. Proyecto independiente, sin presentarse como producto oficial de Wizards of the Coast, Son of Oak o Foundry VTT. Las marcas y ambientaciones pertenecen a sus titulares.
 
-Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**. La música y las tipografías conservan sus licencias propias; véanse [NOTICE.md](NOTICE.md), [LICENSE](LICENSE) y [créditos musicales](AUDIO-CREDITS.md). Se han utilizado herramientas de IA para texto, programación e ilustración.
+Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**. Los efectos de sonido y las tipografías conservan sus licencias propias; véanse [NOTICE.md](NOTICE.md), [LICENSE](LICENSE) y [créditos musicales](AUDIO-CREDITS.md). Se han utilizado herramientas de IA para texto, programación e ilustración.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="brand/MR_11_Formal_Marfil_Transparente.png"><img src="brand/MR_08_Formal_Negro_Transparente.png" alt="Manu Romera · Digital RPG Design" width="220"></picture></p>
 
@@ -190,7 +190,7 @@ Las aportaciones originales del Proyecto MR se ofrecen bajo **CC BY-NC-SA 4.0**.
 
 **The Throne of Thirst — The Court of the Nameless King** is a Spanish-language gothic horror adventure for **Legend in the Mist** in **Foundry VTT 13**: an open-length campaign for four or five players: three places that can be revisited and a fourth part for going home in between. There is no clock; pausing is free. In the desert city of Muhar people vanish, and then the memory that they ever existed vanishes too. A funeral without a name leads to a court under the sand, to a courteous prince, and to a scale that weighs a promise.
 
-It includes a 112-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, 21 licensed instrumental tracks (Kevin MacLeod, CC BY), 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
+It includes a 114-page Narrator manual written and typeset like a major gothic campaign (justified, hyphenated columns; read-aloud boxes; keyed locations; NPC cards; random tables; a *Reading of the Sand* that varies the story), an 11-page player booklet, 26 character-free 16:9 scene backgrounds with reading journals, **depth-aware tokens** (figures stand on real spots of each scene and scale with their distance), a draggable Narrator toolbar (hold the right mouse button), bright/dim/dark ambience, spoiler-free investigation milestones, an original 38-theme soundtrack, 18 CC0 sound effects from Freesound, three guided tutorials, printable NPC cards and a print edition with bleed.
 
 **Moods.** With MR- Dirección 0.17.1+, 25 figures get **65 animated mood variants** (transparent Google Flow videos with breathing, cloth and gesture; Combat, Investigate with papyri, Wounded, Joyful, and **Power** for the villains), framed exactly like the original token so feet and size never move. Each scene sets its mood (Combat on the jackal road, Investigate in Panehsy's house, Power at the coronation, Joyful at dawn) and the token HUD's mask button switches a figure's mood during play. **Foregrounds:** 40 objects in 9 interior scenes are cut out along their exact shape, with transparent gaps between table legs, so a figure behind a table shows its feet and everything the surface does not cover.
 
@@ -200,6 +200,8 @@ It includes a 112-page Narrator manual written and typeset like a major gothic c
 | <img src="docs/img/foundry-dormitorio.webp" alt="The victims' dormitory: wounded and joyful captives, Zahra investigating with her papyrus and Khaem ready to fight"> | <img src="docs/img/foundry-primer-plano.webp" alt="Panehsy's house: three figures investigating with papyri behind the work table and the stool"> |
 | <img src="docs/img/foundry-animos.webp" alt="Mood variants window with the five heroes and their Combat, Investigate, Wounded and Joyful variants"> | <img src="docs/img/foundry-libro.webp" alt="The Book of the Dead, the Narrator's private panel"> |
 
+**An original soundtrack: 38 themes, three and a half hours of music.** Every scene has its own, and each theme joins its two versions into a seamless three-to-seven-minute loop mixed to sit under the Narrator's voice. **Motifs** for each moment (combat, chase, stealth, tension, horror, investigation, rest, a name returning…) live in the Narrator bar; **the five heroes and every ending have their own theme**, and the manual includes a table telling you which one to use and when. All changes use a gapless 3.5 s crossfade. The music was generated with AI (Suno) by Manu Romera under the author's Suno licence.
+
 **Scenes you can zoom out of** (MR- Dirección 0.18.1): the mouse wheel shrinks the scene well below full screen. Scale was recalibrated against objects of known size (the coronation stairs, the funeral sarcophagus), and diagonal foreground objects are cut into strips with their own floor line.
 
-Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.18.1+ recommended, which takes over scenes, music, per-scene effects, cast, handouts and mood variants in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; music uses CC BY 4.0 and fonts use SIL OFL. See the notices included in the repository.
+Install the manifest above (Foundry v13 or v14; [MR- Dirección](https://github.com/ManuRomera/mr-direccion) 0.18.1+ recommended, which takes over scenes, music, per-scene effects, cast, handouts and mood variants in a single bar), activate the module in a world using **mist-engine-fvtt 14.5.4** and accept the adventure import. Original MR contributions use CC BY-NC-SA 4.0; the soundtrack was made with Suno under the author's licence, sound effects are CC0 and fonts use SIL OFL. See the notices included in the repository.

@@ -1,5 +1,17 @@
 # Cambios
 
+## 2.4.0 — 23 de diciembre de 2026
+
+- **Banda sonora propia.** 76 pistas nuevas en 38 temas sustituyen a toda la música anterior. Está generada con inteligencia artificial (Suno) por Manu Romera, con su licencia de Suno. Cada tema une sus versiones A y B en un bucle de entre tres y siete minutos, sin costura y con la sonoridad igualada (`tools/musica.py`).
+- **Cada escena, su música.** Catorce escenas estrenan tema propio: la casa de Panehsy, el taller de Tia, la casa de Nefru, el Laberinto, la galería, el dormitorio, la sala de las vasijas…
+- **Motivos nuevos:** tema principal, combate al sol, investigación, Khety, descanso y «un nombre vuelve», un tema para cada uno de los cinco héroes y uno para cada final. Los finales aparecen en el menú de la Cámara del Pesaje, la coronación y el amanecer.
+- **Guía para usarla.** El manual dice qué tema poner y cuándo, y el diario de cada escena enlaza los que le van.
+- **Los mundos ya importados se actualizan solos:** pistas, nombres, música de cada escena y créditos. Lo que haya cambiado el Narrador se respeta.
+- **Corregido:** en pantallas de portátil, los menús de la barra propia (sin MR- Dirección) mostraban solo iconos; ahora llevan su nombre.
+- **Corregido:** el manual y el panel aún hablaban de «siete luces del altar»; son seis en el altar y la lámpara de la puerta de servicio.
+
+**English.** **An original soundtrack:** 76 new tracks in 38 themes replace all previous music, generated with AI (Suno) by Manu Romera under the author's Suno licence; each theme joins its A and B versions into a seamless, loudness-matched three-to-seven-minute loop (`tools/musica.py`). **Every scene has its music:** fourteen scenes get a new theme. **New motifs:** main theme, daylight combat, investigation, Khety, rest and «a name returns», one theme for each of the five heroes and one for each ending (endings show in the Weighing Chamber, coronation and dawn menus). **How to use it:** the manual says which theme to play and when, and each scene journal links the ones that suit it. **Already imported worlds update themselves:** tracks, names, scene music and credits; anything the Narrator changed is kept. **Fixed:** on laptop screens the module's own bar (without MR- Dirección) showed icon-only menus; they now show their names. **Fixed:** the manual and panel still mentioned «seven altar lights»; there are six on the altar plus the lamp over the service door.
+
 ## 2.3.1 — 21 de diciembre de 2026
 
 - **El mundo se mueve si nadie responde.** La tabla «Qué hacen los demás» (entre visitas) tiene una columna nueva, *Si nadie le responde*, con el paso visible de Khety, Serekh, Neb-Sekhem, Tia y Nefru y el servidor antiguo. Lo dan cuando la ficción lo permite, nunca por reloj, y los héroes siempre llegan a tiempo de intervenir. El cuaderno de jugadores ya no promete que descansar «no condena a nadie».
